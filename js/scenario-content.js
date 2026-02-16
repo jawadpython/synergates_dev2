@@ -68,8 +68,158 @@ const SCENARIO_CONTENT = {
 };
 
 const PLACEHOLDER_INTRO = "Comprehensive security and technology solution for this scenario.";
-const PLACEHOLDER_SECTION = { title: "Overview", challenges: "Organizations face various challenges.", challengeImg1: "Challenge 1", challengeImg2: "Challenge 2", whatWeOffer: "We offer integrated solutions.", benefits: [{ title: "Benefits", items: ["Improved efficiency", "Enhanced security"] }], features: ["Feature 1", "Feature 2"] };
+const PLACEHOLDER_SECTION = { title: "Overview", challenges: "Organizations face various challenges.", challengeImg1: "Challenge 1", challengeImg2: "Challenge 2", whatWeOffer: "We offer integrated video, access, and analytics solutions tailored to your environment. Our systems support 24/7 monitoring, real-time alarms, and clear evidence for audits and incident response. Deploy on a single platform with flexible hardware and software options to meet your security and operational needs.", benefits: [{ title: "Benefits", items: ["Improved efficiency", "Enhanced security", "Unified management", "Reliable evidence"] }], features: ["Feature 1", "Feature 2"] };
 const SECTION_COUNTS = { 'classroom-hub': 4, 'urban-roadways': 7, 'offices': 8, 'stores': 6, 'bus-stop': 5, 'car-dealerships': 6, 'conference-rooms': 2, 'electrical-substations': 3, 'gas-stations': 7, 'highways': 6, 'monitoring-center': 3, 'parking-lots': 4, 'schools': 6, 'shopping-malls': 4, 'transit-bus-onboard': 4, 'warehouses': 4, 'onshore-oilfields': 5, 'supermarkets': 6, 'offshore-oil-platform': 3, 'transmission-line-inspection': 4, 'pipeline-inspection': 4, 'solar-farms': 4, 'hydroelectric-power-plants': 5 };
+
+/** Solution overview (intro) for each scenario – shown under "Solution overview" on every solution page. */
+const SOLUTION_OVERVIEWS = {
+    'classroom-hub': "The movement toward informatization in education is continually being pursued. Students growing up in a technological world expect more immersive learning and better resources. Our Classroom Hub solution extends real classrooms to digital and virtual ones, bridging gaps between teaching and learning with digital teaching tools, remote learning, and multi-classroom instruction so all staff can enjoy more connectivity, engagement, and learning breakthroughs.",
+    'urban-roadways': "Urban communities rely on roadways to move people and vehicles across the city. With high travel frequency, urban roadways often face congestion, violations such as red-light running, speeding, and illegal parking, while monitoring remains limited and data fragmented. Our Urban Roadways solution provides multi-scene monitoring, unlawful driving supervision, and intelligent software to reduce violations, protect citizens, and keep city roads safe.",
+    'stores': "Stores face daily challenges from loss prevention and operational efficiency to customer experience. Our solution for stores combines reliable video security for daily management with analytics to support in-store layout and customer flow, helping you boost operational efficiency and revenue while securing entrances, parking, shopping areas, cashiers, inventory, and back-office.",
+    'bus-stop': "Growth in cities and extension of roadways demand more and better public transit. For bus lines this means more stops, upgraded buses, and a safer experience for passengers. Our Bus Stop solution uses AI-powered analytics, video security, on-site voice broadcast, and centralized management to enhance security and efficiency at bus stops and transit systems, ensuring a safer and more comfortable experience for everyone.",
+    'car-dealerships': "Car dealerships bring together sales, service, spare parts, and surveys in one place. With many valuable cars on display, security is complex and critical. Our solution for car dealerships integrates video security, commercial displays, alarm systems, and a unified platform to keep facilities safe and efficient while delivering a pleasant experience for customers from parking and entrance through showroom, office, and control room.",
+    'conference-rooms': "Audio and video conferencing has become essential, yet conventional systems are often complex, inflexible, and expensive. Our Conference Rooms solution supports small, medium, and large conferencing in a cost-effective way. Easy-to-deploy displays, HD cameras, and clear audio help teams connect, communicate, and collaborate with minimal setup and maximum flexibility.",
+    'electrical-substations': "Electrical substations are critical infrastructure requiring 24/7 security, access control, and equipment monitoring. Our solution provides perimeter and access control, reliable video coverage of equipment areas, and unified control room management to protect assets, prevent unauthorized access, and support rapid response to incidents.",
+    'highways': "Highways carry huge numbers of vehicles every day, and safety and supervision must keep pace. Congestion, speeding, gore-area violations, and emergency-lane occupancy are common. Our Highway solution covers toll stations, traffic lanes, ramps, shoulders, tunnels, and command centers with integrated monitoring, violation detection, and incident response to keep traffic flowing and people traveling safely.",
+    'monitoring-center': "Monitoring centers must bring together video, alarms, access control, and remote sites on one platform. Our solution delivers a unified video wall and display experience, centralized management of all subsystems, and clear visibility of remote sites so operators can respond quickly and maintain situational awareness around the clock.",
+    'parking-lots': "Parking lot operators aim to make the most economical use of space while drivers struggle to find a free spot quickly. Our Parking Lot solution guides drivers to available spaces, streamlines entry and exit, and supports flexible fee rules and retrievable vehicle records. It helps optimize operations and add extra layers of security with entrance and exit management, indoor guidance, and operation and management tools.",
+    'shopping-malls': "Shrinkage and tight budgets challenge shopping malls while customers expect more. Our solution for shopping malls helps attract and satisfy a larger audience with better security, customer traffic analytics, commercial display advertising, and smart parking management—creating a safer, more engaging environment and a stronger first impression.",
+    'transit-bus-onboard': "City buses face safety concerns, rider experience issues, and operational obstacles. Our Transit Bus On-board solution helps operators run a comprehensive management system: abnormal detection, emergency alarms, video security, intelligent driving assistance, and central management for passenger areas, driving cabin, entryway, and operation center—guaranteeing efficiency, safety, and security across the transit bus system.",
+    'onshore-oilfields': "Onshore oil and gas operations require security and visibility across well sites, pipelines, storage, and access points. Our solution provides perimeter and access control, equipment and pipeline monitoring, storage and loading area security, and a unified control center so operators can protect assets, manage access, and respond to incidents effectively.",
+    'supermarkets': "Supermarkets face challenges from dead spaces and loss prevention to operational optimization. Our solution offers reliable video security for daily management combined with analytics for in-store layout and customer flow. From entrance and parking to shopping area, cashiers, inventory, and IT room, we help boost operational efficiency and revenue while strengthening security.",
+    'offshore-oil-platform': "Offshore oil platforms operate in harsh, remote conditions where security and equipment monitoring are critical. Our solution covers platform perimeter, critical equipment areas, and control room with robust video, access control, and unified management to protect personnel and assets and support safe, efficient operations.",
+    'transmission-line-inspection': "Transmission lines span long distances and require efficient inspection and monitoring. Our solution supports line inspection, tower monitoring, corridor view, and command center operations with video and analytics to detect anomalies, support maintenance, and ensure reliable power delivery.",
+    'pipeline-inspection': "Pipeline networks need continuous monitoring along the route, at valve stations, and at crossings. Our solution provides video and analytics for pipeline route surveillance, valve station security, crossing protection, and a central control center to detect leaks, intrusions, and operational issues in real time.",
+    'solar-farms': "Solar farms combine large outdoor arrays with critical inverter and substation equipment. Our solution covers perimeter security, array area monitoring, inverter and substation protection, and control room management to prevent theft, monitor performance, and ensure safe, reliable operation.",
+    'hydroelectric-power-plants': "Hydroelectric plants integrate dam, reservoir, turbine hall, switchyard, and perimeter into one critical infrastructure. Our solution provides comprehensive video security, access control, and monitoring across these areas with a unified control center for safety, asset protection, and operational visibility."
+};
+
+/** Challenges text per section for each solution (when no full SCENARIO_CONTENT). One string per section. */
+const SECTION_CHALLENGES = {
+    'classroom-hub': [
+        "In conventional classrooms, teaching tools offer limited formats for writing and illustration, and students in the back row or with learning difficulties struggle. Teachers need many separate tools—chalk, markers, projector, whiteboard, pointer—so teaching and efficiency rarely go together.",
+        "Conventional PCs or cameras provide only a fixed angle, so students cannot engage in an immersive remote experience. Camera setup is time-consuming and complicated, and limited by the technologies available in each classroom.",
+        "Traditional approaches offer simple, one-way content sharing without real engagement. Teachers find it hard to gauge how students react, and excellent educational resources are scarce and difficult to share beyond a single classroom.",
+        "Schools deploy large numbers of interactive displays. Managing devices one by one is time-consuming, error-prone, and makes it hard to configure and maintain everything efficiently from a central point."
+    ],
+    'urban-roadways': [
+        "Intersections are where vehicles and pedestrians converge; traffic is very busy and accidents are common due to violations. Lack of violation evidence makes response difficult and risks unavoidable.",
+        "Speeding and reckless driving on urban roads cause serious damage. Lack of violation detection and response is a primary concern, and authorities often lack ways to predict traffic flow, so lanes are congested especially on holidays.",
+        "Bus priority helps ease urban congestion, but private vehicles often occupy or park in bus lanes. Without violation evidence, enforcement is difficult and congestion continues.",
+        "Urban roadside space is limited. Many cities allow short-stay parking on parts of the roadside, but vehicles park too long. Limited police and lack of violation evidence make enforcement difficult.",
+        "Yellow box junctions at intersections and near schools, hospitals, and government buildings must stay clear. Vehicles are not allowed to wait in them, but without evidence enforcement is difficult and congestion persists.",
+        "Gore areas at wide or complex intersections guide drivers to the correct routes. Vehicles crossing them increase accidents and congestion. Police cannot be at every gore every day, so evidence is lacking.",
+        "Command centers need to manage violations and emergencies daily. Third-party systems often lack a standard platform to manage large numbers of devices and complex processes; data volume and manual operations are costly and inefficient."
+    ],
+    'stores': [
+        "Store entrances are critical for security and marketing. Operations rely on precise customer-visit data, while staff must stay alert to approaching risks such as known shoplifters.",
+        "Customers may have a hard time finding a parking space quickly. When many customers arrive, parking lots are prone to congestion and a poor first impression.",
+        "The shopping area has high daily foot traffic. It must attract attention and lead customers to engage, while security must protect staff, customers, and assets effectively.",
+        "At the cashier, customer experience and loss prevention both matter. Long queues and disputes hurt service; transaction errors, fraud, and theft require investigation and prevention.",
+        "Inventory teams need early awareness and effective incident response. Loss and damage from trespassers, internal theft, and hazards must be prevented with timely alerts and evidence.",
+        "Control rooms combine multiple subsystems and equipment. Inconvenient data search and limited cross-application visibility can double the workload for staff."
+    ],
+    'bus-stop': [
+        "Bus stops are prone to risks due to their locations. Generic monitoring often cannot detect anomalies in time to prevent accidents and ensure public safety, leading to a poor waiting and riding experience.",
+        "Bus stop status is crucial when optimizing departure intervals and planning routes. Incomplete information reduces operational efficiency and causes unnecessary wait times for passengers.",
+        "With many bus stops and limited patrols, video monitoring with conventional alarms cannot handle events in a timely way. Collisions and other incidents are often missed.",
+        "Illegal parking at bus stops affects inbound and outbound buses, slows boarding and alighting, and reduces efficiency. Disputes without evidence also hinder enforcement when footage is missing or unclear.",
+        "Bus stops are spread across urban areas, and operators lack versatile, easy-to-use central software to monitor and manage all stops efficiently. Traditional platforms offer too few functions."
+    ],
+    'car-dealerships': [
+        "When many customers visit and cars awaiting repair back up, parking becomes especially challenging. Keeping cars safe during rush hours, congestion, and limited space is crucial; a good parking experience is the first step to a good impression.",
+        "Dealership perimeters need reliable video and easy-to-retrieve records to protect valuable cars and assets. With dim lighting at night and few staff on duty, precise intrusion detection and quick response are critical.",
+        "The main entrance is critical for security and marketing. Staff must stay alert to unknown trespassers while providing timely service to guests; the entrance is also a key marketing location to optimize profitability.",
+        "Showrooms and maintenance areas are where customers, cars, salespeople, and technicians meet. These areas need 24/7 protection and timely response to intrusion and risks such as fire, water leakage, and broken glass, with easy-to-retrieve records.",
+        "Dealership offices require secure, smooth access for authorized staff and clients, plus easy-to-use tools for attendance. Rush-hour identity checks reduce efficiency, and disputes over attendance records are common.",
+        "Control rooms combine various subsystems and equipment. Limited visibility across applications and difficult maintenance double the daily workload for security and IT."
+    ],
+    'conference-rooms': [
+        "Small and medium-sized conferences need plug-and-play convenience and portability. Conventional conference devices require time-consuming configuration, making it difficult for users to communicate effectively.",
+        "In medium and large conferences, multi-speaker setups, long-distance voice pickup, and effective sound amplification are hindered by a more complex environment. Everyone's voice and ideas need to be clearly and fully heard."
+    ],
+    'electrical-substations': [
+        "Substations are critical infrastructure and must restrict access to authorized personnel only. Perimeter breaches and unauthorized entry pose serious safety and reliability risks.",
+        "Equipment areas contain high-voltage apparatus and sensitive devices. Theft, vandalism, and environmental hazards require continuous monitoring and early detection with minimal false alarms.",
+        "Control rooms need to oversee all substation systems from one place. Multiple subsystems and limited cross-application visibility make daily operations and maintenance inefficient."
+    ],
+    'highways': [
+        "Large numbers of vehicles enter and exit highways every day, requiring stricter supervision and faster processing. Conventional toll solutions are often lax and inefficient.",
+        "Speeding and reckless driving on highways cause serious damage. Lack of violation detection and slow response are a concern; authorities also lack ways to predict flow, and highways are often congested on holidays.",
+        "Violations such as weaving and parking in gore areas happen more near on- and off-ramps, increasing accidents and congestion. Management cannot station officers at every ramp every day, so evidence is lacking.",
+        "Where driving on highway shoulders is prohibited, it still happens during congestion or after accidents. It blocks police and rescue vehicles and can lead to more congestion, injuries, and losses.",
+        "Tunnels face challenging traffic and light conditions and higher accident rates. Traditional monitoring cannot detect incidents and anomalies in time to minimize dangers such as accidents or unexpected roadblocks.",
+        "Highway command centers are essential for daily routines like ticketing and emergency handling. Third-party systems often lack a standard platform to manage many devices and complex processes; data volume and manual operations are costly."
+    ],
+    'monitoring-center': [
+        "Operators need a clear, reliable video wall and display setup to view many sites and events at once. Poor layout or low clarity reduces situational awareness and response speed.",
+        "Video, access control, alarms, and other subsystems often run on separate platforms. Limited unified management makes incident handling and daily operations inefficient.",
+        "Remote sites must be visible and controllable from the center. Device health, connectivity, and event status need to be available in one place for effective oversight."
+    ],
+    'parking-lots': [
+        "Entrances and exits are a top concern, especially with time and labor costs. Intelligent vehicle authentication is needed for security and smooth passage—block-list alarm, ANPR, and the like—plus quick record retrieval for evidence and disputes.",
+        "Drivers often cannot find a free space or remember where they parked in large lots. Difficult navigation and long search times frustrate customers and reduce efficiency.",
+        "Rush hours create serious efficiency challenges. Wrongful charges and fraud attempts slow operations and cause loss, often due to lack of systematic parking management.",
+        "Many lots lack effective management of space occupation, detailed records, and utilization data. Weak statistics and lack of video evidence for disputes limit efficiency and security."
+    ],
+    'shopping-malls': [
+        "Attracting and retaining customer traffic is key. Mall managers need ways to evaluate tenant mix, assess marketing activities, and optimize layout and services.",
+        "In customer-driven malls, catching and keeping attention matters. Lack of attractiveness and poor navigation guidance can reduce footfall and engagement.",
+        "Safety comes first for customers, staff, and assets. Accidents can lead to significant losses; blind spots and untimely response to emergencies are major concerns.",
+        "Parking is often the first impression. Inconvenient parking leads to unhappy customers, traffic issues, and revenue loss; entry congestion and difficulty finding a space are common complaints."
+    ],
+    'transit-bus-onboard': [
+        "Low-definition video with dead angles may miss risks in the cabin and seating areas, increasing danger. Operators also lack effective ways to handle on-board issues quickly.",
+        "Bus safety is hampered by unexpected anomalies, blind spots, and complex urban roads. Drivers need better assistance and alerts to maintain awareness and prevent accidents.",
+        "Passengers get on and off at the entryway. Manual and inaccurate statistics slow optimization and can create traffic jams and inefficient operations.",
+        "Numerous, scattered bus routes in cities often lead to unreasonable schedules or routes, increasing operating pressure and reducing efficiency for passengers. Device management and route planning need to be centralized and flexible."
+    ],
+    'onshore-oilfields': [
+        "Well sites are spread over large areas and are vulnerable to theft, trespass, and equipment damage. Harsh conditions and limited lighting make 24/7 monitoring and quick response essential.",
+        "Pipelines and perimeter cover long distances. Intrusion, tampering, and leaks must be detected early with minimal false alarms and clear evidence for response.",
+        "Storage and loading areas handle hazardous materials and high-value product. Theft, spills, and unauthorized access require strict access control and continuous video coverage.",
+        "Access points must allow authorized personnel and vehicles while blocking others. Identity verification and audit trails are needed without creating bottlenecks.",
+        "Control centers must oversee wells, pipelines, storage, and access from one platform. Fragmented systems and limited visibility make daily operations and emergency response inefficient."
+    ],
+    'supermarkets': [
+        "Supermarket entrances need precise customer-traffic data for marketing and operations, while staff must stay alert to approaching risks such as known shoplifters.",
+        "Customers often struggle to find a space quickly; at peak times parking lots are prone to congestion and a poor first impression.",
+        "The shopping area has high daily traffic. It must attract and guide customers while security protects staff, customers, and assets effectively.",
+        "At the cashier, customer experience and loss prevention both matter. Long queues and disputes hurt service; transaction errors, fraud, and theft require investigation and prevention.",
+        "Inventory teams need early awareness and incident response. Loss and damage from trespassers, internal theft, and hazards must be prevented with timely alerts and evidence.",
+        "Control rooms combine multiple subsystems. Inconvenient data search and limited cross-application visibility double the workload for staff."
+    ],
+    'offshore-oil-platform': [
+        "Platforms operate in remote, harsh conditions. The perimeter must deter and detect intrusion, unauthorized vessels, and safety threats with reliable 24/7 monitoring.",
+        "Critical equipment—drilling, processing, and safety systems—must be protected from tampering, failure, and environmental hazards. Early detection and clear evidence are essential.",
+        "The control room must unify video, access, process, and safety systems. Limited visibility and difficult maintenance increase risk and operational cost."
+    ],
+    'transmission-line-inspection': [
+        "Transmission lines span long distances and are exposed to weather, vegetation, and faults. Inspecting the line itself for damage, sag, or foreign objects is difficult with traditional methods.",
+        "Towers and structures need regular monitoring for damage, corrosion, and unauthorized access. Remote locations and harsh conditions make continuous inspection challenging.",
+        "The corridor must be kept clear of vegetation and encroachment. Detecting obstacles and changes along the route in time requires efficient monitoring and analytics.",
+        "Command centers need to see line status, tower health, and corridor conditions in one place. Fragmented data and manual processes slow response and maintenance planning."
+    ],
+    'pipeline-inspection': [
+        "Pipeline routes cover long distances and are vulnerable to third-party damage, leaks, and intrusion. Monitoring the full route for anomalies and threats is difficult with limited resources.",
+        "Valve stations and pumping stations are critical points. Unauthorized access, equipment failure, and leaks must be detected and reported quickly with clear evidence.",
+        "Road, river, and other crossings are high-risk locations. Damage or intrusion at crossings can cause spills and safety incidents; monitoring and response must be reliable.",
+        "A central control room must oversee the entire pipeline system. Data from route, valves, and crossings need to be unified for efficient incident response and maintenance."
+    ],
+    'solar-farms': [
+        "Solar farms cover large outdoor areas. The perimeter must deter theft, vandalism, and unauthorized access with 24/7 monitoring and minimal false alarms despite changing light and weather.",
+        "Array areas contain many panels and wiring. Theft, damage, and hot spots need to be detected; cleaning and maintenance operations should be visible for safety and efficiency.",
+        "Inverter and substation equipment is critical and expensive. Theft, failure, and fire risk require continuous monitoring and early alarm with reliable evidence.",
+        "The control room must unify perimeter, array, and equipment monitoring. Multiple subsystems and limited visibility make daily operations and incident response inefficient."
+    ],
+    'hydroelectric-power-plants': [
+        "The dam and reservoir are critical for safety and operations. Water level, seepage, unauthorized access, and perimeter intrusion must be monitored 24/7 with reliable evidence.",
+        "The turbine hall contains critical machinery and high-risk areas. Safety, theft, and equipment condition require continuous video and access control with minimal downtime.",
+        "The switchyard handles high-voltage equipment and grid connection. Unauthorized access, faults, and environmental hazards need early detection and clear evidence for response.",
+        "Plant perimeter must protect against intrusion and unauthorized access. Large, often remote sites need efficient coverage and low false alarms in all weather and light.",
+        "The control room must oversee dam, turbine hall, switchyard, and perimeter from one platform. Fragmented systems and limited visibility make operations and emergency response inefficient."
+    ]
+};
 
 /** Real section names from Hikvision solution pages (links.txt). Used for button labels when scenario has no full SCENARIO_CONTENT. */
 const HIKVISION_SECTION_NAMES = {
@@ -98,57 +248,443 @@ function getScenarioContent(scenario) {
     if (SCENARIO_CONTENT[scenario]) return SCENARIO_CONTENT[scenario];
     const n = SECTION_COUNTS[scenario] || 4;
     const names = HIKVISION_SECTION_NAMES[scenario];
-    const sections = Array.from({ length: n }, (_, i) => ({
-        ...PLACEHOLDER_SECTION,
-        title: (names && names[i]) ? names[i] : 'Section ' + (i + 1)
-    }));
-    return { intro: PLACEHOLDER_INTRO, sections };
+    const challengesList = SECTION_CHALLENGES[scenario];
+    const challengeImagesList = typeof SECTION_CHALLENGE_IMAGES !== 'undefined' ? SECTION_CHALLENGE_IMAGES[scenario] : null;
+    const whatWeOfferList = typeof SECTION_WHAT_WE_OFFER !== 'undefined' ? SECTION_WHAT_WE_OFFER[scenario] : null;
+    const sections = Array.from({ length: n }, (_, i) => {
+        const sec = {
+            ...PLACEHOLDER_SECTION,
+            title: (names && names[i]) ? names[i] : 'Section ' + (i + 1),
+            challenges: (challengesList && challengesList[i]) ? challengesList[i] : PLACEHOLDER_SECTION.challenges
+        };
+        if (challengeImagesList && challengeImagesList[i]) {
+            const [url1, url2, cap1, cap2] = challengeImagesList[i];
+            const base = 'images/solution-detail/' + scenario + '/';
+            if (url1) sec.challengeImg1Url = base + url1.split('/').pop();
+            if (url2) sec.challengeImg2Url = base + url2.split('/').pop();
+            if (cap1) sec.challengeImg1 = cap1;
+            if (cap2) sec.challengeImg2 = cap2;
+        }
+        if (whatWeOfferList && whatWeOfferList[i]) {
+            sec.whatWeOfferIntro = whatWeOfferList[i].whatWeOfferIntro;
+            const base = 'images/solution-detail/' + scenario + '/';
+            sec.whatWeOfferBlocks = whatWeOfferList[i].whatWeOfferBlocks.map(b => ({
+                ...b,
+                imageUrl: b.imageUrl ? base + b.imageUrl.split('/').pop() : null
+            }));
+        } else {
+            sec.whatWeOfferIntro = PLACEHOLDER_SECTION.whatWeOffer;
+            sec.whatWeOfferBlocks = [
+                { title: "Integrated solution", description: "Our integrated solution brings video, access control, and analytics onto one platform. Deploy cameras and sensors where you need them and manage everything from a single interface, with options for edge and central storage and flexible alarm handling.", bullets: (PLACEHOLDER_SECTION.benefits[0] && PLACEHOLDER_SECTION.benefits[0].items) || [], imageUrl: sec.challengeImg1Url || null },
+                { title: "Key benefits", description: "Unified management and reliable evidence help improve efficiency and security. Custom dashboards and role-based views support daily operations, while remote audit and record retrieval simplify compliance and incident response.", bullets: (PLACEHOLDER_SECTION.benefits[1] && PLACEHOLDER_SECTION.benefits[1].items) || PLACEHOLDER_SECTION.features || [], imageUrl: sec.challengeImg2Url || null }
+            ];
+        }
+        return sec;
+    });
+    const intro = SOLUTION_OVERVIEWS[scenario] || PLACEHOLDER_INTRO;
+    return { intro, sections };
 }
 
-const IMG = { parking: 'https://images.unsplash.com/photo-1590674899484-d5640e854abe?w=600&h=400&fit=crop', lobby: 'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=600&h=400&fit=crop', reception: 'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=600&h=400&fit=crop', indoor: 'https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&h=400&fit=crop', meeting: 'https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=600&h=400&fit=crop', warehouse: 'https://images.unsplash.com/photo-1553413077-190a3050c877?w=600&h=400&fit=crop', perimeter: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&h=400&fit=crop', control: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop', default: 'https://images.unsplash.com/photo-1557804506-669a67965ba0?w=600&h=400&fit=crop' };
-function imgFor(title) {
+/** Fallback image filenames by section type. Path built as images/solution-detail/{scenario}/{filename} */
+const IMG = {
+    parking: 'photo10.jpg', lobby: 'photo11.jpg',
+    reception: 'photo12.jpg', indoor: 'photo13.jpg',
+    meeting: 'photo14.jpg', warehouse: 'photo15.jpg',
+    perimeter: 'photo3.jpg', control: 'photo8.jpg',
+    default: 'photo16.jpg', intersection: 'photo17.jpg',
+    traffic: 'photo18.jpg', bus: 'photo17.jpg',
+    classroom: 'photo14.jpg', store: 'photo19.jpg',
+    highway: 'photo20.jpg', tunnel: 'photo21.jpg',
+    solar: 'photo22.jpg', pipeline: 'photo23.jpg',
+    dam: 'photo24.jpg', turbine: 'photo25.jpg',
+    oilfield: 'photo23.jpg', offshore: 'photo26.jpg',
+    transmission: 'photo25.jpg', cashier: 'photo27.jpg',
+    command: 'photo8.jpg', roadside: 'photo1.jpg',
+    showroom: 'photo28.jpg', conference: 'photo29.jpg',
+    substation: 'photo25.jpg', mall: 'photo30.jpg',
+    passenger: 'photo17.jpg', driving: 'photo31.jpg',
+    entryway: 'photo12.jpg', operation: 'photo8.jpg',
+    anomaly: 'photo3.jpg', flow: 'photo18.jpg',
+    voice: 'photo16.jpg', guidance: 'photo10.jpg',
+    analytics: 'photo8.jpg', advertising: 'photo30.jpg',
+    security: 'photo3.jpg', ramp: 'photo18.jpg',
+    shoulder: 'photo20.jpg', toll: 'photo10.jpg',
+    lane: 'photo18.jpg', gore: 'photo17.jpg',
+    yellow: 'photo17.jpg', remote: 'photo14.jpg',
+    central: 'photo8.jpg', multi: 'photo14.jpg',
+    inclass: 'photo33.jpg', equipment: 'photo25.jpg',
+    video: 'photo8.jpg', dock: 'photo15.jpg',
+    parcel: 'photo32.jpg', array: 'photo22.jpg',
+    inverter: 'photo25.jpg', switchyard: 'photo25.jpg',
+    valve: 'photo23.jpg', crossing: 'photo18.jpg',
+    line: 'photo25.jpg', tower: 'photo25.jpg',
+    corridor: 'photo23.jpg', well: 'photo23.jpg',
+    platform: 'photo26.jpg'
+};
+
+/** Two contextual image URLs + captions per section. Each entry: [url1, url2, cap1, cap2]. All URLs from Unsplash, matched to section topic. */
+const SECTION_CHALLENGE_IMAGES = {
+    'classroom-hub': [
+        ['images/solution-detail/photo33.jpg', 'images/solution-detail/photo14.jpg', 'Limited teaching tools', 'Inefficient classroom setup'],
+        ['images/solution-detail/photo34.jpg', 'images/solution-detail/photo35.jpg', 'Fixed angle image', 'Complicated camera setup'],
+        ['images/solution-detail/photo14.jpg', 'images/solution-detail/photo13.jpg', 'Unilateral teaching', 'Scarce resource sharing'],
+        ['images/solution-detail/photo8.jpg', 'images/solution-detail/photo16.jpg', 'Device management', 'Central configuration']
+    ],
+    'urban-roadways': [
+        ['images/solution-detail/photo17.jpg', 'images/solution-detail/photo18.jpg', 'Busy intersection', 'Accidents and violations'],
+        ['images/solution-detail/photo18.jpg', 'images/solution-detail/photo20.jpg', 'Speeding and congestion', 'Traffic flow prediction'],
+        ['images/solution-detail/photo36.jpg', 'images/solution-detail/photo1.jpg', 'Illegal bus lane use', 'Illegal parking'],
+        ['images/solution-detail/photo1.jpg', 'images/solution-detail/photo18.jpg', 'Extended parking', 'Limited enforcement'],
+        ['images/solution-detail/photo17.jpg', 'images/solution-detail/photo18.jpg', 'Yellow box congestion', 'Violation evidence'],
+        ['images/solution-detail/photo17.jpg', 'images/solution-detail/photo18.jpg', 'Gore area violations', 'Lack of monitoring'],
+        ['images/solution-detail/photo8.jpg', 'images/solution-detail/photo16.jpg', 'Data volume', 'Manual operations']
+    ],
+    'stores': [
+        ['images/solution-detail/photo19.jpg', 'images/solution-detail/photo12.jpg', 'Customer traffic data', 'Approaching risks'],
+        ['images/solution-detail/photo10.jpg', 'images/solution-detail/photo18.jpg', 'Finding a space', 'Peak hour congestion'],
+        ['images/solution-detail/photo13.jpg', 'images/solution-detail/photo30.jpg', 'Customer engagement', 'Asset protection'],
+        ['images/solution-detail/photo27.jpg', 'images/solution-detail/photo12.jpg', 'Queue and disputes', 'Transaction security'],
+        ['images/solution-detail/photo15.jpg', 'images/solution-detail/photo3.jpg', 'Loss and damage', 'Incident response'],
+        ['images/solution-detail/photo8.jpg', 'images/solution-detail/photo16.jpg', 'Data search', 'Cross-application visibility']
+    ],
+    'bus-stop': [
+        ['images/solution-detail/photo36.jpg', 'images/solution-detail/photo3.jpg', 'Rush hour risks', 'Unlawful gathering'],
+        ['images/solution-detail/photo36.jpg', 'images/solution-detail/photo18.jpg', 'Long waits', 'Route planning'],
+        ['images/solution-detail/photo16.jpg', 'images/solution-detail/photo8.jpg', 'Limited resources', 'Event handling'],
+        ['images/solution-detail/photo1.jpg', 'images/solution-detail/photo36.jpg', 'Blocked routes', 'Enforcement without evidence'],
+        ['images/solution-detail/photo8.jpg', 'images/solution-detail/photo16.jpg', 'Low efficiency', 'Limited platform functions']
+    ],
+    'car-dealerships': [
+        ['images/solution-detail/photo10.jpg', 'images/solution-detail/photo18.jpg', 'Rush hour parking', 'Limited space'],
+        ['images/solution-detail/photo3.jpg', 'images/solution-detail/photo16.jpg', 'Delayed response', 'Record retrieval'],
+        ['images/solution-detail/photo12.jpg', 'images/solution-detail/photo19.jpg', 'Unknown trespassers', 'Service response'],
+        ['images/solution-detail/photo28.jpg', 'images/solution-detail/photo15.jpg', 'Intrusion and risks', 'Emergency response'],
+        ['images/solution-detail/photo12.jpg', 'images/solution-detail/photo13.jpg', 'Rush hour identity check', 'Attendance disputes'],
+        ['images/solution-detail/photo8.jpg', 'images/solution-detail/photo16.jpg', 'Various subsystems', 'IT maintenance']
+    ],
+    'conference-rooms': [
+        ['images/solution-detail/photo29.jpg', 'images/solution-detail/photo14.jpg', 'Plug-and-play need', 'Configuration time'],
+        ['images/solution-detail/photo29.jpg', 'images/solution-detail/photo13.jpg', 'Multi-speaker setup', 'Voice pickup and amplification']
+    ],
+    'electrical-substations': [
+        ['images/solution-detail/photo3.jpg', 'images/solution-detail/photo12.jpg', 'Perimeter breach', 'Unauthorized access'],
+        ['images/solution-detail/photo25.jpg', 'images/solution-detail/photo23.jpg', 'Theft and vandalism', 'Environmental hazards'],
+        ['images/solution-detail/photo8.jpg', 'images/solution-detail/photo16.jpg', 'Multiple subsystems', 'Limited visibility']
+    ],
+    'highways': [
+        ['images/solution-detail/photo10.jpg', 'images/solution-detail/photo18.jpg', 'Busy toll station', 'Low-efficiency management'],
+        ['images/solution-detail/photo20.jpg', 'images/solution-detail/photo18.jpg', 'Congestion and speeding', 'Traffic prediction'],
+        ['images/solution-detail/photo18.jpg', 'images/solution-detail/photo17.jpg', 'Ramp violations', 'Lack of monitoring'],
+        ['images/solution-detail/photo20.jpg', 'images/solution-detail/photo18.jpg', 'Emergency lane occupancy', 'Rescue vehicle access'],
+        ['images/solution-detail/photo21.jpg', 'images/solution-detail/photo18.jpg', 'Tunnel conditions', 'Incidents in tunnel'],
+        ['images/solution-detail/photo8.jpg', 'images/solution-detail/photo16.jpg', 'Data to command center', 'Manual operations']
+    ],
+    'monitoring-center': [
+        ['images/solution-detail/photo8.jpg', 'images/solution-detail/photo16.jpg', 'Video wall clarity', 'Display layout'],
+        ['images/solution-detail/photo8.jpg', 'images/solution-detail/photo16.jpg', 'Unified management', 'Subsystem integration'],
+        ['images/solution-detail/photo3.jpg', 'images/solution-detail/photo8.jpg', 'Remote site visibility', 'Device health']
+    ],
+    'parking-lots': [
+        ['images/solution-detail/photo10.jpg', 'images/solution-detail/photo18.jpg', 'Rush hour congestion', 'Record retrieval'],
+        ['images/solution-detail/photo10.jpg', 'images/solution-detail/photo18.jpg', 'Finding a space', 'Locating vehicle'],
+        ['images/solution-detail/photo10.jpg', 'images/solution-detail/photo12.jpg', 'Rush hour processing', 'Wrongful charges'],
+        ['images/solution-detail/photo8.jpg', 'images/solution-detail/photo16.jpg', 'Lack of video evidence', 'Weak statistics']
+    ],
+    'shopping-malls': [
+        ['images/solution-detail/photo30.jpg', 'images/solution-detail/photo8.jpg', 'Tenant mix evaluation', 'Marketing effectiveness'],
+        ['images/solution-detail/photo30.jpg', 'images/solution-detail/photo13.jpg', 'Lack of attractiveness', 'Navigation guidance'],
+        ['images/solution-detail/photo3.jpg', 'images/solution-detail/photo16.jpg', 'Blind security spots', 'Emergency response'],
+        ['images/solution-detail/photo10.jpg', 'images/solution-detail/photo18.jpg', 'Entry congestion', 'Finding a space']
+    ],
+    'transit-bus-onboard': [
+        ['images/solution-detail/photo36.jpg', 'images/solution-detail/photo31.jpg', 'Low-definition video', 'Inefficient incident handling'],
+        ['images/solution-detail/photo31.jpg', 'images/solution-detail/photo18.jpg', 'Insufficient assistance', 'Blind spot risks'],
+        ['images/solution-detail/photo12.jpg', 'images/solution-detail/photo36.jpg', 'Inaccurate statistics', 'Optimization delay'],
+        ['images/solution-detail/photo8.jpg', 'images/solution-detail/photo16.jpg', 'Device management', 'Route and schedule']
+    ],
+    'onshore-oilfields': [
+        ['images/solution-detail/photo23.jpg', 'images/solution-detail/photo3.jpg', 'Theft and damage', 'Harsh conditions'],
+        ['images/solution-detail/photo23.jpg', 'images/solution-detail/photo3.jpg', 'Intrusion and leaks', 'Long distances'],
+        ['images/solution-detail/photo15.jpg', 'images/solution-detail/photo23.jpg', 'Storage and loading', 'Hazardous materials'],
+        ['images/solution-detail/photo12.jpg', 'images/solution-detail/photo3.jpg', 'Access control', 'Audit trail'],
+        ['images/solution-detail/photo8.jpg', 'images/solution-detail/photo16.jpg', 'Fragmented systems', 'Visibility']
+    ],
+    'supermarkets': [
+        ['images/solution-detail/photo19.jpg', 'images/solution-detail/photo12.jpg', 'Customer traffic data', 'Approaching risks'],
+        ['images/solution-detail/photo10.jpg', 'images/solution-detail/photo18.jpg', 'Finding a space', 'Congestion'],
+        ['images/solution-detail/photo13.jpg', 'images/solution-detail/photo30.jpg', 'Customer engagement', 'Asset protection'],
+        ['images/solution-detail/photo27.jpg', 'images/solution-detail/photo12.jpg', 'Queue and disputes', 'Transaction security'],
+        ['images/solution-detail/photo15.jpg', 'images/solution-detail/photo3.jpg', 'Loss and damage', 'Incident response'],
+        ['images/solution-detail/photo8.jpg', 'images/solution-detail/photo16.jpg', 'Data search', 'Cross-application visibility']
+    ],
+    'offshore-oil-platform': [
+        ['images/solution-detail/photo26.jpg', 'images/solution-detail/photo3.jpg', 'Remote perimeter', 'Unauthorized vessels'],
+        ['images/solution-detail/photo25.jpg', 'images/solution-detail/photo23.jpg', 'Critical equipment', 'Tampering and failure'],
+        ['images/solution-detail/photo8.jpg', 'images/solution-detail/photo16.jpg', 'Unified systems', 'Maintenance']
+    ],
+    'transmission-line-inspection': [
+        ['images/solution-detail/photo25.jpg', 'images/solution-detail/photo23.jpg', 'Line damage', 'Traditional inspection'],
+        ['images/solution-detail/photo25.jpg', 'images/solution-detail/photo18.jpg', 'Tower monitoring', 'Remote locations'],
+        ['images/solution-detail/photo23.jpg', 'images/solution-detail/photo23.jpg', 'Vegetation and encroachment', 'Route changes'],
+        ['images/solution-detail/photo8.jpg', 'images/solution-detail/photo16.jpg', 'Line status', 'Fragmented data']
+    ],
+    'pipeline-inspection': [
+        ['images/solution-detail/photo23.jpg', 'images/solution-detail/photo3.jpg', 'Route monitoring', 'Third-party damage'],
+        ['images/solution-detail/photo23.jpg', 'images/solution-detail/photo25.jpg', 'Valve station security', 'Equipment failure'],
+        ['images/solution-detail/photo18.jpg', 'images/solution-detail/photo23.jpg', 'Crossing risks', 'Damage and intrusion'],
+        ['images/solution-detail/photo8.jpg', 'images/solution-detail/photo16.jpg', 'Central oversight', 'Incident response']
+    ],
+    'solar-farms': [
+        ['images/solution-detail/photo3.jpg', 'images/solution-detail/photo16.jpg', 'Theft and vandalism', 'Changing conditions'],
+        ['images/solution-detail/photo22.jpg', 'images/solution-detail/photo22.jpg', 'Array theft and damage', 'Hot spots'],
+        ['images/solution-detail/photo25.jpg', 'images/solution-detail/photo23.jpg', 'Critical equipment', 'Fire risk'],
+        ['images/solution-detail/photo8.jpg', 'images/solution-detail/photo16.jpg', 'Unified monitoring', 'Incident response']
+    ],
+    'hydroelectric-power-plants': [
+        ['images/solution-detail/photo24.jpg', 'images/solution-detail/photo3.jpg', 'Dam and reservoir', 'Seepage and intrusion'],
+        ['images/solution-detail/photo25.jpg', 'images/solution-detail/photo15.jpg', 'Turbine hall', 'Safety and theft'],
+        ['images/solution-detail/photo25.jpg', 'images/solution-detail/photo23.jpg', 'Switchyard', 'Access and faults'],
+        ['images/solution-detail/photo3.jpg', 'images/solution-detail/photo16.jpg', 'Plant perimeter', 'Remote sites'],
+        ['images/solution-detail/photo8.jpg', 'images/solution-detail/photo16.jpg', 'Control room', 'Fragmented systems']
+    ]
+};
+
+/** "What we offer" per section: intro + blocks (title, description, bullets, imageUrl). One entry per section; used for placeholder scenarios. */
+const SECTION_WHAT_WE_OFFER = {
+    'electrical-substations': [
+        {
+            whatWeOfferIntro: "We offer a reliable video-based system for 24/7 monitoring of electrical operations. Real-time detection and alarms enable quick response, help prevent damage to critical assets, and support optimal performance across substations and transmission corridors. Our solutions are designed to work in harsh and remote environments, with options for radar integration and solar power where grid supply is unavailable.",
+            whatWeOfferBlocks: [
+                { title: "Radar-based solution", description: "Our radar integrated with video cameras detects potential intrusions by personnel, vehicles, and machinery across wide areas. The system filters out environmental clutter such as trees and wildlife to reduce false alarms while keeping command centers informed. Alarms can be sent immediately so that safety measures are taken before any damage occurs to power equipment or personnel.", bullets: ["Send alarms to the command center for timely safety measures", "Reduce false alarms caused by trees and wildlife", "Prevent damages to power equipment and ensure worker safety", "Wide-area coverage with accurate intrusion classification"], imageUrl: "images/solution-detail/photo25.jpg" },
+                { title: "Solar-powered video solution", description: "Solar-powered cameras are ideal for remote, long-range pipelines and sites without grid power. They deliver continuous, high-resolution monitoring and early detection of intrusions, equipment issues, smoke, or fire. Operation without power supply constraints means you can deploy monitoring wherever it is needed, even in the most remote locations, with reliable performance in any weather.", bullets: ["Detect and report intrusions, equipment issues, smoke, or fire", "Operate without power supply constraints", "Provide continuous, high-resolution monitoring in any weather", "Ideal for remote pipelines and unmanned sites"], imageUrl: "images/solution-detail/photo22.jpg" }
+            ]
+        },
+        {
+            whatWeOfferIntro: "Equipment areas require continuous monitoring and early detection of faults or intrusion. Our solutions combine thermal and HD video with access control and analytics for reliable protection of critical assets. Early warning of overheating, vandalism, or unauthorized access helps avoid downtime and costly repairs while keeping staff and infrastructure safe.",
+            whatWeOfferBlocks: [
+                { title: "Thermal and HD video", description: "Thermal imaging combined with HD optical video detects overheating, hot spots, and equipment issues before they escalate. AI filtering helps reduce false alarms while keeping focus on real threats. Visibility is maintained around the clock in all lighting and weather conditions, so you can respond to anomalies quickly and prevent failures.", bullets: ["Early detection of faults and hot spots", "24/7 visibility in all lighting and weather conditions", "Reduce false alarms with intelligent analytics", "Support for both fixed and PTZ deployment"], imageUrl: "images/solution-detail/photo25.jpg" },
+                { title: "Access and intrusion detection", description: "Integrated access control and perimeter detection keep unauthorized personnel and vehicles out. Every event is verified with video and can be pushed to the command center for immediate response. Restricted areas and critical equipment stay protected with a clear audit trail for compliance and incident review.", bullets: ["Alarm push to command center for timely response", "Video verification for every access and intrusion event", "Protect critical equipment and restricted areas", "Audit trail for compliance and review"], imageUrl: "images/solution-detail/photo23.jpg" }
+            ]
+        },
+        {
+            whatWeOfferIntro: "Unified control room solutions bring video, access, alarm, and substation systems onto one platform. Operators get a single view for monitoring, incident handling, and maintenance, with clear dashboards and flexible layouts. This reduces the workload on staff and IT while improving response times and making it easier to audit and maintain the entire system.",
+            whatWeOfferBlocks: [
+                { title: "Unified management platform", description: "All subsystems run on one platform with custom layout and health dashboards. Each role can have a tailored viewing panel while IT gains a clear view of system and device status. Edge and central storage options give you flexibility in how you retain and archive video and events.", bullets: ["Single platform for video, access, and alarm", "Custom viewing panel per role", "System and device health at a glance", "Flexible edge and central storage options"], imageUrl: "images/solution-detail/photo8.jpg" },
+                { title: "Remote audit and evidence", description: "Quick retrieval and archiving of video and events support audits and incident response. Visualized reports and network topology help teams understand status and resolve issues faster. Remote audit of all sites from one place reduces the need for on-site visits and speeds up compliance and investigations.", bullets: ["Record retrieval and evidence classification", "Remote audit of all sites from one place", "Visualized reports and topology for faster decisions", "Support for scheduled backup and long-term archiving"], imageUrl: "images/solution-detail/photo16.jpg" }
+            ]
+        }
+    ],
+    'classroom-hub': [
+        { whatWeOfferIntro: "Our Classroom Hub extends real classrooms to digital and virtual ones, bridging gaps between teaching and learning. Smart teaching tools and easy-to-use software help educators deliver more engaging lessons and reach more students. Teachers can move beyond traditional chalk and whiteboard to create rich, interactive content and share it across devices and classrooms.", whatWeOfferBlocks: [
+            { title: "Interactive flat panel", description: "A digital teaching tool that integrates touch controls, HD display, and access to third-party teaching resources. Teachers can create rich digital instruction and collaborate with students on one device. The panel supports multiple users at once and connects easily to personal devices for wireless projection and content sharing.", bullets: ["Up to 20-point IR touch for multi-user interaction", "Wireless projection from smartphone, tablet, or PC", "Filters blue light to protect students' eyes", "Abundant third-party teaching resources and apps"], imageUrl: "images/solution-detail/photo14.jpg" },
+            { title: "Flexible whiteboard software", description: "Create and share digital instruction with powerful visual experiences. Openness to third-party apps and multi-terminal projection supports a wide range of teaching styles and content. Educators can explore more possibilities than with a traditional blackboard while keeping lessons engaging and easy to follow.", bullets: ["Explore more possibilities with third-party apps", "Powerful visual experiences beyond traditional blackboard", "Multi-terminal projection support for group work", "Flexible program creation and publishing"], imageUrl: "images/solution-detail/photo33.jpg" }
+        ]},
+        { whatWeOfferIntro: "Remote learning solutions share class instruction with students who are not in the classroom. Professional AI-enabled cameras and software keep engagement high and setup simple, with compatibility for mainstream conferencing tools.", whatWeOfferBlocks: [
+            { title: "Teacher camera and ClassIn", description: "Share teaching scenarios and courseware in real time with students who are not in the classroom.", bullets: ["Camera tracking and close-up shot", "High definition images from teacher and panel", "Works with Zoom, Webex and more"], imageUrl: "images/solution-detail/photo34.jpg" },
+            { title: "Smooth view switching", description: "Switch from teacher to whiteboard in excellent image quality for an immersive environment.", bullets: ["Up to 1080p quality", "Simple configuration", "High compatibility"], imageUrl: "images/solution-detail/photo35.jpg" }
+        ]},
+        { whatWeOfferIntro: "Multi-classroom learning enables synchronized teaching among multiple classrooms so more students can access the best educational content.", whatWeOfferBlocks: [
+            { title: "Synchronized teaching", description: "Teaching materials, audio and annotations on the Interactive Flat Panel sync to other classrooms in real time.", bullets: ["Main classroom interacts with three secondary classrooms", "ClassLink for flexible teaching views", "Same level of resources for remote areas"], imageUrl: "images/solution-detail/photo14.jpg" },
+            { title: "Student feedback", description: "Teachers can notice all students' feedback in main and secondary classrooms to guarantee quality.", bullets: ["Better engagement", "Gauge reaction to lessons", "Improve teaching quality"], imageUrl: "images/solution-detail/photo13.jpg" }
+        ]},
+        { whatWeOfferIntro: "FocSign software enables batch configuration and central management of multiple Interactive Flat Panels across schools.", whatWeOfferBlocks: [
+            { title: "Batch configuration", description: "Remotely manage multiple panels: parameter setting, information display, and rapid installation of applications.", bullets: ["One-click install for multiple devices", "Short messages to multiple devices", "Remote shutdown, reboot, restore"], imageUrl: "images/solution-detail/photo8.jpg" },
+            { title: "Administrative efficiency", description: "Boost administrative efficiency and make the most of classroom time with centralized control.", bullets: ["Two information display modes", "Rapid delivery of updates", "Power saving and safety"], imageUrl: "images/solution-detail/photo16.jpg" }
+        ]}
+    ],
+    'parking-lots': [
+        { whatWeOfferIntro: "Smooth entry and exit with authorized license plates and easy-to-retrieve vehicle records for efficient parking management. Our solutions help reduce rush hour congestion, simplify evidence collection when disputes arise, and give operators clear visibility into vehicle flow and occupancy. Whether you run a single lot or many sites, the same platform can support flexible fee rules, remote center calling, and detailed reporting.", whatWeOfferBlocks: [
+            { title: "Entrance & Exit management", description: "ANPR-empowered products support block-list alarm, vehicle counting, and hands-free passage so that authorized vehicles move through quickly while unauthorized or flagged vehicles are identified. Rush hour congestion is reduced and staff can focus on exceptions rather than every vehicle.", bullets: ["Rush hour congestion relief and smoother flow", "Simplified evidence collection for disputes", "Vehicle records and retrieval with fuzzy plate match", "Support for remote center calling when booth is off-duty"], imageUrl: "images/solution-detail/photo10.jpg" },
+            { title: "Vehicle records", description: "Recording of vehicle license plates, images, and video with fuzzy match and event filter makes it easy to find a vehicle of interest and resolve disputes. Manual license correction and blocklist management give operators the control they need for daily operations.", bullets: ["Call remote center when booth is off-duty", "Manual license correction and barrier control", "Blocklist alarm and passing vehicle monitoring", "Statistics and reports for operational insight"], imageUrl: "images/solution-detail/photo18.jpg" }
+        ]},
+        { whatWeOfferIntro: "Indoor parking guidance helps drivers find vacant spaces quickly and locate their vehicle with self-service inquiry and multi-color indications. Parking guidance cameras feed real-time occupancy data so that signs and indicators always show accurate counts. In large or multi-level car parks, this reduces circling time and stress and improves throughput during peak hours.", whatWeOfferBlocks: [
+            { title: "Parking guidance system", description: "Display vacant parking spaces in each direction with data from parking guidance cameras. The system improves rush hour efficiency and gives drivers a clear view of where spaces are available without having to drive every aisle.", bullets: ["Improved rush hour efficiency and less circling", "Self-service inquiry of vehicle location", "Multi-color light indications for quick scanning", "Real-time occupancy per zone and level"], imageUrl: "images/solution-detail/photo10.jpg" },
+            { title: "Visual guidance", description: "Full-cycle visual guidance so drivers quickly find spaces and locate where they parked. Display numbers and locations of available spaces with clear directions, reducing time spent searching and making large car parks easier to navigate.", bullets: ["Display numbers and locations of available spaces", "Direction to free spaces and wayfinding", "Less stress in large car parks", "Find-my-car self-service inquiry"], imageUrl: "images/solution-detail/photo18.jpg" }
+        ]},
+        { whatWeOfferIntro: "Flexible parking fee rules and retrievable payment records support most fee policies and help speed up operations while preventing loss. Discounts, coupons, cards, and tickets can be configured to match your business rules, and payment data is stored for reporting and dispute resolution. Intuitive data-driven management and anti-fraud features give operators better control over revenue and exceptions.", whatWeOfferBlocks: [
+            { title: "Fee rule configuration", description: "Support for discount, coupon, card and ticket cost management and personalized payment rules. Pay at Exit, prepay at toll station, or account top-up are supported, with license plate record linkage and automatic receipt display for a smooth customer experience.", bullets: ["Pay at Exit, prepay at toll station or account top-up", "License plate record support and receipt display", "Discount, coupon, and membership rules", "Commonly-used fee configuration templates"], imageUrl: "images/solution-detail/photo10.jpg" },
+            { title: "Loss prevention", description: "Enhanced operation with data-driven management and anti-fraud tactics. Reports and dashboards highlight anomalies and exceptions so that loss prevention and revenue protection can be improved while keeping daily configuration simple.", bullets: ["Intuitive data-driven management and reporting", "Boost loss prevention and revenue protection", "Commonly-used fee configuration and overrides", "Audit trail for transactions and manual interventions"], imageUrl: "images/solution-detail/photo12.jpg" }
+        ]},
+        { whatWeOfferIntro: "Management statistics and detailed records for entry and exit, vehicle flow, and space utilization help operators maximize efficiency and resolve disputes quickly with clear evidence.", whatWeOfferBlocks: [
+            { title: "Operation and transaction reports", description: "Detailed entry and exit records, statistics on vehicle flow, and space utilization support daily operations and audits. Video and plate records provide reliable evidence for disputes.", bullets: ["Video record for dispute settlement", "Vehicle records retrieval with plate recognition", "Customizable access rules and reporting"], imageUrl: "images/solution-detail/photo8.jpg" },
+            { title: "Visual management", description: "Diverse reports and dashboards help explore operational insights and optimize effectiveness across the parking site.", bullets: ["Charges and visual management", "Operational insights for better decisions", "Efficient parking operation and revenue tracking"], imageUrl: "images/solution-detail/photo16.jpg" }
+        ]}
+    ],
+    'urban-roadways': [
+        { whatWeOfferIntro: "Our Urban Roadways solution provides multi-scene monitoring and unlawful driving supervision to reduce violations, protect citizens, and keep city roads safe. Intelligent software and high-definition evidence support consistent enforcement and faster response. Live video at intersections and key locations captures violations and collects evidence that can be used for citations and dispute resolution, while all-in-one and flexible deployment options adapt to different sites and budgets.", whatWeOfferBlocks: [
+            { title: "Intersection violation detection", description: "Live video at intersections captures violations and collects high-definition evidence. Cameras can also act as a visible warning to drivers who break traffic rules.", bullets: ["Standardize law enforcement and reduce disputes", "Detect red light running, wrong-way driving, and more", "Abundant vehicle data: LPR, color, brand, type"], imageUrl: "images/solution-detail/photo17.jpg" },
+            { title: "All-in-one and flexible deployment", description: "Solutions with capture units or all-rounder traffic cameras adapt to different sites and budgets. Signal detectors and strobe lights integrate for complete intersection coverage.", bullets: ["All-in-one design to reduce installation costs", "Multiple violation types from one system", "Evidence and alerts for timely response"], imageUrl: "images/solution-detail/photo18.jpg" }
+        ]},
+        { whatWeOfferIntro: "Speed monitoring and traffic data detection help manage traffic lanes more safely and efficiently. Real-time speed calculation and traffic flow analysis support enforcement and smarter traffic guidance.", whatWeOfferBlocks: [
+            { title: "Speed monitoring system", description: "Calculate vehicle speeds in real time and collect evidence of speeding for deterrence and law enforcement. High accuracy and flexible deployment support both fixed and portable use.", bullets: ["Standardize law enforcement and reduce manual disputes", "Warn drivers in advance at tunnels and critical sections", "Abundant vehicle feature data and forensic evidence"], imageUrl: "images/solution-detail/photo18.jpg" },
+            { title: "Traffic information detection", description: "Live traffic data helps traffic police make better decisions. Detect and report road status—smooth, slow, or congested—and forecast flow to relieve congestion.", bullets: ["Real-time traffic conditions for better guidance", "Forecast traffic flow and detect congestion", "Data on flow, speed, queue, and occupancy"], imageUrl: "images/solution-detail/photo20.jpg" }
+        ]},
+        { whatWeOfferIntro: "Bus lane monitoring captures violations and collects evidence so bus lanes stay clear. Automatic upload and vehicle feature detection support efficient, remote enforcement.", whatWeOfferBlocks: [
+            { title: "Bus lane monitoring", description: "24/7 video captures bus lane violations and collects evidence. Vehicle feature detection and illegal parking detection help keep bus lanes clear and support enforcement.", bullets: ["Standardize law enforcement and ease strain on personnel", "Automatic image upload of violating vehicles", "Wide-area coverage with clear close-up images"], imageUrl: "images/solution-detail/photo36.jpg" },
+            { title: "Illegal parking detection", description: "Accurate detection of illegally parked vehicles with ultra-clear close-up images. Auto-switching and multi-scene detection cover wide areas.", bullets: ["Support automatic upload for evidence management", "Vehicle feature data: LPR, color, type", "Keep bus lanes and roadside clear"], imageUrl: "images/solution-detail/photo1.jpg" }
+        ]},
+        { whatWeOfferIntro: "Urban roadside space is limited; extended parking and lack of enforcement create congestion. Live video captures roadside parking violations and collects high-definition evidence for remote management and citations.", whatWeOfferBlocks: [
+            { title: "Urban roadside parking management", description: "Live video 24/7 captures parking violations and collects high-definition evidence. Accurate detection of parked vehicles with clear imagery supports remote enforcement.", bullets: ["Reduce illegal parking on urban roadsides", "Video-based remote detection and management", "Structured data for quick search and evidence"], imageUrl: "images/solution-detail/photo1.jpg" },
+            { title: "Enforcement efficiency", description: "Standardize law enforcement and prevent congestion. Keep vehicles moving and free roadside space for short-stay and emergency use.", bullets: ["Prevent traffic congestion and keep flow smooth", "Evidence for citations and disputes", "Reduce extended parking violations"], imageUrl: "images/solution-detail/photo18.jpg" }
+        ]},
+        { whatWeOfferIntro: "Yellow box junctions at intersections and near schools or hospitals must stay clear. Live video captures violations and collects evidence, acting as a visible warning and supporting consistent enforcement.", whatWeOfferBlocks: [
+            { title: "Yellow box junction violation detection", description: "Live video at yellow box junctions captures violations and collects evidence. Systems act as a visible warning to drivers and support consistent enforcement.", bullets: ["Improve safety and order at intersections", "Reduce violations and accident rates", "Vehicle feature data for evidence and search"], imageUrl: "images/solution-detail/photo17.jpg" },
+            { title: "Congestion and compliance", description: "Detect vehicles entering the yellow box when congestion is present. Regulate traffic and provide safety guarantees for drivers and pedestrians.", bullets: ["Standardize law enforcement", "Prevent conflicts between police and citizens", "Clear evidence for dispute resolution"], imageUrl: "images/solution-detail/photo18.jpg" }
+        ]},
+        { whatWeOfferIntro: "Gore areas guide drivers to prescribed routes; crossing them increases accidents and congestion. 24/7 video captures violations and records the full process at ramps for enforcement and safety.", whatWeOfferBlocks: [
+            { title: "Gore area crossing detection", description: "24/7 video at gore areas captures crossing violations and records the full violation process. Regulate driving behavior at ramps and reduce accidents.", bullets: ["Standardize law enforcement processes", "Reduce disputes from manual intervention", "Full violation process recorded for evidence"], imageUrl: "images/solution-detail/photo17.jpg" },
+            { title: "Ramp and approach safety", description: "Abundant vehicle feature data supports LPR, color, type, and brand. Reduce ramp violations and improve traffic safety at entrances and exits.", bullets: ["Regulate driving at ramps and reduce accident ratio", "Quick evidence for incident resolution", "Support for entrance and exit ramp monitoring"], imageUrl: "images/solution-detail/photo18.jpg" }
+        ]},
+        { whatWeOfferIntro: "Command centers need to manage large numbers of devices and complex processes. Our software and hardware are integrated as one full-stack system, with a modular and customizable platform for all urban roadway scenarios.", whatWeOfferBlocks: [
+            { title: "Command center platform", description: "Comprehend real-time urban road status for smart decision-making and efficient enforcement. Centralize huge amounts of complex data with dashboards, alarm management, and violation handling.", bullets: ["Centralized system for all devices and resources", "Vehicle attribute search and alarm center", "Statistics analysis and key information dashboards"], imageUrl: "images/solution-detail/photo8.jpg" },
+            { title: "Violation and incident management", description: "Manage violations with improved enforcement efficiency. Rapidly locate vehicles and handle incidents with clear evidence and workflow integration.", bullets: ["Violation management and enforcement efficiency", "Quick vehicle location by plate or attributes", "Unified view of road status and events"], imageUrl: "images/solution-detail/photo16.jpg" }
+        ]}
+    ],
+    'stores': [
+        { whatWeOfferIntro: "We combine reliable video security with intelligent analytics to support daily store management. From entrance to checkout, our solutions help you understand customer flow, prevent loss, and improve service—with clear evidence when you need it. Precise customer-visit data and traffic analysis at the entrance help optimize operations and marketing, while AI-powered tools can evaluate the effectiveness of campaigns and monitor approaching risks so staff can act before incidents occur.", whatWeOfferBlocks: [
+            { title: "Customer traffic analytics", description: "Precise customer-visit data and traffic analysis at the entrance help optimize operations and marketing. Evaluate the effectiveness of campaigns and monitor approaching risks with AI-powered tools. Multi-camera statistics and configurable reports support various aspects of store performance, from walk-in rates to peak-hour patterns.", bullets: ["Multi-camera statistics and report exporting", "Evaluate marketing events and walk-in rates", "Configurable reports for various aspects", "Peak-hour and zone-level traffic insights"], imageUrl: "images/solution-detail/photo19.jpg" },
+            { title: "Enhanced loss prevention", description: "Identify suspicious individuals and receive early alerts for known shoplifters. Real-time alarm via mobile app and VIP or risk notification keep staff informed without disrupting customers. Video verification is available for every alert so that responses are accurate and evidence is ready for follow-up or law enforcement.", bullets: ["Identify suspicious people via AI recognition", "Shoplifter alarm and early alerts", "Real-time alarm and video verification", "VIP and risk notification to staff devices"], imageUrl: "images/solution-detail/photo12.jpg" }
+        ]},
+        { whatWeOfferIntro: "Parking and indoor guidance create a strong first impression and reduce congestion. Non-stop entry and exit, flexible payment, and easy vehicle location help customers start their visit smoothly.", whatWeOfferBlocks: [
+            { title: "Entrance & exit management", description: "Smooth entry and exit with ANPR and flexible payment options. Simplified evidence collection and detailed vehicle records support operations and dispute resolution.", bullets: ["Automatic license plate recognition and recording", "Flexible parking fee payment, online or offline", "Quick, convenient payment and traffic efficiency"], imageUrl: "images/solution-detail/photo10.jpg" },
+            { title: "Indoor parking guidance", description: "Help customers find available spaces and locate their vehicle quickly. Visualized maps and multi-color indications improve rush-hour efficiency and reduce stress in large lots.", bullets: ["Visualized map on vehicle inquiry terminal", "Multi-color light indications of space status", "Vacant spaces on guidance screens"], imageUrl: "images/solution-detail/photo18.jpg" }
+        ]},
+        { whatWeOfferIntro: "Shopping area security and analytics protect staff, customers, and assets while supporting layout and merchandising decisions. Wide-area HD video and heat-map analysis help you understand how customers move and engage.", whatWeOfferBlocks: [
+            { title: "Video security", description: "No blind spots with wide-area HD coverage. Emergency handling and two-way video intercom add an extra layer of safety and support.", bullets: ["24/7 high-quality video and all-day protection", "Dual-direction monitoring and PTZ options", "360° panoramic and fisheye options"], imageUrl: "images/solution-detail/photo13.jpg" },
+            { title: "Heat-map and analytics", description: "Understand customer distribution and dwell time. Use graphical reports to adjust layout, shelving, and service quality for better engagement and sales.", bullets: ["Graphical reports of frequency and dwell time", "Identify high-attention spots", "Arrange shelves and promotions by data"], imageUrl: "images/solution-detail/photo30.jpg" }
+        ]},
+        { whatWeOfferIntro: "At the cashier, video security supports transaction verification, queue management, and loss prevention. Visual verification and timely alarms help shorten wait times and resolve disputes quickly.", whatWeOfferBlocks: [
+            { title: "Visual verification", description: "Video verification for POS transaction records and search by transaction keywords with fuzzy match. Increase efficiency when investigating disputes and resolving customer issues.", bullets: ["Video verification for POS transaction records", "Search by transaction keywords, fuzzy match", "Visual audit to resolve disputes faster"], imageUrl: "images/solution-detail/photo27.jpg" },
+            { title: "Queue and loss prevention", description: "Optimize queuing experience with automatic alarm on queue overrun or when staff is insufficient. Integrate with EAS or intrusion alarm to verify shoplifted items and reduce loss.", bullets: ["Shorter wait times and better experience", "Flexible detection areas and HD low-light video", "Real-time alarm on mobile or web client"], imageUrl: "images/solution-detail/photo12.jpg" }
+        ]},
+        { whatWeOfferIntro: "Inventory and back-office areas benefit from access control, 24/7 video, and early alarms. Touch-free access, temperature and intrusion detection, and video verification help prevent loss and respond to incidents quickly.", whatWeOfferBlocks: [
+            { title: "Access and alarm", description: "Touch-free, anti-spoofing access with video verification. Temperature anomaly and intrusion alarms with instant push and HD video for verification.", bullets: ["Video verification for temperature, intrusion, access", "Wireless alarm detectors, easy to deploy", "Early pre-warnings for fire and threats"], imageUrl: "images/solution-detail/photo15.jpg" },
+            { title: "24/7 coverage", description: "Wide-area HD video and optional thermal imaging for cold storage and sensitive areas. All-round coverage with fisheye and multi-lens options.", bullets: ["24/7 wide area HD video", "Cryogenic camera for cold storage", "Fisheye and multi-lens for full coverage"], imageUrl: "images/solution-detail/photo3.jpg" }
+        ]},
+        { whatWeOfferIntro: "IT and control rooms combine multiple subsystems. A unified platform with customizable UI and clear dashboards helps operators manage video, access, alarm, and attendance from one place—with remote audit and evidence when needed.", whatWeOfferBlocks: [
+            { title: "Unified management & dashboard", description: "All subsystems on one platform with custom layout and health monitoring. High-clarity displays and video walls for visualized management.", bullets: ["Centralized management of video, access, alarm, attendance", "System and device health dashboards", "Custom UI and bird's-eye view"], imageUrl: "images/solution-detail/photo8.jpg" },
+            { title: "Remote audit", description: "Picture and video audit for different requirements. Remotely check the situation of the store for audits with captured images and zoom for details.", bullets: ["Picture and video audit for different needs", "Captured images from multiple angles", "Zoom to view details remotely"], imageUrl: "images/solution-detail/photo16.jpg" }
+        ]}
+    ]
+};
+
+function imgFor(title, scenario) {
+    const base = scenario ? 'images/solution-detail/' + scenario + '/' : 'images/solution-detail/shared/';
     const t = (title || '').toLowerCase();
-    if (t.includes('parking')) return IMG.parking;
-    if (t.includes('lobby')) return IMG.lobby;
-    if (t.includes('reception')) return IMG.reception;
-    if (t.includes('indoor') || t.includes('public')) return IMG.indoor;
-    if (t.includes('meeting')) return IMG.meeting;
-    if (t.includes('inventory') || t.includes('warehouse')) return IMG.warehouse;
-    if (t.includes('perimeter')) return IMG.perimeter;
-    if (t.includes('control')) return IMG.control;
-    return IMG.default;
+    if (t.includes('parking')) return base + IMG.parking;
+    if (t.includes('lobby')) return base + IMG.lobby;
+    if (t.includes('reception')) return base + IMG.reception;
+    if (t.includes('indoor') || t.includes('public')) return base + IMG.indoor;
+    if (t.includes('meeting')) return base + IMG.meeting;
+    if (t.includes('inventory') || t.includes('warehouse')) return base + IMG.warehouse;
+    if (t.includes('perimeter')) return base + IMG.perimeter;
+    if (t.includes('control')) return base + IMG.control;
+    if (t.includes('intersection')) return base + IMG.intersection;
+    if (t.includes('traffic') || t.includes('lane')) return base + IMG.traffic;
+    if (t.includes('bus lane') || t.includes('bus stop')) return base + IMG.bus;
+    if (t.includes('classroom') || t.includes('in-class')) return base + IMG.classroom;
+    if (t.includes('entrance') && t.includes('store')) return base + IMG.store;
+    if (t.includes('highway')) return base + IMG.highway;
+    if (t.includes('tunnel')) return base + IMG.tunnel;
+    if (t.includes('solar')) return base + IMG.array;
+    if (t.includes('pipeline')) return base + IMG.pipeline;
+    if (t.includes('dam') || t.includes('reservoir')) return base + IMG.dam;
+    if (t.includes('turbine')) return base + IMG.turbine;
+    if (t.includes('oilfield') || t.includes('well site')) return base + IMG.oilfield;
+    if (t.includes('offshore') || t.includes('platform')) return base + IMG.offshore;
+    if (t.includes('transmission') || t.includes('line inspection')) return base + IMG.transmission;
+    if (t.includes('cashier')) return base + IMG.cashier;
+    if (t.includes('command')) return base + IMG.command;
+    if (t.includes('roadside') || t.includes('urban roadside')) return base + IMG.roadside;
+    if (t.includes('showroom')) return base + IMG.showroom;
+    if (t.includes('conference') || t.includes('conferencing')) return base + IMG.conference;
+    if (t.includes('substation') || t.includes('equipment area')) return base + IMG.substation;
+    if (t.includes('shopping') || t.includes('mall')) return base + IMG.mall;
+    if (t.includes('passenger')) return base + IMG.passenger;
+    if (t.includes('driving cabin')) return base + IMG.driving;
+    if (t.includes('entryway') || t.includes('entry')) return base + IMG.entryway;
+    if (t.includes('operation center')) return base + IMG.operation;
+    if (t.includes('anomaly')) return base + IMG.anomaly;
+    if (t.includes('flow') || t.includes('counting')) return base + IMG.flow;
+    if (t.includes('voice') || t.includes('broadcast')) return base + IMG.voice;
+    if (t.includes('guidance')) return base + IMG.guidance;
+    if (t.includes('analytics')) return base + IMG.analytics;
+    if (t.includes('advertising') || t.includes('display')) return base + IMG.advertising;
+    if (t.includes('general security')) return base + IMG.security;
+    if (t.includes('ramp')) return base + IMG.ramp;
+    if (t.includes('shoulder')) return base + IMG.shoulder;
+    if (t.includes('toll')) return base + IMG.toll;
+    if (t.includes('gore')) return base + IMG.gore;
+    if (t.includes('yellow box')) return base + IMG.yellow;
+    if (t.includes('remote learning')) return base + IMG.remote;
+    if (t.includes('central management')) return base + IMG.central;
+    if (t.includes('multi-classroom')) return base + IMG.multi;
+    if (t.includes('dock')) return base + IMG.dock;
+    if (t.includes('parcel')) return base + IMG.parcel;
+    if (t.includes('array area')) return base + IMG.array;
+    if (t.includes('inverter')) return base + IMG.inverter;
+    if (t.includes('switchyard')) return base + IMG.switchyard;
+    if (t.includes('valve')) return base + IMG.valve;
+    if (t.includes('crossing')) return base + IMG.crossing;
+    if (t.includes('line inspection') || t.includes('tower')) return base + IMG.line;
+    if (t.includes('corridor')) return base + IMG.corridor;
+    return base + IMG.default;
 }
 
-function renderSectionContent(section) {
-    const benefits = section.benefits || [];
-    const benefitsHtml = benefits.map(b => {
-        const items = (b.items || []).map(i => `<li class="text-gray-600 text-sm md:text-base">${i}</li>`).join('');
-        return `<div class="bg-gray-50/80 rounded-xl p-4 md:p-5"><p class="font-semibold text-gray-900 mb-2">${b.title}</p><ul class="list-disc list-inside space-y-1.5">${items}</ul></div>`;
-    }).join('');
-    const features = (section.features || []).map(f => `<li class="text-gray-600 text-sm md:text-base">${f}</li>`).join('');
-    const img1 = section.challengeImg1Url || imgFor(section.challengeImg1 || section.title);
-    const img2 = section.challengeImg2Url || imgFor(section.challengeImg2 || section.title);
+function renderSectionContent(section, scenario) {
+    const img1 = section.challengeImg1Url || imgFor(section.challengeImg1 || section.title, scenario);
+    const img2 = section.challengeImg2Url || imgFor(section.challengeImg2 || section.title, scenario);
     const cap1 = (section.challengeImg1 || '').replace(/"/g, '&quot;');
     const cap2 = (section.challengeImg2 || '').replace(/"/g, '&quot;');
-    return `<article class="scenario-section-article text-gray-900">
-        <h2 class="text-2xl md:text-3xl font-bold mb-8 pb-4 border-b border-gray-200">${section.title}</h2>
-        <h3 class="text-lg font-semibold text-gray-900 mb-3">Challenges</h3>
-        <p class="text-gray-600 text-base md:text-lg leading-relaxed mb-8">${section.challenges}</p>
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 mb-10">
-            <div class="rounded-xl overflow-hidden shadow-md border border-gray-100">
-                <img src="${img1}" alt="${cap1}" class="w-full h-48 md:h-56 object-cover" loading="lazy"/>
-                <p class="p-3 text-center text-sm font-medium text-gray-700 bg-white">${cap1 || '—'}</p>
-            </div>
-            <div class="rounded-xl overflow-hidden shadow-md border border-gray-100">
-                <img src="${img2}" alt="${cap2}" class="w-full h-48 md:h-56 object-cover" loading="lazy"/>
-                <p class="p-3 text-center text-sm font-medium text-gray-700 bg-white">${cap2 || '—'}</p>
-            </div>
-        </div>
-        <h3 class="text-lg font-semibold text-gray-900 mb-3">What we offer</h3>
-        <p class="text-gray-600 text-base md:text-lg leading-relaxed mb-8">${section.whatWeOffer}</p>
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-10 pt-6 border-t border-gray-200">
-            <div><h4 class="text-base font-semibold text-gray-900 mb-4">Benefits</h4><div class="space-y-4">${benefitsHtml}</div></div>
-            <div><h4 class="text-base font-semibold text-gray-900 mb-4">Features</h4><ul class="list-disc list-inside space-y-2">${features}</ul></div>
-        </div>
-    </article>`;
+
+    var whatWeOfferHtml = '';
+    var blocks = section.whatWeOfferBlocks;
+    function buildOfferBlock(block, idx, img1Fallback, img2Fallback) {
+        var imageLeft = idx % 2 === 0;
+        var imgUrl = block.imageUrl || (idx === 0 ? img1Fallback : img2Fallback) || imgFor(block.title || section.title, scenario);
+        var bullets = (block.bullets || []).map(function(b) { return '<li>' + b + '</li>'; }).join('');
+        var blockClass = 'what-we-offer-block' + (imageLeft ? '' : ' what-we-offer-block--image-right');
+        var content = '<div class="what-we-offer-block-content">' +
+            '<h4 class="what-we-offer-block-title">' + (block.title || '') + '</h4>' +
+            (block.description ? '<p class="what-we-offer-block-desc">' + block.description + '</p>' : '') +
+            (bullets ? '<ul class="what-we-offer-block-list">' + bullets + '</ul>' : '') + '</div>';
+        var imgBlock = '<div class="what-we-offer-block-image"><img src="' + imgUrl + '" alt="' + (block.title || '').replace(/"/g, '&quot;') + '" loading="lazy"/></div>';
+        return '<div class="' + blockClass + '">' + (imageLeft ? imgBlock + content : content + imgBlock) + '</div>';
+    }
+    if (blocks && blocks.length > 0) {
+        var intro = (section.whatWeOfferIntro != null && section.whatWeOfferIntro !== '') ? section.whatWeOfferIntro : section.whatWeOffer;
+        whatWeOfferHtml = '<div class="what-we-offer-section">' +
+            '<h3 class="what-we-offer-title">What we offer</h3>' +
+            (intro ? '<p class="what-we-offer-intro">' + intro + '</p>' : '') +
+            blocks.map(function(block, idx) { return buildOfferBlock(block, idx, img1, img2); }).join('') +
+            '</div>';
+    } else {
+        var fallbackBlocks = [];
+        if (section.benefits && section.benefits.length >= 2 && section.whatWeOffer) {
+            fallbackBlocks = [
+                { title: section.benefits[0].title, description: section.whatWeOffer, bullets: section.benefits[0].items || [], imageUrl: img1 },
+                { title: section.benefits[1].title, description: '', bullets: section.benefits[1].items || [], imageUrl: img2 }
+            ];
+        }
+        if (fallbackBlocks.length >= 2) {
+            whatWeOfferHtml = '<div class="what-we-offer-section">' +
+                '<h3 class="what-we-offer-title">What we offer</h3>' +
+                (section.whatWeOffer ? '<p class="what-we-offer-intro">' + section.whatWeOffer + '</p>' : '') +
+                fallbackBlocks.map(function(block, idx) { return buildOfferBlock(block, idx, img1, img2); }).join('') +
+                '</div>';
+        } else {
+            whatWeOfferHtml = '<div class="pt-8 border-t border-gray-200"><h3 class="text-lg font-semibold text-gray-900 mb-3">What we offer</h3><p class="text-gray-600 text-base md:text-lg leading-relaxed">' + (section.whatWeOffer || '') + '</p></div>';
+        }
+    }
+
+    return '<article class="scenario-section-article text-gray-900">' +
+        '<h2 class="text-2xl md:text-3xl font-bold mb-8 pb-4 border-b border-gray-200">' + section.title + '</h2>' +
+        '<h3 class="text-lg font-semibold text-gray-900 mb-3">Challenges</h3>' +
+        '<p class="text-gray-600 text-base md:text-lg leading-relaxed mb-8">' + (section.challenges || '') + '</p>' +
+        '<div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 mb-10">' +
+            '<div class="rounded-xl overflow-hidden shadow-md border border-gray-100"><img src="' + img1 + '" alt="' + cap1 + '" class="w-full h-48 md:h-56 object-cover" loading="lazy"/><p class="p-3 text-center text-sm font-medium text-gray-700 bg-white">' + (cap1 || '—') + '</p></div>' +
+            '<div class="rounded-xl overflow-hidden shadow-md border border-gray-100"><img src="' + img2 + '" alt="' + cap2 + '" class="w-full h-48 md:h-56 object-cover" loading="lazy"/><p class="p-3 text-center text-sm font-medium text-gray-700 bg-white">' + (cap2 || '—') + '</p></div>' +
+        '</div>' +
+        '<div class="pt-8 border-t border-gray-200">' + whatWeOfferHtml + '</div>' +
+    '</article>';
 }

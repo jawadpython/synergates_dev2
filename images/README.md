@@ -1,117 +1,140 @@
 # Image Directory Structure
 
-This directory contains all images organized by page for easy management and replacement.
+All website images are organized by **page name** so you can find and replace them easily.
 
 ## Folder Structure
 
 ```
 images/
-├── index/          # Homepage images
-├── about/          # About page images
-├── contact/        # Contact page images
-├── solutions/      # Solutions page images
-├── industries/     # Industries page images
-├── projects/       # Projects page images
-└── common/         # Shared images (logos, icons, etc.)
+├── index/           # Homepage (index.html)
+├── about/           # About page (about.html)
+├── contact/         # Contact page (contact.html)
+├── industries/      # Industries page (industries.html)
+├── projects/        # Projects page (projects.html)
+├── solutions/       # Solutions listing (solutions.html) – scenario card thumbnails
+└── solution-detail/ # Solution detail (solution-detail.html)
+    ├── apartments/           # Apartments solution images
+    ├── factories/           # Factories solution images
+    ├── classroom-hub/       # Classroom Hub images
+    ├── urban-roadways/      # Urban Roadways images
+    ├── offices/             # Office Buildings images
+    ├── stores/              # Stores images
+    ├── bus-stop/            # Bus Stop images
+    ├── car-dealerships/     # Car Dealerships images
+    ├── conference-rooms/    # Conference Rooms images
+    ├── construction-site/    # Construction Site images
+    ├── electrical-substations/
+    ├── gas-stations/
+    ├── highways/
+    ├── hotels/
+    ├── monitoring-center/
+    ├── parking-lots/
+    ├── schools/
+    ├── shopping-malls/
+    ├── transit-bus-onboard/
+    ├── warehouses/
+    ├── onshore-oilfields/
+    ├── supermarkets/
+    ├── offshore-oil-platform/
+    ├── transmission-line-inspection/
+    ├── pipeline-inspection/
+    ├── solar-farms/
+    └── hydroelectric-power-plants/
 ```
 
-## Image Files by Page
+## Images by Page
 
 ### index/ (Homepage)
-- `hero-background.jpg` - Hero section background image
-- `company-intro.jpg` - Company introduction section image
-- `enterprise-security.jpg` - Enterprise Security solution card image
-- `network-infrastructure.jpg` - Network Infrastructure solution card image
-- `cloud-solutions.jpg` - Cloud Solutions card image
-
-**Usage in HTML:**
-- Hero section: `images/index/hero-background.jpg`
-- Company intro: `images/index/company-intro.jpg`
-- Solution cards: `images/index/enterprise-security.jpg`, etc.
+| File | Usage |
+|------|-------|
+| `hero-background.jpg` | Hero section background |
+| `company-intro.jpg` | Company introduction section |
+| `enterprise-security.jpg` | Enterprise Security card |
+| `network-infrastructure.jpg` | Network Infrastructure card |
+| `cloud-solutions.jpg` | Cloud Solutions card |
 
 ### about/ (About Page)
-- `office-building.jpg` - Office building image for company overview
-- `team-collaboration.jpg` - Team collaboration image
-
-**Usage in HTML:**
-- Company overview: `images/about/office-building.jpg`
-- Team section: `images/about/team-collaboration.jpg`
+| File | Usage |
+|------|-------|
+| `office-building.jpg` | Company overview image |
 
 ### contact/ (Contact Page)
-- `contact-office.jpg` - Contact office image
-
-**Usage in HTML:**
-- Contact section: `images/contact/contact-office.jpg`
-
-### solutions/ (Solutions Page)
-- `security-solution.jpg` - Security solution image
-- `network-solution.jpg` - Network solution image
-- `cloud-solution.jpg` - Cloud solution image
-
-**Usage in HTML:**
-- Solution cards: `images/solutions/security-solution.jpg`, etc.
+| File | Usage |
+|------|-------|
+| `contact-office.jpg` | Contact section image |
 
 ### industries/ (Industries Page)
-- `enterprise-industry.jpg` - Enterprise industry image
-- `retail-industry.jpg` - Retail industry image
-- `manufacturing-industry.jpg` - Manufacturing industry image
-
-**Usage in HTML:**
-- Industry cards: `images/industries/enterprise-industry.jpg`, etc.
+Currently no images. Add images here when needed.
 
 ### projects/ (Projects Page)
-- `airport-security.jpg` - Airport security project image
-- `hotel-resort.jpg` - Hotel/resort project image
-- `hospital-medical.jpg` - Hospital/medical project image
-- `retail-store.jpg` - Retail store project image
-- `manufacturing-facility.jpg` - Manufacturing facility project image
-- `school-education.jpg` - School/education project image
-- `bank-financial.jpg` - Bank/financial project image
-- `government-building.jpg` - Government building project image
+| File | Usage |
+|------|-------|
+| `airport-security.jpg` | Airport security project |
+| `hotel-resort.jpg` | Hotel/resort project |
+| `hospital-medical.jpg` | Hospital project |
+| `school-education.jpg` | School project |
+| `bank-financial.jpg` | Bank project |
+| `manufacturing-facility.jpg` | Manufacturing project |
+| `government-building.jpg` | Government building project |
 
-**Usage in HTML:**
-- Project cards: `images/projects/airport-security.jpg`, etc.
+### solutions/ (Solutions Listing Page)
+Scenario card thumbnails (PNG files):
+- `Factories.png`, `Classroom hub.png`, `Urban roadways.png`, `Office Buildings.png`
+- `Supermarkets.png`, `Bus Stop.png`, `Car Dealerships.png`, `Conference Rooms.png`
+- `Construction Site.png`, `Electrical Substations.png`, `Gas Stations.png`, `Highways.png`
+- `Hotels.png`, `Monitoring Center.png`, `Parking Lots.png`, `Schools.png`
+- `Shopping Malls.png`, `Transit Bus On-board.png`, `Warehouses.png`
+- `Onshore Oilfields.png`, `Transmission Line Inspection.png`, `Pipeline Inspection.png`
+- `Solar Farms.png`, `Hydroelectric Power Plants.png`
 
-### common/ (Shared Images)
-Currently empty. Use this folder for:
-- Logo files
-- Favicon
-- Icons used across multiple pages
-- Background patterns
+Apartments card: `images/solution-detail/apartments/buldingimage.webp`
 
-## Image Specifications
+### solution-detail/ (Solution Detail Page – one folder per solution)
+Each solution has its own folder. To change images for a specific solution, edit that folder only.
 
-All images are optimized for web use:
-- Format: JPEG
-- Quality: 80% (optimized for web)
-- Dimensions: Vary by usage (see individual files)
-- Max width: 1920px for hero images, 800px for cards
+| Scenario folder | Contents |
+|-----------------|----------|
+| `apartments/` | `buldingimage.webp` (diagram) + photo1.jpg–photo9.jpg |
+| `factories/` | Challenge and “What we offer” images |
+| `classroom-hub/` | Challenge and “What we offer” images |
+| `urban-roadways/` | Challenge and “What we offer” images |
+| … (all 27 scenarios) | Same structure |
 
-## Replacing Images
+## Important: One Folder = One Page’s Images Only
 
-To replace an image:
+Each folder contains **only** the images used on that page. No shared or duplicate images.
 
-1. **Identify the page** - Check which folder contains the image
-2. **Find the image file** - Locate the specific image file in the appropriate folder
-3. **Replace the file** - Keep the same filename and format
-4. **Update if needed** - If changing filename, update the HTML reference
+- **index/** – 5 images (hero, company-intro, 3 solution cards)
+- **about/** – 1 image (office-building.jpg)
+- **contact/** – 1 image (contact-office.jpg)
+- **projects/** – 7 project images
+- **industries/** – empty (no images on industries page)
+- **solutions/** – scenario card thumbnails (PNG) only
+- **solution-detail/{scenario}/** – only images shown on that solution’s detail page
 
-### Example:
-To replace the homepage hero image:
-1. Go to `images/index/`
-2. Replace `hero-background.jpg` with your new image (keep the same name)
-3. Or update `index.html` if using a different filename
+## How to Replace an Image
 
-## Image Sources
+1. **Find the page** – Check the table above for the correct folder.
+2. **Replace the file** – Put your new image in that folder with the **same filename**.
+3. **Done** – No code changes needed if you keep the same filename.
 
-Images are sourced from Unsplash (free stock photos):
-- All images are free to use commercially
-- No attribution required
-- High-quality professional images
+### Example
+To change the **Factories** solution images:
+1. Go to `images/solution-detail/factories/`
+2. Replace `photo1.jpg`, `photo2.jpg`, etc. with your images (keep the same filenames)
 
-## Notes
+To change the **Apartments** diagram:
+1. Go to `images/solution-detail/apartments/`
+2. Replace `buldingimage.webp` with your new diagram
 
-- All images are stored locally in the project
-- Image paths are relative to the HTML files
-- Use descriptive filenames to identify image purpose
-- Maintain consistent image dimensions for similar sections
+## Downloading and Organizing Stock Images
+
+```bash
+# 1. Download Unsplash images
+node scripts/download-solution-images.js
+
+# 2. Copy to each scenario folder
+node scripts/organize-solution-images.js
+```
+
+Step 1 saves images as `photo1.jpg` through `photo36.jpg`. Step 2 copies them into each scenario subfolder so you can customize images per solution.
