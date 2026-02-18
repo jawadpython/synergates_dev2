@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Comprehensive technology and security solutions for different industries and scenarios. Enterprise-grade solutions for businesses of all sizes.">
     <meta name="keywords" content="enterprise solutions, industry solutions, technology solutions, security solutions, SMB solutions, business solutions">
-    <title>Solutions - TechSec Solutions</title>
+    <title>Solutions - Synergates</title>
     
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -17,48 +17,50 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body class="bg-white">
-    <!-- Navigation -->
-    <nav class="bg-white border-b border-gray-200 fixed w-full top-0 z-50">
+    <!-- Navigation: fixed size, same 6 links + EN/FR + phone on all pages -->
+    <nav class="site-nav bg-white border-b border-gray-200 fixed w-full top-0 z-50 shadow-sm">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-16">
-                <div class="flex items-center">
+                <div class="flex items-center flex-shrink-0">
                     <a href="index.html" class="flex items-center space-x-3">
-                        <!-- Logo Placeholder -->
                         <div class="w-10 h-10 bg-blue-600 rounded flex items-center justify-center">
-                            <span class="text-white font-bold text-lg">TS</span>
+                            <span class="text-white font-bold text-lg">S</span>
                         </div>
-                        <span class="text-xl font-semibold text-gray-900">TechSec</span>
+                        <span class="text-xl font-semibold text-gray-900" data-i18n="common.brand">SYNERGATES</span>
                     </a>
                 </div>
-                
-                <!-- Desktop Menu -->
-                <div class="hidden md:flex items-center space-x-8">
-                    <a href="index.html" class="text-gray-700 hover:text-gray-900 font-medium transition-colors">Home</a>
-                    <a href="solutions.html" class="text-blue-600 font-medium">Solutions</a>
-                    <a href="industries.html" class="text-gray-700 hover:text-gray-900 font-medium transition-colors">Industries</a>
-                    <a href="projects.html" class="text-gray-700 hover:text-gray-900 font-medium transition-colors">Projects</a>
-                    <a href="about.html" class="text-gray-700 hover:text-gray-900 font-medium transition-colors">About</a>
-                    <a href="contact.html" class="text-gray-700 hover:text-gray-900 font-medium transition-colors">Contact</a>
-                    <a href="contact.html" class="ml-4 bg-blue-600 text-white px-5 py-2 rounded font-medium hover:bg-blue-700 transition-colors">Get Started</a>
+                <div class="nav-desktop hidden md:flex items-center space-x-5 flex-nowrap">
+                    <a href="index.html" class="nav-link text-gray-700 hover:text-gray-900 font-medium transition-colors whitespace-nowrap" data-i18n="common.home">Accueil</a>
+                    <a href="solutions.html" class="nav-link text-blue-600 font-medium whitespace-nowrap" data-i18n="common.solutions">Solutions</a>
+                    <a href="projects.html" class="nav-link text-gray-700 hover:text-gray-900 font-medium transition-colors whitespace-nowrap" data-i18n="common.projects">Projets</a>
+                    <a href="about.html" class="nav-link text-gray-700 hover:text-gray-900 font-medium transition-colors whitespace-nowrap" data-i18n="common.about">À propos</a>
+                    <a href="contact.html" class="nav-link text-gray-700 hover:text-gray-900 font-medium transition-colors whitespace-nowrap" data-i18n="common.contact">Contact</a>
+                    <a href="faq.html" class="nav-link text-gray-700 hover:text-gray-900 font-medium transition-colors whitespace-nowrap" data-i18n="common.faq">FAQ</a>
+                    <div class="flex items-center gap-2 ml-1 flex-shrink-0" role="group" aria-label="Language">
+                        <button type="button" data-lang-btn="en" class="lang-btn px-2 py-1 text-sm rounded hover:bg-gray-100">EN</button>
+                        <span class="text-gray-400">|</span>
+                        <button type="button" data-lang-btn="fr" class="lang-btn px-2 py-1 text-sm rounded hover:bg-gray-100">FR</button>
+                    </div>
+                    <a href="tel:+212522096855" class="nav-link ml-2 text-gray-700 hover:text-gray-900 font-medium flex-shrink-0 whitespace-nowrap"><i class="fas fa-phone mr-1"></i><span class="nav-phone">+212 522 09 68 55</span></a>
                 </div>
-                
-                <!-- Mobile Menu Button -->
-                <button id="mobile-menu-btn" class="md:hidden text-gray-700 focus:outline-none p-2" aria-label="Toggle menu">
+                <button id="mobile-menu-btn" class="nav-mobile-btn md:hidden text-gray-700 focus:outline-none p-2" aria-label="Toggle menu">
                     <i class="fas fa-bars text-2xl"></i>
                 </button>
             </div>
         </div>
-        
-        <!-- Mobile Menu -->
         <div id="mobile-menu" class="hidden md:hidden bg-white border-t shadow-lg">
             <div class="px-4 pt-2 pb-4 space-y-1">
-                <a href="index.html" class="block px-4 py-3 text-gray-700 hover:bg-gray-100 rounded-lg">Home</a>
-                <a href="solutions.html" class="block px-4 py-3 text-blue-600 bg-blue-50 rounded-lg font-medium">Solutions</a>
-                <a href="industries.html" class="block px-4 py-3 text-gray-700 hover:bg-gray-100 rounded-lg">Industries</a>
-                <a href="projects.html" class="block px-4 py-3 text-gray-700 hover:bg-gray-100 rounded-lg">Projects</a>
-                <a href="about.html" class="block px-4 py-3 text-gray-700 hover:bg-gray-100 rounded-lg">About</a>
-                <a href="contact.html" class="block px-4 py-3 text-gray-700 hover:bg-gray-100 rounded-lg">Contact</a>
-                <a href="contact.html" class="block px-4 py-3 bg-blue-600 text-white rounded-lg text-center font-medium mt-2">Get Started</a>
+                <a href="index.html" class="block px-4 py-3 text-gray-700 hover:bg-gray-100 rounded-lg" data-i18n="common.home">Accueil</a>
+                <a href="solutions.html" class="block px-4 py-3 text-blue-600 bg-blue-50 rounded-lg font-medium" data-i18n="common.solutions">Solutions</a>
+                <a href="projects.html" class="block px-4 py-3 text-gray-700 hover:bg-gray-100 rounded-lg" data-i18n="common.projects">Projets</a>
+                <a href="about.html" class="block px-4 py-3 text-gray-700 hover:bg-gray-100 rounded-lg" data-i18n="common.about">À propos</a>
+                <a href="contact.html" class="block px-4 py-3 text-gray-700 hover:bg-gray-100 rounded-lg" data-i18n="common.contact">Contact</a>
+                <a href="faq.html" class="block px-4 py-3 text-gray-700 hover:bg-gray-100 rounded-lg" data-i18n="common.faq">FAQ</a>
+                <div class="flex justify-center gap-2 py-2">
+                    <button type="button" data-lang-btn="en" class="lang-btn px-3 py-1 text-sm rounded">EN</button>
+                    <button type="button" data-lang-btn="fr" class="lang-btn px-3 py-1 text-sm rounded">FR</button>
+                </div>
+                <a href="tel:+212522096855" class="block px-4 py-3 text-center font-medium">+212 522 09 68 55</a>
             </div>
         </div>
     </nav>
@@ -67,15 +69,9 @@
     <section class="pt-16 md:pt-20 lg:pt-24 py-16 sm:py-20 md:py-24 bg-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-3xl mx-auto mb-16">
-                <h1 class="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4 leading-tight">
-                    Solutions by Scenario
-                </h1>
-                <p class="text-xl md:text-2xl text-blue-600 font-semibold mb-6">
-                    Focused on each business process
-                </p>
-                <p class="text-base md:text-lg text-gray-600 leading-relaxed">
-                    Each industry consists of a finite number of scenarios. We believe that the key to the success of an entire solution is its ability to meet the requirements and challenges in each scenario. That's why we keep digging into the basic needs and untapped demands scenario by scenario, and direct our best engineering to offer dedicated solutions there.
-                </p>
+                <h1 class="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4 leading-tight" data-i18n="solutions.title">Solutions by Scenario</h1>
+                <p class="text-xl md:text-2xl text-blue-600 font-semibold mb-6" data-i18n="solutions.subtitle">Focused on each business process</p>
+                <p class="text-base md:text-lg text-gray-600 leading-relaxed" data-i18n="solutions.intro">Each industry consists of a finite number of scenarios. We believe that the key to the success of an entire solution is its ability to meet the requirements and challenges in each scenario. That's why we keep digging into the basic needs and untapped demands scenario by scenario, and direct our best engineering to offer dedicated solutions there.</p>
             </div>
 
             <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-6 md:gap-8">
@@ -83,190 +79,190 @@
                     <div class="aspect-[1.6] rounded-lg overflow-hidden bg-gray-100 mb-3 shadow-sm group-hover:shadow-md transition-shadow">
                         <img src="images/solution-detail/apartments/buldingimage.webp" alt="Apartments" class="w-full h-full object-cover" loading="lazy">
                     </div>
-                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors">Apartments</p>
-                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1">Secure entry &amp; exit, video security, and unified management for residential buildings.</p>
+                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors" data-i18n="solutions.apartments">Apartments</p>
+                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1" data-i18n="solutions.apartmentsDesc">Secure entry &amp; exit, video security, and unified management for residential buildings.</p>
                 </a>
                 <a href="solution-detail.html?scenario=factories" class="group block">
                     <div class="aspect-[1.6] rounded-lg overflow-hidden bg-gray-100 mb-3 shadow-sm group-hover:shadow-md transition-shadow">
                         <img src="images/solutions/Factories.png" alt="Factories" class="w-full h-full object-cover" loading="lazy">
                     </div>
-                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors">Factories</p>
-                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1">Vehicle and visitor management, workshop security, warehouse and perimeter protection.</p>
+                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors" data-i18n="solutions.factories">Factories</p>
+                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1" data-i18n="solutions.factoriesDesc">Vehicle and visitor management, workshop security, warehouse and perimeter protection.</p>
                 </a>
                 <a href="solution-detail.html?scenario=classroom-hub" class="group block">
                     <div class="aspect-[1.6] rounded-lg overflow-hidden bg-gray-100 mb-3 shadow-sm group-hover:shadow-md transition-shadow">
                         <img src="images/solutions/Classroom%20hub.png" alt="Classroom Hub" class="w-full h-full object-cover" loading="lazy">
                     </div>
-                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors">Classroom Hub</p>
-                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1">Digital teaching tools, remote learning, and multi-classroom instruction.</p>
+                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors" data-i18n="solutions.classroomHub">Classroom Hub</p>
+                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1" data-i18n="solutions.classroomHubDesc">Digital teaching tools, remote learning, and multi-classroom instruction.</p>
                 </a>
                 <a href="solution-detail.html?scenario=urban-roadways" class="group block">
                     <div class="aspect-[1.6] rounded-lg overflow-hidden bg-gray-100 mb-3 shadow-sm group-hover:shadow-md transition-shadow">
                         <img src="images/solutions/Urban%20roadways.png" alt="Urban Roadways" class="w-full h-full object-cover" loading="lazy">
                     </div>
-                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors">Urban Roadways</p>
-                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1">Multi-scene monitoring, violation detection, and traffic management for city roads.</p>
+                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors" data-i18n="solutions.urbanRoadways">Urban Roadways</p>
+                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1" data-i18n="solutions.urbanRoadwaysDesc">Multi-scene monitoring, violation detection, and traffic management for city roads.</p>
                 </a>
                 <a href="solution-detail.html?scenario=offices" class="group block">
                     <div class="aspect-[1.6] rounded-lg overflow-hidden bg-gray-100 mb-3 shadow-sm group-hover:shadow-md transition-shadow">
                         <img src="images/solutions/Office%20Buildings.png" alt="Offices" class="w-full h-full object-cover" loading="lazy">
                     </div>
-                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors">Offices</p>
-                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1">Vehicle management, visitor handling, indoor security, and unified control platform.</p>
+                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors" data-i18n="solutions.offices">Offices</p>
+                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1" data-i18n="solutions.officesDesc">Vehicle management, visitor handling, indoor security, and unified control platform.</p>
                 </a>
                 <a href="solution-detail.html?scenario=stores" class="group block">
                     <div class="aspect-[1.6] rounded-lg overflow-hidden bg-gray-100 mb-3 shadow-sm group-hover:shadow-md transition-shadow">
                         <img src="images/solutions/Supermarkets.png" alt="Stores" class="w-full h-full object-cover" loading="lazy">
                     </div>
-                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors">Stores</p>
-                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1">Video security and analytics for entrances, parking, shopping areas, and checkout.</p>
+                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors" data-i18n="solutions.stores">Stores</p>
+                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1" data-i18n="solutions.storesDesc">Video security and analytics for entrances, parking, shopping areas, and checkout.</p>
                 </a>
                 <a href="solution-detail.html?scenario=bus-stop" class="group block">
                     <div class="aspect-[1.6] rounded-lg overflow-hidden bg-gray-100 mb-3 shadow-sm group-hover:shadow-md transition-shadow">
                         <img src="images/solutions/Bus%20Stop.png" alt="Bus Stop" class="w-full h-full object-cover" loading="lazy">
                     </div>
-                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors">Bus Stop</p>
-                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1">AI analytics, video security, and central management for transit stops.</p>
+                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors" data-i18n="solutions.busStop">Bus Stop</p>
+                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1" data-i18n="solutions.busStopDesc">AI analytics, video security, and central management for transit stops.</p>
                 </a>
                 <a href="solution-detail.html?scenario=car-dealerships" class="group block">
                     <div class="aspect-[1.6] rounded-lg overflow-hidden bg-gray-100 mb-3 shadow-sm group-hover:shadow-md transition-shadow">
                         <img src="images/solutions/Car%20Dealerships.png" alt="Car Dealerships" class="w-full h-full object-cover" loading="lazy">
                     </div>
-                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors">Car Dealerships</p>
-                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1">Video security, access control, and displays for showrooms and lots.</p>
+                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors" data-i18n="solutions.carDealerships">Car Dealerships</p>
+                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1" data-i18n="solutions.carDealershipsDesc">Video security, access control, and displays for showrooms and lots.</p>
                 </a>
                 <a href="solution-detail.html?scenario=conference-rooms" class="group block">
                     <div class="aspect-[1.6] rounded-lg overflow-hidden bg-gray-100 mb-3 shadow-sm group-hover:shadow-md transition-shadow">
                         <img src="images/solutions/Conference%20Rooms.png" alt="Conference Rooms" class="w-full h-full object-cover" loading="lazy">
                     </div>
-                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors">Conference Rooms</p>
-                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1">HD conferencing and collaboration for small to large meeting spaces.</p>
+                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors" data-i18n="solutions.conferenceRooms">Conference Rooms</p>
+                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1" data-i18n="solutions.conferenceRoomsDesc">HD conferencing and collaboration for small to large meeting spaces.</p>
                 </a>
                 <a href="solution-detail.html?scenario=construction-site" class="group block">
                     <div class="aspect-[1.6] rounded-lg overflow-hidden bg-gray-100 mb-3 shadow-sm group-hover:shadow-md transition-shadow">
                         <img src="images/solutions/Construction%20Site.png" alt="Construction Site" class="w-full h-full object-cover" loading="lazy">
                     </div>
-                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors">Construction Site</p>
-                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1">Vehicle access, key area security, and progress monitoring for sites.</p>
+                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors" data-i18n="solutions.constructionSite">Construction Site</p>
+                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1" data-i18n="solutions.constructionSiteDesc">Vehicle access, key area security, and progress monitoring for sites.</p>
                 </a>
                 <a href="solution-detail.html?scenario=electrical-substations" class="group block">
                     <div class="aspect-[1.6] rounded-lg overflow-hidden bg-gray-100 mb-3 shadow-sm group-hover:shadow-md transition-shadow">
                         <img src="images/solutions/Electrical%20Substations.png" alt="Electrical Substations" class="w-full h-full object-cover" loading="lazy">
                     </div>
-                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors">Electrical Substations</p>
-                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1">Perimeter, equipment monitoring, and control room management for substations.</p>
+                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors" data-i18n="solutions.electricalSubstations">Electrical Substations</p>
+                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1" data-i18n="solutions.electricalSubstationsDesc">Perimeter, equipment monitoring, and control room management for substations.</p>
                 </a>
                 <a href="solution-detail.html?scenario=gas-stations" class="group block">
                     <div class="aspect-[1.6] rounded-lg overflow-hidden bg-gray-100 mb-3 shadow-sm group-hover:shadow-md transition-shadow">
                         <img src="images/solutions/Gas%20Stations.png" alt="Gas Stations" class="w-full h-full object-cover" loading="lazy">
                     </div>
-                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors">Gas Stations</p>
-                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1">Security across fueling zones, store, and back-office areas.</p>
+                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors" data-i18n="solutions.gasStations">Gas Stations</p>
+                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1" data-i18n="solutions.gasStationsDesc">Security across fueling zones, store, and back-office areas.</p>
                 </a>
                 <a href="solution-detail.html?scenario=highways" class="group block">
                     <div class="aspect-[1.6] rounded-lg overflow-hidden bg-gray-100 mb-3 shadow-sm group-hover:shadow-md transition-shadow">
                         <img src="images/solutions/Highways.png" alt="Highways" class="w-full h-full object-cover" loading="lazy">
                     </div>
-                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors">Highways</p>
-                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1">Toll, traffic lanes, ramps, tunnels, and command center solutions.</p>
+                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors" data-i18n="solutions.highways">Highways</p>
+                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1" data-i18n="solutions.highwaysDesc">Toll, traffic lanes, ramps, tunnels, and command center solutions.</p>
                 </a>
                 <a href="solution-detail.html?scenario=hotels" class="group block">
                     <div class="aspect-[1.6] rounded-lg overflow-hidden bg-gray-100 mb-3 shadow-sm group-hover:shadow-md transition-shadow">
                         <img src="images/solutions/Hotels.png" alt="Hotels" class="w-full h-full object-cover" loading="lazy">
                     </div>
-                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors">Hotels</p>
-                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1">Video security, displays, alarm systems, and unified platform for hospitality.</p>
+                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors" data-i18n="solutions.hotels">Hotels</p>
+                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1" data-i18n="solutions.hotelsDesc">Video security, displays, alarm systems, and unified platform for hospitality.</p>
                 </a>
                 <a href="solution-detail.html?scenario=monitoring-center" class="group block">
                     <div class="aspect-[1.6] rounded-lg overflow-hidden bg-gray-100 mb-3 shadow-sm group-hover:shadow-md transition-shadow">
                         <img src="images/solutions/Monitoring%20Center.png" alt="Monitoring Center" class="w-full h-full object-cover" loading="lazy">
                     </div>
-                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors">Monitoring Center</p>
-                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1">Unified video wall, centralized management, and remote site visibility.</p>
+                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors" data-i18n="solutions.monitoringCenter">Monitoring Center</p>
+                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1" data-i18n="solutions.monitoringCenterDesc">Unified video wall, centralized management, and remote site visibility.</p>
                 </a>
                 <a href="solution-detail.html?scenario=parking-lots" class="group block">
                     <div class="aspect-[1.6] rounded-lg overflow-hidden bg-gray-100 mb-3 shadow-sm group-hover:shadow-md transition-shadow">
                         <img src="images/solutions/Parking%20Lots.png" alt="Parking Lots" class="w-full h-full object-cover" loading="lazy">
                     </div>
-                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors">Parking Lots</p>
-                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1">Entry and exit, guidance, fee rules, and vehicle records management.</p>
+                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors" data-i18n="solutions.parkingLots">Parking Lots</p>
+                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1" data-i18n="solutions.parkingLotsDesc">Entry and exit, guidance, fee rules, and vehicle records management.</p>
                 </a>
                 <a href="solution-detail.html?scenario=schools" class="group block">
                     <div class="aspect-[1.6] rounded-lg overflow-hidden bg-gray-100 mb-3 shadow-sm group-hover:shadow-md transition-shadow">
                         <img src="images/solutions/Schools.png" alt="Schools" class="w-full h-full object-cover" loading="lazy">
                     </div>
-                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors">Schools</p>
-                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1">Vehicle and pedestrian flow, perimeter, classrooms, and control room.</p>
+                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors" data-i18n="solutions.schools">Schools</p>
+                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1" data-i18n="solutions.schoolsDesc">Vehicle and pedestrian flow, perimeter, classrooms, and control room.</p>
                 </a>
                 <a href="solution-detail.html?scenario=shopping-malls" class="group block">
                     <div class="aspect-[1.6] rounded-lg overflow-hidden bg-gray-100 mb-3 shadow-sm group-hover:shadow-md transition-shadow">
                         <img src="images/solutions/Shopping%20Malls.png" alt="Shopping Malls" class="w-full h-full object-cover" loading="lazy">
                     </div>
-                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors">Shopping Malls</p>
-                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1">Security, traffic analytics, displays, and parking management.</p>
+                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors" data-i18n="solutions.shoppingMalls">Shopping Malls</p>
+                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1" data-i18n="solutions.shoppingMallsDesc">Security, traffic analytics, displays, and parking management.</p>
                 </a>
                 <a href="solution-detail.html?scenario=transit-bus-onboard" class="group block">
                     <div class="aspect-[1.6] rounded-lg overflow-hidden bg-gray-100 mb-3 shadow-sm group-hover:shadow-md transition-shadow">
                         <img src="images/solutions/Transit%20Bus%20On-board.png" alt="Transit Bus On-board" class="w-full h-full object-cover" loading="lazy">
                     </div>
-                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors">Transit Bus On-board</p>
-                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1">On-board safety, driver assistance, and central management for buses.</p>
+                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors" data-i18n="solutions.transitBusOnboard">Transit Bus On-board</p>
+                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1" data-i18n="solutions.transitBusOnboardDesc">On-board safety, driver assistance, and central management for buses.</p>
                 </a>
                 <a href="solution-detail.html?scenario=warehouses" class="group block">
                     <div class="aspect-[1.6] rounded-lg overflow-hidden bg-gray-100 mb-3 shadow-sm group-hover:shadow-md transition-shadow">
                         <img src="images/solutions/Warehouses.png" alt="Warehouses" class="w-full h-full object-cover" loading="lazy">
                     </div>
-                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors">Warehouses</p>
-                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1">Video, access control, dock management, and parcel tracking.</p>
+                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors" data-i18n="solutions.warehouses">Warehouses</p>
+                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1" data-i18n="solutions.warehousesDesc">Video, access control, dock management, and parcel tracking.</p>
                 </a>
                 <a href="solution-detail.html?scenario=onshore-oilfields" class="group block">
                     <div class="aspect-[1.6] rounded-lg overflow-hidden bg-gray-100 mb-3 shadow-sm group-hover:shadow-md transition-shadow">
                         <img src="images/solutions/Onshore%20Oilfields.png" alt="Onshore Oilfields" class="w-full h-full object-cover" loading="lazy">
                     </div>
-                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors">Onshore Oilfields</p>
-                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1">Perimeter, equipment, pipeline, and control center for oil and gas.</p>
+                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors" data-i18n="solutions.onshoreOilfields">Onshore Oilfields</p>
+                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1" data-i18n="solutions.onshoreOilfieldsDesc">Perimeter, equipment, pipeline, and control center for oil and gas.</p>
                 </a>
                 <a href="solution-detail.html?scenario=supermarkets" class="group block">
                     <div class="aspect-[1.6] rounded-lg overflow-hidden bg-gray-100 mb-3 shadow-sm group-hover:shadow-md transition-shadow">
                         <img src="images/solutions/Supermarkets.png" alt="Supermarkets" class="w-full h-full object-cover" loading="lazy">
                     </div>
-                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors">Supermarkets</p>
-                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1">Video security and analytics for store operations and layout.</p>
+                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors" data-i18n="solutions.supermarkets">Supermarkets</p>
+                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1" data-i18n="solutions.supermarketsDesc">Video security and analytics for store operations and layout.</p>
                 </a>
                 <a href="solution-detail.html?scenario=offshore-oil-platform" class="group block">
                     <div class="aspect-[1.6] rounded-lg overflow-hidden bg-gray-100 mb-3 shadow-sm group-hover:shadow-md transition-shadow">
                         <img src="images/solutions/Onshore%20Oilfields.png" alt="Offshore Oil Platform" class="w-full h-full object-cover" loading="lazy">
                     </div>
-                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors">Offshore Oil Platform</p>
-                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1">Platform perimeter, critical equipment, and control room for offshore sites.</p>
+                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors" data-i18n="solutions.offshoreOilPlatform">Offshore Oil Platform</p>
+                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1" data-i18n="solutions.offshoreOilPlatformDesc">Platform perimeter, critical equipment, and control room for offshore sites.</p>
                 </a>
                 <a href="solution-detail.html?scenario=transmission-line-inspection" class="group block">
                     <div class="aspect-[1.6] rounded-lg overflow-hidden bg-gray-100 mb-3 shadow-sm group-hover:shadow-md transition-shadow">
                         <img src="images/solutions/Transmission%20Line%20Inspection.png" alt="Transmission Line Inspection" class="w-full h-full object-cover" loading="lazy">
                     </div>
-                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors">Transmission Line Inspection</p>
-                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1">Line inspection, tower monitoring, and command center operations.</p>
+                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors" data-i18n="solutions.transmissionLineInspection">Transmission Line Inspection</p>
+                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1" data-i18n="solutions.transmissionLineInspectionDesc">Line inspection, tower monitoring, and command center operations.</p>
                 </a>
                 <a href="solution-detail.html?scenario=pipeline-inspection" class="group block">
                     <div class="aspect-[1.6] rounded-lg overflow-hidden bg-gray-100 mb-3 shadow-sm group-hover:shadow-md transition-shadow">
                         <img src="images/solutions/Pipeline%20Inspection.png" alt="Pipeline Inspection" class="w-full h-full object-cover" loading="lazy">
                     </div>
-                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors">Pipeline Inspection</p>
-                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1">Route surveillance, valve stations, crossing protection, and control center.</p>
+                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors" data-i18n="solutions.pipelineInspection">Pipeline Inspection</p>
+                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1" data-i18n="solutions.pipelineInspectionDesc">Route surveillance, valve stations, crossing protection, and control center.</p>
                 </a>
                 <a href="solution-detail.html?scenario=solar-farms" class="group block">
                     <div class="aspect-[1.6] rounded-lg overflow-hidden bg-gray-100 mb-3 shadow-sm group-hover:shadow-md transition-shadow">
                         <img src="images/solutions/Solar%20Farms.png" alt="Solar Farms" class="w-full h-full object-cover" loading="lazy">
                     </div>
-                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors">Solar Farms</p>
-                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1">Perimeter, array monitoring, inverter protection, and control room.</p>
+                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors" data-i18n="solutions.solarFarms">Solar Farms</p>
+                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1" data-i18n="solutions.solarFarmsDesc">Perimeter, array monitoring, inverter protection, and control room.</p>
                 </a>
                 <a href="solution-detail.html?scenario=hydroelectric-power-plants" class="group block">
                     <div class="aspect-[1.6] rounded-lg overflow-hidden bg-gray-100 mb-3 shadow-sm group-hover:shadow-md transition-shadow">
                         <img src="images/solutions/Hydroelectric%20Power%20Plants.png" alt="Hydroelectric Power Plants" class="w-full h-full object-cover" loading="lazy">
                     </div>
-                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors">Hydroelectric Power Plants</p>
-                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1">Dam, turbine hall, switchyard, perimeter, and control center.</p>
+                    <p class="text-center text-gray-800 font-medium text-sm md:text-base group-hover:text-blue-600 transition-colors" data-i18n="solutions.hydroelectricPowerPlants">Hydroelectric Power Plants</p>
+                    <p class="text-center text-gray-500 text-xs md:text-sm mt-1 px-1" data-i18n="solutions.hydroelectricPowerPlantsDesc">Dam, turbine hall, switchyard, perimeter, and control center.</p>
                 </a>
             </div>
         </div>
@@ -276,19 +272,11 @@
     <section class="py-20 md:py-28 bg-blue-600 text-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-3xl mx-auto">
-                <h2 class="text-3xl md:text-4xl font-bold mb-6">
-                    Need a Custom Solution?
-                </h2>
-                <p class="text-base md:text-lg text-blue-100 mb-10 max-w-2xl mx-auto">
-                    Our expert team specializes in designing and implementing tailored solutions that perfectly fit your unique business requirements and operational needs.
-                </p>
+                <h2 class="text-3xl md:text-4xl font-bold mb-6" data-i18n="solutions.ctaTitle">Need a Custom Solution?</h2>
+                <p class="text-base md:text-lg text-blue-100 mb-10 max-w-2xl mx-auto" data-i18n="solutions.ctaSubtitle">Our expert team specializes in designing and implementing tailored solutions that perfectly fit your unique business requirements and operational needs.</p>
                 <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
-                    <a href="contact.html" class="bg-white text-blue-600 px-8 py-3 rounded text-base font-medium hover:bg-gray-100 transition-colors">
-                        Contact Our Experts
-                    </a>
-                    <a href="projects.html" class="bg-transparent text-white border border-white/30 px-8 py-3 rounded text-base font-medium hover:border-white/50 transition-colors">
-                        View Case Studies
-                    </a>
+                    <a href="contact.html" class="bg-white text-blue-600 px-8 py-3 rounded text-base font-medium hover:bg-gray-100 transition-colors" data-i18n="solutions.contactExperts">Contact Our Experts</a>
+                    <a href="projects.html" class="bg-transparent text-white border border-white/30 px-8 py-3 rounded text-base font-medium hover:border-white/50 transition-colors" data-i18n="solutions.viewCaseStudies">View Case Studies</a>
                 </div>
             </div>
         </div>
@@ -302,64 +290,59 @@
                 <div>
                     <div class="flex items-center space-x-3 mb-4">
                         <div class="w-10 h-10 bg-blue-600 rounded flex items-center justify-center">
-                            <span class="text-white font-bold text-lg">TS</span>
-                        </div>
-                        <span class="text-xl font-semibold text-white">TechSec</span>
+<span class="text-white font-bold text-lg">S</span>
+                            </div>
+                            <span class="text-xl font-semibold text-white" data-i18n="common.brand">SYNERGATES</span>
                     </div>
-                    <p class="text-gray-400 mb-6 text-sm leading-relaxed">
-                        Leading provider of advanced technology and security solutions for businesses worldwide.
-                    </p>
+                    <p class="text-gray-400 mb-6 text-sm leading-relaxed" data-i18n="common.footerDesc">Intégrateur de solutions technologiques au Maroc et en Afrique.</p>
                     <div class="flex space-x-4">
-                        <a href="#" class="text-gray-400 hover:text-white transition-colors" aria-label="LinkedIn">
-                            <i class="fab fa-linkedin text-lg"></i>
-                        </a>
-                        <a href="#" class="text-gray-400 hover:text-white transition-colors" aria-label="Twitter">
-                            <i class="fab fa-twitter text-lg"></i>
-                        </a>
-                        <a href="#" class="text-gray-400 hover:text-white transition-colors" aria-label="Facebook">
-                            <i class="fab fa-facebook text-lg"></i>
-                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors" data-i18n-attr="aria-label:common.ariaLinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin text-lg"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors" data-i18n-attr="aria-label:common.ariaTwitter" aria-label="Twitter"><i class="fab fa-twitter text-lg"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors" data-i18n-attr="aria-label:common.ariaFacebook" aria-label="Facebook"><i class="fab fa-facebook text-lg"></i></a>
                     </div>
                 </div>
                 
                 <!-- Quick Links -->
                 <div>
-                    <h3 class="text-white font-semibold text-base mb-4">Quick Links</h3>
+                    <h3 class="text-white font-semibold text-base mb-4" data-i18n="common.quickLinks">Quick Links</h3>
                     <ul class="space-y-3 text-sm">
-                        <li><a href="solutions.html" class="text-gray-400 hover:text-white transition-colors">Solutions</a></li>
-                        <li><a href="industries.html" class="text-gray-400 hover:text-white transition-colors">Industries</a></li>
-                        <li><a href="projects.html" class="text-gray-400 hover:text-white transition-colors">Projects</a></li>
-                        <li><a href="about.html" class="text-gray-400 hover:text-white transition-colors">About Us</a></li>
-                        <li><a href="contact.html" class="text-gray-400 hover:text-white transition-colors">Contact</a></li>
+                        <li><a href="solutions.html" class="text-gray-400 hover:text-white transition-colors" data-i18n="common.solutions">Solutions</a></li>
+                        <li><a href="projects.html" class="text-gray-400 hover:text-white transition-colors" data-i18n="common.projects">Projects</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-white transition-colors" data-i18n="common.aboutUs">About Us</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-white transition-colors" data-i18n="common.contact">Contact</a></li>
                     </ul>
                 </div>
                 
                 <!-- Solutions -->
                 <div>
-                    <h3 class="text-white font-semibold text-base mb-4">Solutions</h3>
+                    <h3 class="text-white font-semibold text-base mb-4" data-i18n="common.solutions">Solutions</h3>
                     <ul class="space-y-3 text-sm">
-                        <li><a href="solutions.html#enterprise" class="text-gray-400 hover:text-white transition-colors">Enterprise Solutions</a></li>
-                        <li><a href="solutions.html#retail" class="text-gray-400 hover:text-white transition-colors">Retail Solutions</a></li>
-                        <li><a href="solutions.html#manufacturing" class="text-gray-400 hover:text-white transition-colors">Manufacturing</a></li>
-                        <li><a href="solutions.html#education" class="text-gray-400 hover:text-white transition-colors">Education</a></li>
+                        <li><a href="solutions.html#enterprise" class="text-gray-400 hover:text-white transition-colors" data-i18n="common.enterpriseSolutions">Enterprise Solutions</a></li>
+                        <li><a href="solutions.html#retail" class="text-gray-400 hover:text-white transition-colors" data-i18n="common.retailSolutions">Retail Solutions</a></li>
+                        <li><a href="solutions.html#manufacturing" class="text-gray-400 hover:text-white transition-colors" data-i18n="common.manufacturing">Manufacturing</a></li>
+                        <li><a href="solutions.html#education" class="text-gray-400 hover:text-white transition-colors" data-i18n="common.education">Education</a></li>
                     </ul>
                 </div>
                 
                 <!-- Contact Details -->
                 <div>
-                    <h3 class="text-white font-semibold text-base mb-4">Contact</h3>
+                    <h3 class="text-white font-semibold text-base mb-4" data-i18n="common.contact">Contact</h3>
                     <ul class="space-y-3 text-sm">
                         <li class="flex items-start">
                             <i class="fas fa-map-marker-alt mr-3 mt-1 text-gray-500"></i>
-                            <span class="text-gray-400">123 Business Park<br>Tech City, TC 12345<br>United States</span>
+                            <span class="text-gray-400">144 Rue M Smiha, Casablanca, Maroc</span>
                         </li>
                         <li class="flex items-center">
                             <i class="fas fa-phone mr-3 text-gray-500"></i>
-                            <a href="tel:+15551234567" class="text-gray-400 hover:text-white transition-colors">+1 (555) 123-4567</a>
+                            <a href="tel:+212660307007" class="text-gray-400 hover:text-white transition-colors">+212 660 30 70 07</a>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone mr-3 text-gray-500"></i>
+                            <a href="tel:+212522096855" class="text-gray-400 hover:text-white transition-colors">+212 522 09 68 55</a>
                         </li>
                         <li class="flex items-center">
                             <i class="fas fa-envelope mr-3 text-gray-500"></i>
-                            <a href="mailto:info@techsec.com" class="text-gray-400 hover:text-white transition-colors">info@techsec.com</a>
+                            <a href="mailto:info@synergates.ma" class="text-gray-400 hover:text-white transition-colors">info@synergates.ma</a>
                         </li>
                     </ul>
                 </div>
@@ -368,17 +351,19 @@
             <!-- Copyright -->
             <div class="border-t border-gray-800 pt-8">
                 <div class="flex flex-col md:flex-row justify-between items-center text-sm text-gray-500">
-                    <p>&copy; 2026 TechSec Solutions. All rights reserved.</p>
+                    <p data-i18n="footer.copyright">© 2022 par SYNERGATES.</p>
                     <div class="flex space-x-6 mt-4 md:mt-0">
-                        <a href="#" class="hover:text-gray-300 transition-colors">Privacy Policy</a>
-                        <a href="#" class="hover:text-gray-300 transition-colors">Terms of Service</a>
-                        <a href="#" class="hover:text-gray-300 transition-colors">Cookie Policy</a>
+                        <a href="#" class="hover:text-gray-300 transition-colors" data-i18n="common.privacyPolicy">Privacy Policy</a>
+                        <a href="#" class="hover:text-gray-300 transition-colors" data-i18n="common.termsOfService">Terms of Service</a>
+                        <a href="#" class="hover:text-gray-300 transition-colors" data-i18n="common.cookiePolicy">Cookie Policy</a>
                     </div>
                 </div>
             </div>
         </div>
     </footer>
 
+    <script>window.__SITE_BASE__=window.location.origin+((window.location.pathname.substring(0,window.location.pathname.lastIndexOf('/')+1))||'/');</script>
+    <script src="js/i18n.js"></script>
     <script src="js/main.js"></script>
 </body>
 </html>

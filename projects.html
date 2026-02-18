@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Explore our successful technology and security solution projects across various industries.">
     <meta name="keywords" content="projects, case studies, success stories, technology implementations, security projects">
-    <title>Projects - TechSec Solutions</title>
+    <title>Projects - Synergates</title>
     
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -17,48 +17,50 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body class="bg-white">
-    <!-- Navigation -->
-    <nav class="bg-white border-b border-gray-200 fixed w-full top-0 z-50">
+    <!-- Navigation: fixed size, same 6 links + EN/FR + phone on all pages -->
+    <nav class="site-nav bg-white border-b border-gray-200 fixed w-full top-0 z-50 shadow-sm">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-16">
-                <div class="flex items-center">
+                <div class="flex items-center flex-shrink-0">
                     <a href="index.html" class="flex items-center space-x-3">
-                        <!-- Logo Placeholder -->
                         <div class="w-10 h-10 bg-blue-600 rounded flex items-center justify-center">
-                            <span class="text-white font-bold text-lg">TS</span>
+                            <span class="text-white font-bold text-lg">S</span>
                         </div>
-                        <span class="text-xl font-semibold text-gray-900">TechSec</span>
+                        <span class="text-xl font-semibold text-gray-900" data-i18n="common.brand">SYNERGATES</span>
                     </a>
                 </div>
-                
-                <!-- Desktop Menu -->
-                <div class="hidden md:flex items-center space-x-8">
-                    <a href="index.html" class="text-gray-700 hover:text-gray-900 font-medium transition-colors">Home</a>
-                    <a href="solutions.html" class="text-gray-700 hover:text-gray-900 font-medium transition-colors">Solutions</a>
-                    <a href="industries.html" class="text-gray-700 hover:text-gray-900 font-medium transition-colors">Industries</a>
-                    <a href="projects.html" class="text-blue-600 font-medium">Projects</a>
-                    <a href="about.html" class="text-gray-700 hover:text-gray-900 font-medium transition-colors">About</a>
-                    <a href="contact.html" class="text-gray-700 hover:text-gray-900 font-medium transition-colors">Contact</a>
-                    <a href="contact.html" class="ml-4 bg-blue-600 text-white px-5 py-2 rounded font-medium hover:bg-blue-700 transition-colors">Get Started</a>
+                <div class="nav-desktop hidden md:flex items-center space-x-5 flex-nowrap">
+                    <a href="index.html" class="nav-link text-gray-700 hover:text-gray-900 font-medium transition-colors whitespace-nowrap" data-i18n="common.home">Accueil</a>
+                    <a href="solutions.html" class="nav-link text-gray-700 hover:text-gray-900 font-medium transition-colors whitespace-nowrap" data-i18n="common.solutions">Solutions</a>
+                    <a href="projects.html" class="nav-link text-blue-600 font-medium whitespace-nowrap" data-i18n="common.projects">Projets</a>
+                    <a href="about.html" class="nav-link text-gray-700 hover:text-gray-900 font-medium transition-colors whitespace-nowrap" data-i18n="common.about">À propos</a>
+                    <a href="contact.html" class="nav-link text-gray-700 hover:text-gray-900 font-medium transition-colors whitespace-nowrap" data-i18n="common.contact">Contact</a>
+                    <a href="faq.html" class="nav-link text-gray-700 hover:text-gray-900 font-medium transition-colors whitespace-nowrap" data-i18n="common.faq">FAQ</a>
+                    <div class="flex items-center gap-2 ml-1 flex-shrink-0" role="group" aria-label="Language">
+                        <button type="button" data-lang-btn="en" class="lang-btn px-2 py-1 text-sm rounded hover:bg-gray-100">EN</button>
+                        <span class="text-gray-400">|</span>
+                        <button type="button" data-lang-btn="fr" class="lang-btn px-2 py-1 text-sm rounded hover:bg-gray-100">FR</button>
+                    </div>
+                    <a href="tel:+212522096855" class="nav-link ml-2 text-gray-700 hover:text-gray-900 font-medium flex-shrink-0 whitespace-nowrap"><i class="fas fa-phone mr-1"></i><span class="nav-phone">+212 522 09 68 55</span></a>
                 </div>
-                
-                <!-- Mobile Menu Button -->
-                <button id="mobile-menu-btn" class="md:hidden text-gray-700 focus:outline-none p-2" aria-label="Toggle menu">
+                <button id="mobile-menu-btn" class="nav-mobile-btn md:hidden text-gray-700 focus:outline-none p-2" aria-label="Toggle menu">
                     <i class="fas fa-bars text-2xl"></i>
                 </button>
             </div>
         </div>
-        
-        <!-- Mobile Menu -->
         <div id="mobile-menu" class="hidden md:hidden bg-white border-t shadow-lg">
             <div class="px-4 pt-2 pb-4 space-y-1">
-                <a href="index.html" class="block px-4 py-3 text-gray-700 hover:bg-gray-100 rounded-lg">Home</a>
-                <a href="solutions.html" class="block px-4 py-3 text-gray-700 hover:bg-gray-100 rounded-lg">Solutions</a>
-                <a href="industries.html" class="block px-4 py-3 text-gray-700 hover:bg-gray-100 rounded-lg">Industries</a>
-                <a href="projects.html" class="block px-4 py-3 text-blue-600 bg-blue-50 rounded-lg font-medium">Projects</a>
-                <a href="about.html" class="block px-4 py-3 text-gray-700 hover:bg-gray-100 rounded-lg">About</a>
-                <a href="contact.html" class="block px-4 py-3 text-gray-700 hover:bg-gray-100 rounded-lg">Contact</a>
-                <a href="contact.html" class="block px-4 py-3 bg-blue-600 text-white rounded-lg text-center font-medium mt-2">Get Started</a>
+                <a href="index.html" class="block px-4 py-3 text-gray-700 hover:bg-gray-100 rounded-lg" data-i18n="common.home">Accueil</a>
+                <a href="solutions.html" class="block px-4 py-3 text-gray-700 hover:bg-gray-100 rounded-lg" data-i18n="common.solutions">Solutions</a>
+                <a href="projects.html" class="block px-4 py-3 text-blue-600 bg-blue-50 rounded-lg font-medium" data-i18n="common.projects">Projets</a>
+                <a href="about.html" class="block px-4 py-3 text-gray-700 hover:bg-gray-100 rounded-lg" data-i18n="common.about">À propos</a>
+                <a href="contact.html" class="block px-4 py-3 text-gray-700 hover:bg-gray-100 rounded-lg" data-i18n="common.contact">Contact</a>
+                <a href="faq.html" class="block px-4 py-3 text-gray-700 hover:bg-gray-100 rounded-lg" data-i18n="common.faq">FAQ</a>
+                <div class="flex justify-center gap-2 py-2">
+                    <button type="button" data-lang-btn="en" class="lang-btn px-3 py-1 text-sm rounded">EN</button>
+                    <button type="button" data-lang-btn="fr" class="lang-btn px-3 py-1 text-sm rounded">FR</button>
+                </div>
+                <a href="tel:+212522096855" class="block px-4 py-3 text-center font-medium">+212 522 09 68 55</a>
             </div>
         </div>
     </nav>
@@ -67,12 +69,8 @@
     <section class="pt-16 md:pt-20 lg:pt-24 pb-12 md:pb-16 bg-slate-900 text-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-3xl mx-auto">
-                <h1 class="text-3xl md:text-4xl lg:text-5xl font-bold mb-4 leading-tight">
-                    Success Stories & Project Portfolio
-                </h1>
-                <p class="text-base md:text-lg text-gray-300 max-w-2xl mx-auto">
-                    Explore our proven track record of successful implementations across diverse industries, showcasing our expertise and commitment to delivering exceptional results
-                </p>
+                <h1 class="text-3xl md:text-4xl lg:text-5xl font-bold mb-4 leading-tight" data-i18n="projects.title">Success Stories & Project Portfolio</h1>
+                <p class="text-base md:text-lg text-gray-300 max-w-2xl mx-auto" data-i18n="projects.subtitle">Explore our proven track record of successful implementations across diverse industries, showcasing our expertise and commitment to delivering exceptional results</p>
             </div>
         </div>
     </section>
@@ -81,12 +79,8 @@
     <section class="py-20 md:py-28 bg-gray-50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16">
-                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-                    Proven Results Across Industries
-                </h2>
-                <p class="text-base text-gray-600 max-w-2xl mx-auto">
-                    Real-world implementations demonstrating our expertise in delivering enterprise-grade technology and security solutions
-                </p>
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4" data-i18n="projects.sectionTitle">Proven Results Across Industries</h2>
+                <p class="text-base text-gray-600 max-w-2xl mx-auto" data-i18n="projects.sectionDesc">Real-world implementations demonstrating our expertise in delivering enterprise-grade technology and security solutions</p>
             </div>
             
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
@@ -96,40 +90,38 @@
                         <img src="images/projects/airport-security.jpg" alt="International Airport Security Upgrade" class="w-full h-full object-cover">
                         <div class="absolute inset-0 bg-gray-900/40"></div>
                         <div class="absolute top-4 right-4">
-                            <span class="bg-white/90 text-gray-900 text-xs font-medium px-3 py-1 rounded">Airport</span>
+                            <span class="bg-white/90 text-gray-900 text-xs font-medium px-3 py-1 rounded" data-i18n="projects.airport">Airport</span>
                         </div>
                     </div>
                     <div class="p-8">
-                        <h3 class="text-xl font-bold text-gray-900 mb-3">International Airport Security Upgrade</h3>
-                        <p class="text-gray-600 mb-6 text-sm leading-relaxed">
-                            Comprehensive security infrastructure modernization for a major international airport, enhancing passenger safety and operational efficiency across multiple terminals and critical areas.
-                        </p>
+                        <h3 class="text-xl font-bold text-gray-900 mb-3" data-i18n="projects.airportProject">International Airport Security Upgrade</h3>
+                        <p class="text-gray-600 mb-6 text-sm leading-relaxed" data-i18n="projects.airportDesc">Comprehensive security infrastructure modernization for a major international airport, enhancing passenger safety and operational efficiency across multiple terminals and critical areas.</p>
                         <div class="space-y-4 mb-6">
                             <div class="flex items-start">
                                 <i class="fas fa-map-marker-alt text-blue-600 mr-3 mt-1 flex-shrink-0"></i>
                                 <div>
-                                    <p class="text-sm font-semibold text-gray-700">Location</p>
-                                    <p class="text-sm text-gray-600">Chicago, Illinois, USA</p>
+                                    <p class="text-sm font-semibold text-gray-700" data-i18n="projects.location">Location</p>
+                                    <p class="text-sm text-gray-600" data-i18n="projects.chicago">Chicago, Illinois, USA</p>
                                 </div>
                             </div>
                             <div class="border-t border-gray-200 pt-4">
-                                <p class="text-sm font-semibold text-gray-700 mb-3">Solutions Implemented:</p>
+                                <p class="text-sm font-semibold text-gray-700 mb-3" data-i18n="projects.solutionsImplemented">Solutions Implemented:</p>
                                 <ul class="space-y-2">
                                     <li class="flex items-center text-sm text-gray-600">
                                         <i class="fas fa-check-circle text-blue-600 mr-2"></i>
-                                        <span>Video Surveillance Systems</span>
+                                        <span data-i18n="industries.videoSurveillance">Video Surveillance Systems</span>
                                     </li>
                                     <li class="flex items-center text-sm text-gray-600">
                                         <i class="fas fa-check-circle text-blue-600 mr-2"></i>
-                                        <span>Access Control Systems</span>
+                                        <span data-i18n="industries.accessControl">Access Control Systems</span>
                                     </li>
                                     <li class="flex items-center text-sm text-gray-600">
                                         <i class="fas fa-check-circle text-blue-600 mr-2"></i>
-                                        <span>Alarm & Intrusion Systems</span>
+                                        <span data-i18n="industries.alarmIntrusion">Alarm & Intrusion Systems</span>
                                     </li>
                                     <li class="flex items-center text-sm text-gray-600">
                                         <i class="fas fa-check-circle text-blue-600 mr-2"></i>
-                                        <span>Network Infrastructure</span>
+                                        <span data-i18n="industries.networkInfra">Network Infrastructure</span>
                                     </li>
                                 </ul>
                             </div>
@@ -143,40 +135,38 @@
                         <img src="images/projects/hotel-resort.jpg" alt="Luxury Resort Smart Building Integration" class="w-full h-full object-cover">
                         <div class="absolute inset-0 bg-gray-900/40"></div>
                         <div class="absolute top-4 right-4">
-                            <span class="bg-white/90 text-gray-900 text-xs font-medium px-3 py-1 rounded">Hotel</span>
+                            <span class="bg-white/90 text-gray-900 text-xs font-medium px-3 py-1 rounded" data-i18n="projects.hotel">Hotel</span>
                         </div>
                     </div>
                     <div class="p-8">
-                        <h3 class="text-2xl font-bold text-gray-900 mb-4">Luxury Resort Smart Building Integration</h3>
-                        <p class="text-gray-600 mb-6 leading-relaxed">
-                            Integrated smart building and security solution for a 500-room luxury resort, enhancing guest experience while ensuring comprehensive security coverage across all facilities.
-                        </p>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="projects.hotelProject">Luxury Resort Smart Building Integration</h3>
+                        <p class="text-gray-600 mb-6 leading-relaxed" data-i18n="projects.hotelDesc">Integrated smart building and security solution for a 500-room luxury resort, enhancing guest experience while ensuring comprehensive security coverage across all facilities.</p>
                         <div class="space-y-4 mb-6">
                             <div class="flex items-start">
                                 <i class="fas fa-map-marker-alt text-blue-600 mr-3 mt-1 flex-shrink-0"></i>
                                 <div>
-                                    <p class="text-sm font-semibold text-gray-700">Location</p>
-                                    <p class="text-sm text-gray-600">Miami, Florida, USA</p>
+                                    <p class="text-sm font-semibold text-gray-700" data-i18n="projects.location">Location</p>
+                                    <p class="text-sm text-gray-600" data-i18n="projects.miami">Miami, Florida, USA</p>
                                 </div>
                             </div>
                             <div class="border-t border-gray-200 pt-4">
-                                <p class="text-sm font-semibold text-gray-700 mb-3">Solutions Implemented:</p>
+                                <p class="text-sm font-semibold text-gray-700 mb-3" data-i18n="projects.solutionsImplemented">Solutions Implemented:</p>
                                 <ul class="space-y-2">
                                     <li class="flex items-center text-sm text-gray-600">
                                         <i class="fas fa-check-circle text-blue-600 mr-2"></i>
-                                        <span>Smart Building Solutions</span>
+                                        <span data-i18n="industries.smartBuilding">Smart Building Solutions</span>
                                     </li>
                                     <li class="flex items-center text-sm text-gray-600">
                                         <i class="fas fa-check-circle text-blue-600 mr-2"></i>
-                                        <span>Access Control Systems</span>
+                                        <span data-i18n="industries.accessControl">Access Control Systems</span>
                                     </li>
                                     <li class="flex items-center text-sm text-gray-600">
                                         <i class="fas fa-check-circle text-blue-600 mr-2"></i>
-                                        <span>Video Surveillance Systems</span>
+                                        <span data-i18n="industries.videoSurveillance">Video Surveillance Systems</span>
                                     </li>
                                     <li class="flex items-center text-sm text-gray-600">
                                         <i class="fas fa-check-circle text-blue-600 mr-2"></i>
-                                        <span>Parking Management</span>
+                                        <span data-i18n="industries.parkingManagement">Parking Management</span>
                                     </li>
                                 </ul>
                             </div>
@@ -190,40 +180,38 @@
                         <img src="images/projects/hospital-medical.jpg" alt="Regional Medical Center Security System" class="w-full h-full object-cover">
                         <div class="absolute inset-0 bg-gray-900/40"></div>
                         <div class="absolute top-4 right-4">
-                            <span class="bg-white/90 text-gray-900 text-xs font-medium px-3 py-1 rounded">Hospital</span>
+                            <span class="bg-white/90 text-gray-900 text-xs font-medium px-3 py-1 rounded" data-i18n="projects.hospital">Hospital</span>
                         </div>
                     </div>
                     <div class="p-8">
-                        <h3 class="text-2xl font-bold text-gray-900 mb-4">Regional Medical Center Security System</h3>
-                        <p class="text-gray-600 mb-6 leading-relaxed">
-                            HIPAA-compliant security and access control implementation for a 300-bed regional medical center, ensuring patient privacy, staff safety, and regulatory compliance.
-                        </p>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="projects.hospitalProject">Regional Medical Center Security System</h3>
+                        <p class="text-gray-600 mb-6 leading-relaxed" data-i18n="projects.hospitalDesc">HIPAA-compliant security and access control implementation for a 300-bed regional medical center, ensuring patient privacy, staff safety, and regulatory compliance.</p>
                         <div class="space-y-4 mb-6">
                             <div class="flex items-start">
                                 <i class="fas fa-map-marker-alt text-blue-600 mr-3 mt-1 flex-shrink-0"></i>
                                 <div>
-                                    <p class="text-sm font-semibold text-gray-700">Location</p>
-                                    <p class="text-sm text-gray-600">Denver, Colorado, USA</p>
+                                    <p class="text-sm font-semibold text-gray-700" data-i18n="projects.location">Location</p>
+                                    <p class="text-sm text-gray-600" data-i18n="projects.denver">Denver, Colorado, USA</p>
                                 </div>
                             </div>
                             <div class="border-t border-gray-200 pt-4">
-                                <p class="text-sm font-semibold text-gray-700 mb-3">Solutions Implemented:</p>
+                                <p class="text-sm font-semibold text-gray-700 mb-3" data-i18n="projects.solutionsImplemented">Solutions Implemented:</p>
                                 <ul class="space-y-2">
                                     <li class="flex items-center text-sm text-gray-600">
                                         <i class="fas fa-check-circle text-blue-600 mr-2"></i>
-                                        <span>Access Control Systems</span>
+                                        <span data-i18n="industries.accessControl">Access Control Systems</span>
                                     </li>
                                     <li class="flex items-center text-sm text-gray-600">
                                         <i class="fas fa-check-circle text-blue-600 mr-2"></i>
-                                        <span>Video Surveillance Systems</span>
+                                        <span data-i18n="industries.videoSurveillance">Video Surveillance Systems</span>
                                     </li>
                                     <li class="flex items-center text-sm text-gray-600">
                                         <i class="fas fa-check-circle text-blue-600 mr-2"></i>
-                                        <span>Alarm & Intrusion Systems</span>
+                                        <span data-i18n="industries.alarmIntrusion">Alarm & Intrusion Systems</span>
                                     </li>
                                     <li class="flex items-center text-sm text-gray-600">
                                         <i class="fas fa-check-circle text-blue-600 mr-2"></i>
-                                        <span>Network Infrastructure</span>
+                                        <span data-i18n="industries.networkInfra">Network Infrastructure</span>
                                     </li>
                                 </ul>
                             </div>
@@ -237,40 +225,38 @@
                         <img src="images/projects/school-education.jpg" alt="K-12 School District Security Initiative" class="w-full h-full object-cover">
                         <div class="absolute inset-0 bg-gray-900/40"></div>
                         <div class="absolute top-4 right-4">
-                            <span class="bg-white/90 text-gray-900 text-xs font-medium px-3 py-1 rounded">School</span>
+                            <span class="bg-white/90 text-gray-900 text-xs font-medium px-3 py-1 rounded" data-i18n="projects.school">School</span>
                         </div>
                     </div>
                     <div class="p-8">
-                        <h3 class="text-2xl font-bold text-gray-900 mb-4">K-12 School District Security Initiative</h3>
-                        <p class="text-gray-600 mb-6 leading-relaxed">
-                            Comprehensive campus security and technology upgrade across 15 schools in a major school district, creating safe learning environments with modern access control and monitoring systems.
-                        </p>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="projects.schoolProject">K-12 School District Security Initiative</h3>
+                        <p class="text-gray-600 mb-6 leading-relaxed" data-i18n="projects.schoolDesc">Comprehensive campus security and technology upgrade across 15 schools in a major school district, creating safe learning environments with modern access control and monitoring systems.</p>
                         <div class="space-y-4 mb-6">
                             <div class="flex items-start">
                                 <i class="fas fa-map-marker-alt text-blue-600 mr-3 mt-1 flex-shrink-0"></i>
                                 <div>
-                                    <p class="text-sm font-semibold text-gray-700">Location</p>
-                                    <p class="text-sm text-gray-600">Austin, Texas, USA</p>
+                                    <p class="text-sm font-semibold text-gray-700" data-i18n="projects.location">Location</p>
+                                    <p class="text-sm text-gray-600" data-i18n="projects.austin">Austin, Texas, USA</p>
                                 </div>
                             </div>
                             <div class="border-t border-gray-200 pt-4">
-                                <p class="text-sm font-semibold text-gray-700 mb-3">Solutions Implemented:</p>
+                                <p class="text-sm font-semibold text-gray-700 mb-3" data-i18n="projects.solutionsImplemented">Solutions Implemented:</p>
                                 <ul class="space-y-2">
                                     <li class="flex items-center text-sm text-gray-600">
                                         <i class="fas fa-check-circle text-blue-600 mr-2"></i>
-                                        <span>Access Control Systems</span>
+                                        <span data-i18n="industries.accessControl">Access Control Systems</span>
                                     </li>
                                     <li class="flex items-center text-sm text-gray-600">
                                         <i class="fas fa-check-circle text-blue-600 mr-2"></i>
-                                        <span>Video Surveillance Systems</span>
+                                        <span data-i18n="industries.videoSurveillance">Video Surveillance Systems</span>
                                     </li>
                                     <li class="flex items-center text-sm text-gray-600">
                                         <i class="fas fa-check-circle text-blue-600 mr-2"></i>
-                                        <span>Smart Building Solutions</span>
+                                        <span data-i18n="industries.smartBuilding">Smart Building Solutions</span>
                                     </li>
                                     <li class="flex items-center text-sm text-gray-600">
                                         <i class="fas fa-check-circle text-blue-600 mr-2"></i>
-                                        <span>Network Infrastructure</span>
+                                        <span data-i18n="industries.networkInfra">Network Infrastructure</span>
                                     </li>
                                 </ul>
                             </div>
@@ -284,40 +270,38 @@
                         <img src="images/projects/bank-financial.jpg" alt="Regional Bank Headquarters Security" class="w-full h-full object-cover">
                         <div class="absolute inset-0 bg-gray-900/40"></div>
                         <div class="absolute top-4 right-4">
-                            <span class="bg-white/90 text-gray-900 text-xs font-medium px-3 py-1 rounded">Bank</span>
+                            <span class="bg-white/90 text-gray-900 text-xs font-medium px-3 py-1 rounded" data-i18n="projects.bank">Bank</span>
                         </div>
                     </div>
                     <div class="p-8">
-                        <h3 class="text-2xl font-bold text-gray-900 mb-4">Regional Bank Headquarters Security</h3>
-                        <p class="text-gray-600 mb-6 leading-relaxed">
-                            High-security implementation for a regional bank's headquarters and 25 branch locations, meeting stringent financial industry regulations and protecting sensitive assets.
-                        </p>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="projects.bankProject">Regional Bank Headquarters Security</h3>
+                        <p class="text-gray-600 mb-6 leading-relaxed" data-i18n="projects.bankDesc">High-security implementation for a regional bank's headquarters and 25 branch locations, meeting stringent financial industry regulations and protecting sensitive assets.</p>
                         <div class="space-y-4 mb-6">
                             <div class="flex items-start">
                                 <i class="fas fa-map-marker-alt text-blue-600 mr-3 mt-1 flex-shrink-0"></i>
                                 <div>
-                                    <p class="text-sm font-semibold text-gray-700">Location</p>
-                                    <p class="text-sm text-gray-600">New York, New York, USA</p>
+                                    <p class="text-sm font-semibold text-gray-700" data-i18n="projects.location">Location</p>
+                                    <p class="text-sm text-gray-600" data-i18n="projects.newYork">New York, New York, USA</p>
                                 </div>
                             </div>
                             <div class="border-t border-gray-200 pt-4">
-                                <p class="text-sm font-semibold text-gray-700 mb-3">Solutions Implemented:</p>
+                                <p class="text-sm font-semibold text-gray-700 mb-3" data-i18n="projects.solutionsImplemented">Solutions Implemented:</p>
                                 <ul class="space-y-2">
                                     <li class="flex items-center text-sm text-gray-600">
                                         <i class="fas fa-check-circle text-blue-600 mr-2"></i>
-                                        <span>Access Control Systems</span>
+                                        <span data-i18n="industries.accessControl">Access Control Systems</span>
                                     </li>
                                     <li class="flex items-center text-sm text-gray-600">
                                         <i class="fas fa-check-circle text-blue-600 mr-2"></i>
-                                        <span>Video Surveillance Systems</span>
+                                        <span data-i18n="industries.videoSurveillance">Video Surveillance Systems</span>
                                     </li>
                                     <li class="flex items-center text-sm text-gray-600">
                                         <i class="fas fa-check-circle text-blue-600 mr-2"></i>
-                                        <span>Alarm & Intrusion Systems</span>
+                                        <span data-i18n="industries.alarmIntrusion">Alarm & Intrusion Systems</span>
                                     </li>
                                     <li class="flex items-center text-sm text-gray-600">
                                         <i class="fas fa-check-circle text-blue-600 mr-2"></i>
-                                        <span>Network Infrastructure</span>
+                                        <span data-i18n="industries.networkInfra">Network Infrastructure</span>
                                     </li>
                                 </ul>
                             </div>
@@ -331,40 +315,38 @@
                         <img src="images/projects/manufacturing-facility.jpg" alt="Automotive Manufacturing Plant Security" class="w-full h-full object-cover">
                         <div class="absolute inset-0 bg-gray-900/40"></div>
                         <div class="absolute top-4 right-4">
-                            <span class="bg-white/90 text-gray-900 text-xs font-medium px-3 py-1 rounded">Factory</span>
+                            <span class="bg-white/90 text-gray-900 text-xs font-medium px-3 py-1 rounded" data-i18n="projects.factory">Factory</span>
                         </div>
                     </div>
                     <div class="p-8">
-                        <h3 class="text-2xl font-bold text-gray-900 mb-4">Automotive Manufacturing Plant Security</h3>
-                        <p class="text-gray-600 mb-6 leading-relaxed">
-                            Industrial security and monitoring system for a 500,000 sq ft automotive manufacturing facility, ensuring workplace safety, asset protection, and compliance with industry standards.
-                        </p>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="projects.factoryProject">Automotive Manufacturing Plant Security</h3>
+                        <p class="text-gray-600 mb-6 leading-relaxed" data-i18n="projects.factoryDesc">Industrial security and monitoring system for a 500,000 sq ft automotive manufacturing facility, ensuring workplace safety, asset protection, and compliance with industry standards.</p>
                         <div class="space-y-4 mb-6">
                             <div class="flex items-start">
                                 <i class="fas fa-map-marker-alt text-blue-600 mr-3 mt-1 flex-shrink-0"></i>
                                 <div>
-                                    <p class="text-sm font-semibold text-gray-700">Location</p>
-                                    <p class="text-sm text-gray-600">Detroit, Michigan, USA</p>
+                                    <p class="text-sm font-semibold text-gray-700" data-i18n="projects.location">Location</p>
+                                    <p class="text-sm text-gray-600" data-i18n="projects.detroit">Detroit, Michigan, USA</p>
                                 </div>
                             </div>
                             <div class="border-t border-gray-200 pt-4">
-                                <p class="text-sm font-semibold text-gray-700 mb-3">Solutions Implemented:</p>
+                                <p class="text-sm font-semibold text-gray-700 mb-3" data-i18n="projects.solutionsImplemented">Solutions Implemented:</p>
                                 <ul class="space-y-2">
                                     <li class="flex items-center text-sm text-gray-600">
                                         <i class="fas fa-check-circle text-blue-600 mr-2"></i>
-                                        <span>Video Surveillance Systems</span>
+                                        <span data-i18n="industries.videoSurveillance">Video Surveillance Systems</span>
                                     </li>
                                     <li class="flex items-center text-sm text-gray-600">
                                         <i class="fas fa-check-circle text-blue-600 mr-2"></i>
-                                        <span>Access Control Systems</span>
+                                        <span data-i18n="industries.accessControl">Access Control Systems</span>
                                     </li>
                                     <li class="flex items-center text-sm text-gray-600">
                                         <i class="fas fa-check-circle text-blue-600 mr-2"></i>
-                                        <span>Alarm & Intrusion Systems</span>
+                                        <span data-i18n="industries.alarmIntrusion">Alarm & Intrusion Systems</span>
                                     </li>
                                     <li class="flex items-center text-sm text-gray-600">
                                         <i class="fas fa-check-circle text-blue-600 mr-2"></i>
-                                        <span>Network Infrastructure</span>
+                                        <span data-i18n="industries.networkInfra">Network Infrastructure</span>
                                     </li>
                                 </ul>
                             </div>
@@ -378,40 +360,38 @@
                         <img src="images/projects/government-building.jpg" alt="Federal Building Security Modernization" class="w-full h-full object-cover">
                         <div class="absolute inset-0 bg-gray-900/40"></div>
                         <div class="absolute top-4 right-4">
-                            <span class="bg-white/90 text-gray-900 text-xs font-medium px-3 py-1 rounded">Government</span>
+                            <span class="bg-white/90 text-gray-900 text-xs font-medium px-3 py-1 rounded" data-i18n="projects.government">Government</span>
                         </div>
                     </div>
                     <div class="p-8">
-                        <h3 class="text-2xl font-bold text-gray-900 mb-4">Federal Building Security Modernization</h3>
-                        <p class="text-gray-600 mb-6 leading-relaxed">
-                            Secure, compliant technology solution for a federal government building, meeting strict security clearance requirements and protecting sensitive information and personnel.
-                        </p>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="projects.governmentProject">Federal Building Security Modernization</h3>
+                        <p class="text-gray-600 mb-6 leading-relaxed" data-i18n="projects.governmentDesc">Secure, compliant technology solution for a federal government building, meeting strict security clearance requirements and protecting sensitive information and personnel.</p>
                         <div class="space-y-4 mb-6">
                             <div class="flex items-start">
                                 <i class="fas fa-map-marker-alt text-blue-600 mr-3 mt-1 flex-shrink-0"></i>
                                 <div>
-                                    <p class="text-sm font-semibold text-gray-700">Location</p>
-                                    <p class="text-sm text-gray-600">Washington, D.C., USA</p>
+                                    <p class="text-sm font-semibold text-gray-700" data-i18n="projects.location">Location</p>
+                                    <p class="text-sm text-gray-600" data-i18n="projects.washington">Washington, D.C., USA</p>
                                 </div>
                             </div>
                             <div class="border-t border-gray-200 pt-4">
-                                <p class="text-sm font-semibold text-gray-700 mb-3">Solutions Implemented:</p>
+                                <p class="text-sm font-semibold text-gray-700 mb-3" data-i18n="projects.solutionsImplemented">Solutions Implemented:</p>
                                 <ul class="space-y-2">
                                     <li class="flex items-center text-sm text-gray-600">
                                         <i class="fas fa-check-circle text-blue-600 mr-2"></i>
-                                        <span>Access Control Systems</span>
+                                        <span data-i18n="industries.accessControl">Access Control Systems</span>
                                     </li>
                                     <li class="flex items-center text-sm text-gray-600">
                                         <i class="fas fa-check-circle text-blue-600 mr-2"></i>
-                                        <span>Video Surveillance Systems</span>
+                                        <span data-i18n="industries.videoSurveillance">Video Surveillance Systems</span>
                                     </li>
                                     <li class="flex items-center text-sm text-gray-600">
                                         <i class="fas fa-check-circle text-blue-600 mr-2"></i>
-                                        <span>Alarm & Intrusion Systems</span>
+                                        <span data-i18n="industries.alarmIntrusion">Alarm & Intrusion Systems</span>
                                     </li>
                                     <li class="flex items-center text-sm text-gray-600">
                                         <i class="fas fa-check-circle text-blue-600 mr-2"></i>
-                                        <span>Network Infrastructure</span>
+                                        <span data-i18n="industries.networkInfra">Network Infrastructure</span>
                                     </li>
                                 </ul>
                             </div>
@@ -428,19 +408,19 @@
             <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
                 <div>
                     <div class="text-3xl md:text-4xl font-bold text-gray-900 mb-2">500+</div>
-                    <div class="text-gray-600 text-sm">Projects Completed</div>
+                    <div class="text-gray-600 text-sm" data-i18n="projects.statsProjects">Projects Completed</div>
                 </div>
                 <div>
                     <div class="text-3xl md:text-4xl font-bold text-gray-900 mb-2">50+</div>
-                    <div class="text-gray-600 text-sm">Industries Served</div>
+                    <div class="text-gray-600 text-sm" data-i18n="projects.statsIndustries">Industries Served</div>
                 </div>
                 <div>
                     <div class="text-3xl md:text-4xl font-bold text-gray-900 mb-2">99.9%</div>
-                    <div class="text-gray-600 text-sm">Client Satisfaction</div>
+                    <div class="text-gray-600 text-sm" data-i18n="projects.statsSatisfaction">Client Satisfaction</div>
                 </div>
                 <div>
                     <div class="text-3xl md:text-4xl font-bold text-gray-900 mb-2">10+</div>
-                    <div class="text-gray-600 text-sm">Years Experience</div>
+                    <div class="text-gray-600 text-sm" data-i18n="projects.statsExperience">Years Experience</div>
                 </div>
             </div>
         </div>
@@ -450,19 +430,11 @@
     <section class="py-20 md:py-28 bg-blue-600 text-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-3xl mx-auto">
-                <h2 class="text-3xl md:text-4xl font-bold mb-6">
-                    Ready to Start Your Project?
-                </h2>
-                <p class="text-base md:text-lg text-blue-100 mb-10 max-w-2xl mx-auto">
-                    Join our portfolio of successful clients. Let's discuss how we can deliver exceptional results for your organization.
-                </p>
+                <h2 class="text-3xl md:text-4xl font-bold mb-6" data-i18n="projects.ctaTitle">Ready to Start Your Project?</h2>
+                <p class="text-base md:text-lg text-blue-100 mb-10 max-w-2xl mx-auto" data-i18n="projects.ctaSubtitle">Join our portfolio of successful clients. Let's discuss how we can deliver exceptional results for your organization.</p>
                 <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
-                    <a href="contact.html" class="bg-white text-blue-600 px-8 py-3 rounded text-base font-medium hover:bg-gray-100 transition-colors">
-                        Get Started Today
-                    </a>
-                    <a href="solutions.html" class="bg-transparent text-white border border-white/30 px-8 py-3 rounded text-base font-medium hover:border-white/50 transition-colors">
-                        View Our Solutions
-                    </a>
+                    <a href="contact.html" class="bg-white text-blue-600 px-8 py-3 rounded text-base font-medium hover:bg-gray-100 transition-colors" data-i18n="projects.getStartedToday">Get Started Today</a>
+                    <a href="solutions.html" class="bg-transparent text-white border border-white/30 px-8 py-3 rounded text-base font-medium hover:border-white/50 transition-colors" data-i18n="projects.viewOurSolutions">View Our Solutions</a>
                 </div>
             </div>
         </div>
@@ -476,64 +448,59 @@
                 <div>
                     <div class="flex items-center space-x-3 mb-4">
                         <div class="w-10 h-10 bg-blue-600 rounded flex items-center justify-center">
-                            <span class="text-white font-bold text-lg">TS</span>
-                        </div>
-                        <span class="text-xl font-semibold text-white">TechSec</span>
+<span class="text-white font-bold text-lg">S</span>
+                            </div>
+                            <span class="text-xl font-semibold text-white" data-i18n="common.brand">SYNERGATES</span>
                     </div>
-                    <p class="text-gray-400 mb-6 text-sm leading-relaxed">
-                        Leading provider of advanced technology and security solutions for businesses worldwide.
-                    </p>
+                    <p class="text-gray-400 mb-6 text-sm leading-relaxed" data-i18n="common.footerDesc">Leading provider of advanced technology and security solutions for businesses worldwide.</p>
                     <div class="flex space-x-4">
-                        <a href="#" class="text-gray-400 hover:text-white transition-colors" aria-label="LinkedIn">
-                            <i class="fab fa-linkedin text-lg"></i>
-                        </a>
-                        <a href="#" class="text-gray-400 hover:text-white transition-colors" aria-label="Twitter">
-                            <i class="fab fa-twitter text-lg"></i>
-                        </a>
-                        <a href="#" class="text-gray-400 hover:text-white transition-colors" aria-label="Facebook">
-                            <i class="fab fa-facebook text-lg"></i>
-                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors" data-i18n-attr="aria-label:common.ariaLinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin text-lg"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors" data-i18n-attr="aria-label:common.ariaTwitter" aria-label="Twitter"><i class="fab fa-twitter text-lg"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors" data-i18n-attr="aria-label:common.ariaFacebook" aria-label="Facebook"><i class="fab fa-facebook text-lg"></i></a>
                     </div>
                 </div>
                 
                 <!-- Quick Links -->
                 <div>
-                    <h3 class="text-white font-semibold text-base mb-4">Quick Links</h3>
+                    <h3 class="text-white font-semibold text-base mb-4" data-i18n="common.quickLinks">Quick Links</h3>
                     <ul class="space-y-3 text-sm">
-                        <li><a href="solutions.html" class="text-gray-400 hover:text-white transition-colors">Solutions</a></li>
-                        <li><a href="industries.html" class="text-gray-400 hover:text-white transition-colors">Industries</a></li>
-                        <li><a href="projects.html" class="text-gray-400 hover:text-white transition-colors">Projects</a></li>
-                        <li><a href="about.html" class="text-gray-400 hover:text-white transition-colors">About Us</a></li>
-                        <li><a href="contact.html" class="text-gray-400 hover:text-white transition-colors">Contact</a></li>
+                        <li><a href="solutions.html" class="text-gray-400 hover:text-white transition-colors" data-i18n="common.solutions">Solutions</a></li>
+                        <li><a href="projects.html" class="text-gray-400 hover:text-white transition-colors" data-i18n="common.projects">Projects</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-white transition-colors" data-i18n="common.aboutUs">About Us</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-white transition-colors" data-i18n="common.contact">Contact</a></li>
                     </ul>
                 </div>
                 
                 <!-- Solutions -->
                 <div>
-                    <h3 class="text-white font-semibold text-base mb-4">Solutions</h3>
+                    <h3 class="text-white font-semibold text-base mb-4" data-i18n="common.solutions">Solutions</h3>
                     <ul class="space-y-3 text-sm">
-                        <li><a href="solutions.html#enterprise" class="text-gray-400 hover:text-white transition-colors">Enterprise Solutions</a></li>
-                        <li><a href="solutions.html#retail" class="text-gray-400 hover:text-white transition-colors">Retail Solutions</a></li>
-                        <li><a href="solutions.html#manufacturing" class="text-gray-400 hover:text-white transition-colors">Manufacturing</a></li>
-                        <li><a href="solutions.html#education" class="text-gray-400 hover:text-white transition-colors">Education</a></li>
+                        <li><a href="solutions.html#enterprise" class="text-gray-400 hover:text-white transition-colors" data-i18n="common.enterpriseSolutions">Enterprise Solutions</a></li>
+                        <li><a href="solutions.html#retail" class="text-gray-400 hover:text-white transition-colors" data-i18n="common.retailSolutions">Retail Solutions</a></li>
+                        <li><a href="solutions.html#manufacturing" class="text-gray-400 hover:text-white transition-colors" data-i18n="common.manufacturing">Manufacturing</a></li>
+                        <li><a href="solutions.html#education" class="text-gray-400 hover:text-white transition-colors" data-i18n="common.education">Education</a></li>
                     </ul>
                 </div>
                 
                 <!-- Contact Details -->
                 <div>
-                    <h3 class="text-white font-semibold text-base mb-4">Contact</h3>
+                    <h3 class="text-white font-semibold text-base mb-4" data-i18n="common.contact">Contact</h3>
                     <ul class="space-y-3 text-sm">
                         <li class="flex items-start">
                             <i class="fas fa-map-marker-alt mr-3 mt-1 text-gray-500"></i>
-                            <span class="text-gray-400">123 Business Park<br>Tech City, TC 12345<br>United States</span>
+                            <span class="text-gray-400">144 Rue M Smiha, Casablanca, Maroc</span>
                         </li>
                         <li class="flex items-center">
                             <i class="fas fa-phone mr-3 text-gray-500"></i>
-                            <a href="tel:+15551234567" class="text-gray-400 hover:text-white transition-colors">+1 (555) 123-4567</a>
+                            <a href="tel:+212660307007" class="text-gray-400 hover:text-white transition-colors">+212 660 30 70 07</a>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone mr-3 text-gray-500"></i>
+                            <a href="tel:+212522096855" class="text-gray-400 hover:text-white transition-colors">+212 522 09 68 55</a>
                         </li>
                         <li class="flex items-center">
                             <i class="fas fa-envelope mr-3 text-gray-500"></i>
-                            <a href="mailto:info@techsec.com" class="text-gray-400 hover:text-white transition-colors">info@techsec.com</a>
+                            <a href="mailto:info@synergates.ma" class="text-gray-400 hover:text-white transition-colors">info@synergates.ma</a>
                         </li>
                     </ul>
                 </div>
@@ -542,17 +509,19 @@
             <!-- Copyright -->
             <div class="border-t border-gray-800 pt-8">
                 <div class="flex flex-col md:flex-row justify-between items-center text-sm text-gray-500">
-                    <p>&copy; 2026 TechSec Solutions. All rights reserved.</p>
+                    <p data-i18n="footer.copyright">© 2022 par SYNERGATES.</p>
                     <div class="flex space-x-6 mt-4 md:mt-0">
-                        <a href="#" class="hover:text-gray-300 transition-colors">Privacy Policy</a>
-                        <a href="#" class="hover:text-gray-300 transition-colors">Terms of Service</a>
-                        <a href="#" class="hover:text-gray-300 transition-colors">Cookie Policy</a>
+                        <a href="#" class="hover:text-gray-300 transition-colors" data-i18n="common.privacyPolicy">Privacy Policy</a>
+                        <a href="#" class="hover:text-gray-300 transition-colors" data-i18n="common.termsOfService">Terms of Service</a>
+                        <a href="#" class="hover:text-gray-300 transition-colors" data-i18n="common.cookiePolicy">Cookie Policy</a>
                     </div>
                 </div>
             </div>
         </div>
     </footer>
 
+    <script>window.__SITE_BASE__=window.location.origin+((window.location.pathname.substring(0,window.location.pathname.lastIndexOf('/')+1))||'/');</script>
+    <script src="js/i18n.js"></script>
     <script src="js/main.js"></script>
 </body>
 </html>

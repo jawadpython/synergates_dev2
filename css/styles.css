@@ -1,10 +1,452 @@
-/* Custom Styles - Corporate UI/UX Enhancements */
+/* Custom Styles - Enterprise SaaS Cybersecurity UI */
+
+/* Inter font - modern SaaS typography */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+/* ============================================
+   DESIGN TOKENS – Color, spacing, elevation
+   ============================================ */
+:root {
+    /* Brand – blue hierarchy (reduced dominance) */
+    --blue-main: #2563eb;
+    --blue-main-hover: #1d4ed8;
+    --blue-light: #60a5fa;
+    --blue-soft: #eff6ff;
+    --blue-soft-icon: #dbeafe;
+    --blue-dark: #1e40af;
+    
+    /* Neutrals – enterprise SaaS palette */
+    --gray-50: #f9fafb;
+    --gray-100: #f3f4f6;
+    --gray-bg: #f8fafc;
+    --gray-bg-section: #f1f5f9;
+    --gray-border: #e2e8f0;
+    --gray-border-hover: #cbd5e1;
+    --gray-text: #4b5563;
+    --gray-text-strong: #374151;
+    --gray-heading: #111827;
+    
+    /* Spacing rhythm (8px base) */
+    --space-1: 0.25rem;
+    --space-2: 0.5rem;
+    --space-3: 0.75rem;
+    --space-4: 1rem;
+    --space-5: 1.25rem;
+    --space-6: 1.5rem;
+    --space-8: 2rem;
+    --space-10: 2.5rem;
+    --space-12: 3rem;
+    --space-16: 4rem;
+    --space-20: 5rem;
+    --space-24: 6rem;
+    
+    /* Elevation – card depth */
+    --elevation-0: 0 1px 2px 0 rgba(0, 0, 0, 0.04);
+    --elevation-1: 0 1px 3px 0 rgba(0, 0, 0, 0.06), 0 1px 2px -1px rgba(0, 0, 0, 0.04);
+    --elevation-2: 0 4px 6px -1px rgba(0, 0, 0, 0.07), 0 2px 4px -2px rgba(0, 0, 0, 0.04);
+    --elevation-3: 0 10px 15px -3px rgba(0, 0, 0, 0.08), 0 4px 6px -4px rgba(0, 0, 0, 0.04);
+    --elevation-nav: 0 1px 3px 0 rgba(0, 0, 0, 0.05);
+    
+    /* Radius */
+    --radius-sm: 0.375rem;
+    --radius-md: 0.5rem;
+    --radius-card: 0.75rem;
+    --radius-lg: 1rem;
+    --radius-btn: 0.5rem;
+    
+    /* Legacy aliases */
+    --shadow-card: var(--elevation-1);
+    --shadow-card-hover: var(--elevation-2);
+
+    /* Synergates theme (old website match) */
+    --synergates-orange: #f97316;
+    --synergates-orange-light: #fff7ed;
+    --synergates-purple: #7c3aed;
+    --synergates-purple-light: #f5f3ff;
+    --synergates-green: #dcfce7;
+    --synergates-footer: #374151;
+    --synergates-hero-pattern: #f8fafc;
+}
+
+/* ============================================
+   SOLUTION PAR SCÉNARIO – Loading overlay (1s min)
+   ============================================ */
+.solution-page-loader {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(160deg, #0f172a 0%, #1e293b 50%, #0f172a 100%);
+    transition: opacity 0.35s ease, visibility 0.35s ease;
+}
+.solution-page-loader--hidden {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+.solution-page-loader__card {
+    text-align: center;
+    padding: 2.5rem 3rem;
+    min-width: 280px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 1rem;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.4), 0 0 0 1px rgba(255, 255, 255, 0.02);
+    animation: solution-page-loader-card-in 0.4s ease-out;
+}
+.solution-page-loader__brand {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    margin-bottom: 1.75rem;
+}
+.solution-page-loader__logo {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #2563eb;
+    color: #fff;
+    font-size: 1.25rem;
+    font-weight: 700;
+    border-radius: 0.5rem;
+}
+.solution-page-loader__name {
+    font-size: 1.25rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    color: rgba(255, 255, 255, 0.95);
+}
+.solution-page-loader__spinner-wrap {
+    margin-bottom: 1.25rem;
+}
+.solution-page-loader__spinner {
+    width: 44px;
+    height: 44px;
+    margin: 0 auto;
+    border: 3px solid rgba(255, 255, 255, 0.08);
+    border-top-color: #3b82f6;
+    border-right-color: rgba(59, 130, 246, 0.5);
+    border-radius: 50%;
+    animation: solution-page-loader-spin 0.85s linear infinite;
+}
+.solution-page-loader__text {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 0.875rem;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    margin: 0 0 1.25rem;
+}
+.solution-page-loader__bar {
+    height: 3px;
+    border-radius: 2px;
+    background: rgba(255, 255, 255, 0.06);
+    overflow: hidden;
+}
+.solution-page-loader__bar::after {
+    content: '';
+    display: block;
+    height: 100%;
+    width: 40%;
+    background: linear-gradient(90deg, #3b82f6, #60a5fa);
+    border-radius: 2px;
+    animation: solution-page-loader-bar 1.2s ease-in-out infinite;
+}
+@keyframes solution-page-loader-card-in {
+    from {
+        opacity: 0;
+        transform: scale(0.96) translateY(8px);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+@keyframes solution-page-loader-spin {
+    to { transform: rotate(360deg); }
+}
+@keyframes solution-page-loader-bar {
+    0%, 100% { transform: translateX(-100%); }
+    50% { transform: translateX(350%); }
+}
+
+/* ============================================
+   SOLUTION PAGES – Hide edit/save toolbar (logic kept in JS)
+   ============================================ */
+#diagram-positions-toolbar,
+#scenario-positions-toolbar {
+    display: none !important;
+}
+
+/* ============================================
+   SITE NAVBAR – Fixed size, same links on all pages
+   ============================================ */
+body .site-nav {
+    min-height: 4rem;
+    height: 4rem;
+}
+body .site-nav .nav-desktop {
+    display: none;
+}
+@media (min-width: 768px) {
+    body .site-nav .nav-desktop {
+        display: flex !important;
+        flex-wrap: nowrap;
+        align-items: center;
+        gap: 0.5rem;
+        flex-shrink: 0;
+    }
+    body .site-nav .nav-desktop .nav-link {
+        white-space: nowrap;
+        flex-shrink: 0;
+    }
+}
+body .site-nav .nav-mobile-btn {
+    display: flex;
+}
+@media (min-width: 768px) {
+    body .site-nav .nav-mobile-btn {
+        display: none !important;
+    }
+}
+
+/* ============================================
+   SYNERGATES – Header & footer (old website match)
+   ============================================ */
+nav.synergates-nav {
+    background-color: var(--synergates-orange-light) !important;
+    border-bottom: 1px solid #fed7aa;
+}
+nav.synergates-nav .synergates-phone {
+    background-color: var(--synergates-orange);
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 9999px;
+    font-weight: 600;
+    font-size: 0.875rem;
+}
+.synergates-hero-pattern {
+    background-color: var(--synergates-hero-pattern);
+    background-image: radial-gradient(circle at 20% 50%, rgba(0,0,0,0.03) 0%, transparent 50%),
+                      radial-gradient(circle at 80% 80%, rgba(0,0,0,0.02) 0%, transparent 40%);
+}
+.synergates-section-quote {
+    background-color: var(--synergates-green);
+}
+.synergates-section-blog {
+    background-color: var(--synergates-purple-light);
+}
+.synergates-section-cta {
+    background-color: var(--synergates-purple-light);
+}
+footer.synergates-footer {
+    background-color: var(--synergates-footer) !important;
+}
+
+/* ============================================
+   CTA BANNERS – Softer blue gradient
+   ============================================ */
+section.bg-blue-600 {
+    background: linear-gradient(135deg, var(--blue-light) 0%, var(--blue-main) 50%, var(--blue-dark) 100%) !important;
+    background-color: var(--blue-main) !important;
+}
+
+/* ============================================
+   CARD ICONS – Soft blue instead of solid
+   ============================================ */
+div.w-12.h-12.bg-blue-600.rounded,
+div.w-10.h-10.bg-blue-600.rounded {
+    background-color: var(--blue-soft-icon) !important;
+    color: var(--blue-main) !important;
+}
+
+/* Nav logo and footer logo keep brand blue */
+nav div.w-10.h-10.bg-blue-600.rounded,
+footer div.w-10.h-10.bg-blue-600.rounded {
+    background-color: var(--blue-main) !important;
+    color: white !important;
+}
+
+/* Footer – enterprise dark, balanced */
+footer {
+    background-color: #0f172a !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+footer a:hover {
+    color: var(--blue-light) !important;
+}
+
+footer .border-t.border-gray-800 {
+    border-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+/* ============================================
+   CARDS – Depth, elevation, subtle borders
+   ============================================ */
+section.bg-gray-50 .bg-white,
+section.bg-white .bg-white {
+    box-shadow: var(--elevation-1);
+    border-radius: var(--radius-card);
+    border: 1px solid var(--gray-border) !important;
+    transition: box-shadow 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+section.bg-gray-50 .bg-white:hover,
+section.bg-white .bg-white:hover {
+    box-shadow: var(--elevation-2);
+    border-color: var(--gray-border-hover) !important;
+}
+
+/* Gray stat cards – consistent elevation */
+.bg-gray-50.p-8.rounded.border {
+    background-color: #ffffff !important;
+    border: 1px solid var(--gray-border) !important;
+    box-shadow: var(--elevation-1);
+    border-radius: var(--radius-card);
+    transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.bg-gray-50.p-8.rounded.border:hover {
+    box-shadow: var(--elevation-2);
+    border-color: var(--gray-border-hover) !important;
+}
+
+/* Industries grid cards */
+.bg-gray-50.p-6.rounded.border {
+    background-color: #ffffff !important;
+    border: 1px solid var(--gray-border) !important;
+    box-shadow: var(--elevation-0);
+    transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.bg-gray-50.p-6.rounded.border:hover {
+    box-shadow: var(--elevation-1);
+    border-color: var(--gray-border-hover) !important;
+}
+
+/* Gray icon boxes in industries */
+.bg-gray-50.p-6 .bg-gray-200.rounded {
+    background-color: var(--gray-bg) !important;
+    border: 1px solid var(--gray-border);
+}
+
+/* ============================================
+   SECTION BACKGROUNDS – More neutral space
+   ============================================ */
+section.bg-gray-50 {
+    background-color: var(--gray-bg-section) !important;
+}
+
+/* ============================================
+   BUTTONS – Clear hierarchy
+   ============================================ */
+/* Primary CTA – filled blue, single prominent action */
+a.bg-blue-600.text-white,
+button.bg-blue-600,
+.bg-blue-600.text-white.px-8,
+.bg-blue-600.text-white.px-5,
+.bg-blue-600.text-white.px-6 {
+    background-color: var(--blue-main) !important;
+    border-radius: var(--radius-btn);
+    font-weight: 600;
+    transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+a.bg-blue-600.text-white:hover,
+a.bg-blue-600.text-white.px-8:hover,
+a.bg-blue-600.text-white.px-5:hover,
+a.bg-blue-600.text-white.px-6:hover,
+.bg-blue-600:hover {
+    background-color: var(--blue-main-hover) !important;
+    box-shadow: var(--elevation-2);
+}
+
+/* Secondary CTA – outline (hero, CTA sections) */
+.bg-transparent.text-white.border {
+    border: 2px solid rgba(255, 255, 255, 0.6) !important;
+    background-color: transparent !important;
+}
+
+.bg-transparent.text-white.border:hover {
+    border-color: rgba(255, 255, 255, 0.95) !important;
+    background-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Tertiary – text link (Learn More, Explore) */
+a.text-blue-600.font-medium {
+    font-weight: 500;
+}
+
+/* Inverted CTA (white on blue section) */
+section.bg-blue-600 .bg-white.text-blue-600,
+section.bg-slate-900 .bg-white.text-blue-600 {
+    background-color: white !important;
+    color: var(--blue-main) !important;
+}
+
+section.bg-blue-600 .bg-white.text-blue-600:hover,
+section.bg-slate-900 .bg-white.text-blue-600:hover {
+    background-color: var(--gray-bg) !important;
+}
+
+/* ============================================
+   HERO – Cybersecurity enterprise dark
+   ============================================ */
+section.bg-slate-900 {
+    background: linear-gradient(180deg, #1e293b 0%, #0f172a 100%) !important;
+    background-color: #0f172a !important;
+}
+
+section.bg-slate-900 .border-t.border-gray-700 {
+    border-color: rgba(255, 255, 255, 0.12) !important;
+}
+
+/* ============================================
+   ACTIVE NAV & BADGES – Soft blue accents
+   ============================================ */
+.bg-blue-50,
+a.bg-blue-50 {
+    background-color: var(--blue-soft) !important;
+}
+
+.text-blue-600 {
+    color: var(--blue-main) !important;
+}
+
+a.text-blue-600:hover,
+.hover\:text-blue-700:hover,
+.text-blue-600:hover {
+    color: var(--blue-main-hover) !important;
+}
+
+/* Solutions page – subtitle (softer accent, less blue) */
+p.text-xl.text-blue-600,
+p.text-2xl.text-blue-600 {
+    color: var(--gray-text-strong) !important;
+    font-weight: 600;
+}
+
+/* Solution scenario cards – consistent elevation */
+.aspect-\[1\.6\].rounded-lg.overflow-hidden {
+    box-shadow: var(--elevation-0);
+    transition: box-shadow 0.2s ease;
+}
+
+.group:hover .aspect-\[1\.6\].rounded-lg.overflow-hidden,
+.aspect-\[1\.6\].rounded-lg.overflow-hidden.group-hover\:shadow-md {
+    box-shadow: var(--elevation-1);
+}
 
 /* ============================================
    TYPOGRAPHY & READABILITY
    ============================================ */
 
-/* Base typography improvements */
+/* Base typography – Inter for SaaS feel */
 html {
     scroll-behavior: smooth;
     -webkit-font-smoothing: antialiased;
@@ -12,10 +454,11 @@ html {
 }
 
 body {
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
     line-height: 1.6;
-    color: #1f2937;
-    padding-top: 64px; /* Account for fixed navbar */
+    color: var(--gray-heading);
+    padding-top: 64px;
+    background-color: #ffffff;
 }
 
 /* Professional heading typography */
@@ -40,44 +483,63 @@ h3 {
 /* Improved paragraph readability */
 p {
     line-height: 1.75;
-    color: #4b5563;
+    color: var(--gray-text);
 }
 
 /* Better text contrast for corporate readability */
 .text-gray-600 {
-    color: #4b5563;
+    color: var(--gray-text);
 }
 
 .text-gray-700 {
-    color: #374151;
+    color: var(--gray-text-strong);
 }
 
 /* ============================================
-   SPACING & LAYOUT
+   SPACING RHYTHM & LAYOUT
    ============================================ */
 
-/* Consistent section spacing */
+/* Consistent section spacing – 8px rhythm */
 section {
     scroll-margin-top: 80px;
 }
 
+/* Section padding – visual balance */
+section.py-20 {
+    padding-top: var(--space-20);
+    padding-bottom: var(--space-20);
+}
+
+section.py-24,
+section.md\:py-28 {
+    padding-top: var(--space-24);
+    padding-bottom: var(--space-24);
+}
+
+@media (min-width: 768px) {
+    section.md\:py-28 {
+        padding-top: 3.5rem;
+        padding-bottom: 3.5rem;
+    }
+}
+
 /* Improved container spacing */
 .max-w-7xl {
-    padding-left: 1rem;
-    padding-right: 1rem;
+    padding-left: var(--space-4);
+    padding-right: var(--space-4);
 }
 
 @media (min-width: 640px) {
     .max-w-7xl {
-        padding-left: 1.5rem;
-        padding-right: 1.5rem;
+        padding-left: var(--space-6);
+        padding-right: var(--space-6);
     }
 }
 
 @media (min-width: 1024px) {
     .max-w-7xl {
-        padding-left: 2rem;
-        padding-right: 2rem;
+        padding-left: var(--space-8);
+        padding-right: var(--space-8);
     }
 }
 
@@ -166,22 +628,22 @@ button:active, .btn:active {
 /* Border hover effects */
 .border-gray-100:hover,
 .border-gray-200:hover {
-    border-color: #d1d5db;
+    border-color: var(--gray-border-hover);
 }
 
-/* Subtle shadow hover effects */
+/* Elevation hover effects */
 .hover\:shadow-lg:hover {
-    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    box-shadow: var(--elevation-2);
     transition: box-shadow 0.2s ease;
 }
 
 .hover\:shadow-xl:hover {
-    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    box-shadow: var(--elevation-3);
     transition: box-shadow 0.2s ease;
 }
 
 .hover\:shadow-2xl:hover {
-    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.08), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
     transition: box-shadow 0.2s ease;
 }
 
@@ -218,8 +680,8 @@ input:focus,
 textarea:focus,
 select:focus {
     outline: none;
-    border-color: #3b82f6;
-    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+    border-color: var(--blue-main);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
     transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
@@ -231,28 +693,31 @@ textarea::placeholder {
 }
 
 /* ============================================
-   NAVIGATION ENHANCEMENTS
+   NAVIGATION – Enterprise SaaS feel
    ============================================ */
 
-/* Fixed navbar improvements */
+/* Fixed navbar – subtle elevation, clean border */
 nav {
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    box-shadow: var(--elevation-nav);
+    border-bottom: 1px solid var(--gray-border) !important;
 }
 
-/* Navigation link hover - subtle */
+/* Navigation link hover */
 nav a {
-    transition: all 0.2s ease;
+    transition: color 0.2s ease;
     position: relative;
 }
 
 nav a:hover {
-    color: #2563eb;
+    color: var(--blue-main);
 }
 
 /* Active navigation state */
 nav a.bg-gray-50 {
-    background-color: #f9fafb;
+    background-color: var(--blue-soft) !important;
+    color: var(--blue-main) !important;
 }
 
 /* Mobile menu improvements */
@@ -287,7 +752,7 @@ nav a.bg-gray-50 {
 
 /* Subtle card hover */
 .border-2:hover {
-    border-color: #e5e7eb;
+    border-color: var(--gray-border);
 }
 
 /* ============================================
@@ -296,13 +761,13 @@ nav a.bg-gray-50 {
 
 /* Improved focus styles for accessibility */
 *:focus {
-    outline: 2px solid #3b82f6;
+    outline: 2px solid var(--blue-main);
     outline-offset: 2px;
 }
 
 button:focus,
 a:focus {
-    outline: 2px solid #3b82f6;
+    outline: 2px solid var(--blue-main);
     outline-offset: 2px;
     border-radius: 4px;
 }
@@ -323,18 +788,18 @@ a:focus {
 }
 
 ::-webkit-scrollbar-track {
-    background: #f1f5f9;
+    background: var(--gray-bg-section);
     border-radius: 5px;
 }
 
 ::-webkit-scrollbar-thumb {
-    background: #3b82f6;
+    background: var(--blue-main);
     border-radius: 5px;
-    border: 2px solid #f1f5f9;
+    border: 2px solid var(--gray-bg-section);
 }
 
 ::-webkit-scrollbar-thumb:hover {
-    background: #2563eb;
+    background: var(--blue-main-hover);
 }
 
 /* ============================================
@@ -388,7 +853,7 @@ button:disabled {
 
 /* Better contrast for corporate readability */
 .text-gray-900 {
-    color: #111827;
+    color: var(--gray-heading);
 }
 
 /* Professional spacing for corporate content */
@@ -411,8 +876,8 @@ button:disabled {
 }
 
 .bg-blue-600:hover {
-    background-color: #2563eb;
-    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    background-color: var(--blue-main-hover);
+    box-shadow: var(--shadow-card-hover);
 }
 
 /* Removed scale on hover for professional look */
@@ -422,15 +887,21 @@ button:disabled {
 
 /* Professional border radius */
 .rounded-lg {
-    border-radius: 0.5rem;
+    border-radius: var(--radius-card);
 }
 
 .rounded-xl {
-    border-radius: 0.75rem;
+    border-radius: var(--radius-lg);
 }
 
 .rounded-2xl {
-    border-radius: 1rem;
+    border-radius: 1.25rem;
+}
+
+/* Company intro / content images */
+img.rounded-lg {
+    border-radius: var(--radius-card);
+    box-shadow: var(--elevation-2);
 }
 
 /* ============================================
@@ -477,12 +948,12 @@ button:disabled {
 
 /* Better text selection */
 ::selection {
-    background-color: #3b82f6;
+    background-color: var(--blue-main);
     color: #ffffff;
 }
 
 ::-moz-selection {
-    background-color: #3b82f6;
+    background-color: var(--blue-main);
     color: #ffffff;
 }
 
@@ -510,12 +981,12 @@ table {
 th, td {
     padding: 0.75rem;
     text-align: left;
-    border-bottom: 1px solid #e5e7eb;
+    border-bottom: 1px solid var(--gray-border);
 }
 
 /* Better code block styling (if used) */
 code {
-    background-color: #f3f4f6;
+    background-color: var(--gray-bg);
     padding: 0.125rem 0.375rem;
     border-radius: 0.25rem;
     font-size: 0.875em;
@@ -645,8 +1116,8 @@ label {
 
 /* Improved loading spinner (if needed) */
 .spinner {
-    border: 2px solid #f3f4f6;
-    border-top: 2px solid #3b82f6;
+    border: 2px solid var(--gray-bg);
+    border-top: 2px solid var(--blue-main);
     border-radius: 50%;
     width: 20px;
     height: 20px;
@@ -660,7 +1131,7 @@ label {
 
 /* Better focus-visible support */
 *:focus-visible {
-    outline: 2px solid #3b82f6;
+    outline: 2px solid var(--blue-main);
     outline-offset: 2px;
     border-radius: 4px;
 }
@@ -816,7 +1287,7 @@ img {
     position: absolute;
     top: -40px;
     left: 0;
-    background: #3b82f6;
+    background: var(--blue-main);
     color: white;
     padding: 8px;
     text-decoration: none;
@@ -867,16 +1338,16 @@ img {
 }
 
 .tab-button:hover {
-    color: #2563eb;
+    color: var(--blue-main);
 }
 
 .tab-button.active {
-    color: #2563eb;
-    border-bottom-color: #2563eb;
+    color: var(--blue-main);
+    border-bottom-color: var(--blue-main);
 }
 
 .tab-button:focus {
-    outline: 2px solid #3b82f6;
+    outline: 2px solid var(--blue-main);
     outline-offset: 4px;
     border-radius: 4px;
 }
@@ -975,7 +1446,7 @@ img {
 }
 
 #active-filters span:hover {
-    background-color: #dbeafe;
+    background-color: var(--blue-soft-icon);
 }
 
 /* Filter group animations */
@@ -1118,4 +1589,39 @@ img {
 
 .what-we-offer-block .what-we-offer-block-list li:last-child {
     margin-bottom: 0;
+}
+
+/* Diagram / scenario image containers – reserve space before image loads so % positions work on server.
+   Clip extra bottom space from solution diagram images by filling container and aligning to top. */
+#diagram-container,
+#scenario-image-container {
+    aspect-ratio: 16/10;
+    min-height: 280px;
+    position: relative;
+}
+#diagram-container img,
+#scenario-image-container #scenario-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+    display: block;
+}
+/* Solution cards grid – align images to top so bottom padding is cropped */
+.grid.grid-cols-2.sm\:grid-cols-3.md\:grid-cols-4.lg\:grid-cols-5 .aspect-\[1\.6\] img {
+    object-position: top center;
+}
+
+/* Edit mode for diagram / scenario buttons – drag cursor and subtle cue */
+#diagram-container.diagram-edit-mode .diagram-btn,
+#scenario-image-container.diagram-edit-mode .scenario-section-btn {
+    cursor: move;
+}
+#diagram-container.diagram-edit-mode .diagram-btn:hover,
+#scenario-image-container.diagram-edit-mode .scenario-section-btn:hover {
+    border-color: var(--blue-main);
+    box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2);
 }

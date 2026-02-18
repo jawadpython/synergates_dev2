@@ -1,5 +1,16 @@
-// Mobile Menu Toggle
-document.addEventListener('DOMContentLoaded', function() {
+// Mobile Menu Toggle & i18n
+document.addEventListener('DOMContentLoaded', async function() {
+    // Initialize i18n (load translations, apply to DOM)
+    if (window.i18n) {
+        await window.i18n.init();
+        // Language toggle buttons
+        document.querySelectorAll('[data-lang-btn]').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const lang = this.getAttribute('data-lang-btn');
+                if (lang && window.i18n) window.i18n.setLanguage(lang);
+            });
+        });
+    }
     const mobileMenuBtn = document.getElementById('mobile-menu-btn');
     const mobileMenu = document.getElementById('mobile-menu');
     
@@ -76,12 +87,8 @@ document.addEventListener('DOMContentLoaded', function() {
             if (formMessage) {
                 formMessage.classList.remove('hidden', 'bg-red-100', 'text-red-700', 'border-red-300');
                 formMessage.classList.add('bg-green-100', 'text-green-700', 'border', 'border-green-300');
-                formMessage.innerHTML = `
-                    <div class="flex items-center">
-                        <i class="fas fa-check-circle mr-2"></i>
-                        <span>Thank you for your consultation request! Our team will contact you within 24 hours to schedule your free consultation.</span>
-                    </div>
-                `;
+                const msg = (window.i18n && window.i18n.t) ? window.i18n.t('contact.formSuccess') : 'Thank you for your consultation request! Our team will contact you within 24 hours to schedule your free consultation.';
+                formMessage.innerHTML = `<div class="flex items-center"><i class="fas fa-check-circle mr-2"></i><span>${msg}</span></div>`;
                 
                 // Scroll to message
                 formMessage.scrollIntoView({ behavior: 'smooth', block: 'nearest' });

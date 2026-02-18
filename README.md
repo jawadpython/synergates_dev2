@@ -66,8 +66,18 @@ hikvision-clone/
 ## Getting Started
 
 1. Clone or download this repository
-2. Open `index.html` in a web browser
+2. Open `index.html` in a web browser (or run a local server, see below)
 3. No build process or installation required
+
+### Running with Python (for “Save positions to server”)
+
+To use the **Save positions to server** button on solution-detail pages, run the included Python server instead of `python -m http.server`:
+
+```bash
+python server.py
+```
+
+Then open e.g. `http://localhost:8000/solution-detail.html?scenario=hotels`, arrange the buttons, and click **Save positions to server**. Positions are stored in `data/positions.json` and load for every visitor.
 
 ## Browser Support
 

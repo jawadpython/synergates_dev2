@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Leading technology and security solutions provider. Innovative corporate solutions for businesses worldwide.">
-    <meta name="keywords" content="security solutions, technology solutions, corporate security, business technology, enterprise solutions">
-    <meta name="author" content="TechSec Solutions">
-    <title>TechSec Solutions - Advanced Technology & Security Solutions</title>
+    <meta name="description" content="Synergates – Intégrateur de solutions technologiques au Maroc et en Afrique. Sécurité électronique et infrastructures technologiques.">
+    <meta name="keywords" content="Synergates, sécurité électronique, solutions technologiques, Casablanca, Maroc, Afrique">
+    <meta name="author" content="Synergates">
+    <title>Synergates – Intégrateur de solutions technologiques au Maroc et en Afrique</title>
     
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -18,470 +18,268 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body class="bg-white">
-    <!-- Navigation -->
-    <nav class="bg-white border-b border-gray-200 fixed w-full top-0 z-50">
+    <!-- Navigation: fixed size, same 6 links + EN/FR + phone on all pages -->
+    <nav class="site-nav bg-white border-b border-gray-200 fixed w-full top-0 z-50 shadow-sm">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-16">
-                <div class="flex items-center">
+                <div class="flex items-center flex-shrink-0">
                     <a href="index.html" class="flex items-center space-x-3">
-                        <!-- Logo Placeholder -->
                         <div class="w-10 h-10 bg-blue-600 rounded flex items-center justify-center">
-                            <span class="text-white font-bold text-lg">TS</span>
+                            <span class="text-white font-bold text-lg">S</span>
                         </div>
-                        <span class="text-xl font-semibold text-gray-900">TechSec</span>
+                        <span class="text-xl font-semibold text-gray-900" data-i18n="common.brand">SYNERGATES</span>
                     </a>
                 </div>
-                
-                <!-- Desktop Menu -->
-                <div class="hidden md:flex items-center space-x-8">
-                    <a href="index.html" class="text-blue-600 font-medium">Home</a>
-                    <a href="solutions.html" class="text-gray-700 hover:text-gray-900 font-medium transition-colors">Solutions</a>
-                    <a href="industries.html" class="text-gray-700 hover:text-gray-900 font-medium transition-colors">Industries</a>
-                    <a href="projects.html" class="text-gray-700 hover:text-gray-900 font-medium transition-colors">Projects</a>
-                    <a href="about.html" class="text-gray-700 hover:text-gray-900 font-medium transition-colors">About</a>
-                    <a href="contact.html" class="text-gray-700 hover:text-gray-900 font-medium transition-colors">Contact</a>
-                    <a href="contact.html" class="ml-4 bg-blue-600 text-white px-5 py-2 rounded font-medium hover:bg-blue-700 transition-colors">Get Started</a>
+                <div class="nav-desktop hidden md:flex items-center space-x-5 flex-nowrap">
+                    <a href="index.html" class="nav-link text-blue-600 font-medium whitespace-nowrap" data-i18n="common.home">Accueil</a>
+                    <a href="solutions.html" class="nav-link text-gray-700 hover:text-gray-900 font-medium transition-colors whitespace-nowrap" data-i18n="common.solutions">Solutions</a>
+                    <a href="projects.html" class="nav-link text-gray-700 hover:text-gray-900 font-medium transition-colors whitespace-nowrap" data-i18n="common.projects">Projets</a>
+                    <a href="about.html" class="nav-link text-gray-700 hover:text-gray-900 font-medium transition-colors whitespace-nowrap" data-i18n="common.about">À propos</a>
+                    <a href="contact.html" class="nav-link text-gray-700 hover:text-gray-900 font-medium transition-colors whitespace-nowrap" data-i18n="common.contact">Contact</a>
+                    <a href="faq.html" class="nav-link text-gray-700 hover:text-gray-900 font-medium transition-colors whitespace-nowrap" data-i18n="common.faq">FAQ</a>
+                    <div class="flex items-center gap-2 ml-1 flex-shrink-0" role="group" aria-label="Language">
+                        <button type="button" data-lang-btn="en" class="lang-btn px-2 py-1 text-sm rounded hover:bg-gray-100">EN</button>
+                        <span class="text-gray-400">|</span>
+                        <button type="button" data-lang-btn="fr" class="lang-btn px-2 py-1 text-sm rounded hover:bg-gray-100">FR</button>
+                    </div>
+                    <a href="tel:+212522096855" class="nav-link ml-2 text-gray-700 hover:text-gray-900 font-medium flex-shrink-0 whitespace-nowrap"><i class="fas fa-phone mr-1"></i><span class="nav-phone">+212 522 09 68 55</span></a>
                 </div>
-                
-                <!-- Mobile Menu Button -->
-                <button id="mobile-menu-btn" class="md:hidden text-gray-700 focus:outline-none p-2" aria-label="Toggle menu">
+                <button id="mobile-menu-btn" class="nav-mobile-btn md:hidden text-gray-700 focus:outline-none p-2" aria-label="Toggle menu">
                     <i class="fas fa-bars text-2xl"></i>
                 </button>
             </div>
         </div>
-        
-        <!-- Mobile Menu -->
         <div id="mobile-menu" class="hidden md:hidden bg-white border-t shadow-lg">
             <div class="px-4 pt-2 pb-4 space-y-1">
-                <a href="index.html" class="block px-4 py-3 text-blue-600 bg-blue-50 rounded-lg font-medium">Home</a>
-                <a href="solutions.html" class="block px-4 py-3 text-gray-700 hover:bg-gray-100 rounded-lg">Solutions</a>
-                <a href="industries.html" class="block px-4 py-3 text-gray-700 hover:bg-gray-100 rounded-lg">Industries</a>
-                <a href="projects.html" class="block px-4 py-3 text-gray-700 hover:bg-gray-100 rounded-lg">Projects</a>
-                <a href="about.html" class="block px-4 py-3 text-gray-700 hover:bg-gray-100 rounded-lg">About</a>
-                <a href="contact.html" class="block px-4 py-3 text-gray-700 hover:bg-gray-100 rounded-lg">Contact</a>
-                <a href="contact.html" class="block px-4 py-3 bg-blue-600 text-white rounded-lg text-center font-medium mt-2">Get Started</a>
+                <a href="index.html" class="block px-4 py-3 text-blue-600 bg-blue-50 rounded-lg font-medium" data-i18n="common.home">Accueil</a>
+                <a href="solutions.html" class="block px-4 py-3 text-gray-700 hover:bg-gray-100 rounded-lg" data-i18n="common.solutions">Solutions</a>
+                <a href="projects.html" class="block px-4 py-3 text-gray-700 hover:bg-gray-100 rounded-lg" data-i18n="common.projects">Projets</a>
+                <a href="about.html" class="block px-4 py-3 text-gray-700 hover:bg-gray-100 rounded-lg" data-i18n="common.about">À propos</a>
+                <a href="contact.html" class="block px-4 py-3 text-gray-700 hover:bg-gray-100 rounded-lg" data-i18n="common.contact">Contact</a>
+                <a href="faq.html" class="block px-4 py-3 text-gray-700 hover:bg-gray-100 rounded-lg" data-i18n="common.faq">FAQ</a>
+                <div class="flex justify-center gap-2 py-2">
+                    <button type="button" data-lang-btn="en" class="lang-btn px-3 py-1 text-sm rounded">EN</button>
+                    <button type="button" data-lang-btn="fr" class="lang-btn px-3 py-1 text-sm rounded">FR</button>
+                </div>
+                <a href="tel:+212522096855" class="block px-4 py-3 text-center font-medium">+212 522 09 68 55</a>
             </div>
         </div>
     </nav>
 
-    <!-- Hero Section -->
-    <section class="pt-16 md:pt-20 lg:pt-24 bg-slate-900 text-white relative overflow-hidden">
-        <div class="absolute inset-0 z-0">
-            <img src="images/index/hero-background.jpg" alt="Enterprise Technology Solutions" class="w-full h-full object-cover opacity-20">
-        </div>
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 sm:py-32 md:py-40 relative z-10">
-            <div class="text-center max-w-4xl mx-auto">
-                <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
-                    Enterprise Technology Solutions
-                </h1>
-                <p class="text-lg md:text-xl text-gray-300 mb-10 max-w-2xl mx-auto leading-relaxed">
-                    Transform your business with technology infrastructure, security systems, and solutions designed for enterprise operations.
-                </p>
-                <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
-                    <a href="solutions.html" class="bg-blue-600 text-white px-8 py-3 rounded text-base font-medium hover:bg-blue-700 transition-colors">
-                        Explore Solutions
-                    </a>
-                    <a href="contact.html" class="bg-transparent text-white border border-gray-600 px-8 py-3 rounded text-base font-medium hover:border-gray-400 transition-colors">
-                        Schedule Consultation
-                    </a>
-                </div>
-                <div class="mt-16 pt-8 border-t border-gray-700 flex flex-wrap justify-center items-center gap-6 text-sm text-gray-400">
-                    <span>10+ Years Experience</span>
-                    <span class="text-gray-600">•</span>
-                    <span>5000+ Clients</span>
-                    <span class="text-gray-600">•</span>
-                    <span>99.9% Uptime</span>
-                    <span class="text-gray-600">•</span>
-                    <span>24/7 Support</span>
-                </div>
+    <!-- Hero (original design: dark) -->
+    <section class="bg-gray-900 pt-24 md:pt-28 lg:pt-32 pb-16 md:pb-20">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4 leading-tight" data-i18n="index.synergatesTitle">Synergates – Intégrateur de solutions technologiques au Maroc et en Afrique</h1>
+            <p class="text-lg md:text-xl text-gray-300 mb-6" data-i18n="index.synergatesSubtitle">Votre partenaire en sécurité électronique et infrastructures technologiques</p>
+            <p class="text-base text-gray-400 mb-8 max-w-2xl mx-auto leading-relaxed" data-i18n="index.synergatesIntro">Synergates est un intégrateur basé à Casablanca, spécialisé dans la conception, l'installation et la maintenance de solutions à valeur ajoutée. Nous accompagnons les secteurs pétrolier, industriel, tertiaire et institutionnel avec des systèmes fiables et conformes aux normes internationales.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="solutions.html" class="inline-flex items-center justify-center bg-blue-600 text-white px-6 py-3 rounded-lg font-medium hover:bg-blue-700 transition-colors" data-i18n="index.exploreSolutions">Explorer nos solutions</a>
+                <a href="contact.html" class="inline-flex items-center justify-center bg-white text-gray-900 px-6 py-3 rounded-lg font-medium hover:bg-gray-100 transition-colors" data-i18n="index.contactezNous">Contactez-nous</a>
             </div>
         </div>
     </section>
 
-    <!-- Company Introduction -->
-    <section class="py-20 md:py-28 bg-white">
+    <!-- Company intro (original design: two-column with image) -->
+    <section class="py-16 md:py-20 bg-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
-                <div>
-                    <img src="images/index/company-intro.jpg" alt="Enterprise Technology Solutions" class="w-full h-auto rounded-lg shadow-lg mb-8 lg:mb-0">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="relative rounded-lg overflow-hidden shadow-lg bg-gray-100 aspect-video">
+                    <img src="images/about/our-company.jpg" alt="Synergates - Our company" class="w-full h-full object-cover block" onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
+                    <div class="hidden absolute inset-0 flex items-center justify-center bg-gray-100">
+                        <i class="fas fa-building text-6xl text-gray-400"></i>
+                    </div>
                 </div>
                 <div>
-                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6 leading-tight">
-                        Leading Enterprise Technology Solutions
-                    </h2>
-                    <p class="text-base text-gray-600 mb-6 leading-relaxed">
-                        TechSec Solutions provides enterprise-grade technology and security infrastructure. With over a decade of expertise, we deliver solutions that help organizations achieve operational excellence, enhance security, and drive digital transformation.
-                    </p>
-                    <p class="text-base text-gray-600 mb-8 leading-relaxed">
-                        Our team of certified engineers and security specialists works with Fortune 500 companies, government agencies, and growing businesses to design, implement, and maintain mission-critical systems.
-                    </p>
-                    <div class="flex flex-col sm:flex-row gap-6">
-                        <a href="about.html" class="text-blue-600 font-medium hover:text-blue-700 transition-colors">
-                            Learn More About Us →
-                        </a>
-                        <a href="projects.html" class="text-gray-700 font-medium hover:text-gray-900 transition-colors">
-                            View Case Studies →
-                        </a>
-                    </div>
-                </div>
-                <div class="grid grid-cols-2 gap-8 lg:col-span-2">
-                    <div class="bg-gray-50 p-8 rounded border border-gray-200">
-                        <div class="text-4xl font-bold text-gray-900 mb-2">10+</div>
-                        <div class="text-gray-600 text-sm">Years of Excellence</div>
-                    </div>
-                    <div class="bg-gray-50 p-8 rounded border border-gray-200 mt-8">
-                        <div class="text-4xl font-bold text-gray-900 mb-2">5000+</div>
-                        <div class="text-gray-600 text-sm">Satisfied Clients</div>
-                    </div>
-                    <div class="bg-gray-50 p-8 rounded border border-gray-200">
-                        <div class="text-4xl font-bold text-gray-900 mb-2">50+</div>
-                        <div class="text-gray-600 text-sm">Expert Engineers</div>
-                    </div>
-                    <div class="bg-gray-50 p-8 rounded border border-gray-200 mt-8">
-                        <div class="text-4xl font-bold text-gray-900 mb-2">99.9%</div>
-                        <div class="text-gray-600 text-sm">Uptime SLA</div>
-                    </div>
+                    <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-4" data-i18n="index.introTitle">Notre entreprise</h2>
+                    <p class="text-gray-600 mb-6 leading-relaxed" data-i18n="index.synergatesIntro">Synergates est un intégrateur basé à Casablanca, spécialisé dans la conception, l'installation et la maintenance de solutions à valeur ajoutée. Nous accompagnons les secteurs pétrolier, industriel, tertiaire et institutionnel avec des systèmes fiables et conformes aux normes internationales.</p>
+                    <a href="about.html" class="text-blue-600 font-medium hover:text-blue-700 transition-colors" data-i18n="index.learnMoreAbout">En savoir plus →</a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Solutions Overview -->
-    <section class="py-20 md:py-28 bg-gray-50">
+    <!-- Technology Solutions (original design: grid) -->
+    <section class="py-16 md:py-20 bg-gray-50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-                    Technology Solutions
-                </h2>
-                <p class="text-base text-gray-600 max-w-2xl mx-auto">
-                    Technology solutions designed to address critical business challenges and drive growth
-                </p>
+            <div class="text-center mb-12">
+                <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2" data-i18n="index.nosExpertises">Nos expertises</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto" data-i18n="index.techSolutionsDesc">Solutions technologiques à valeur ajoutée pour vos projets</p>
             </div>
-            
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <div class="bg-white p-8 rounded border border-gray-200 hover:border-gray-300 transition-colors">
-                    <img src="images/index/enterprise-security.jpg" alt="Enterprise Security" class="w-full h-48 object-cover rounded mb-6">
-                    <div class="w-12 h-12 bg-blue-600 rounded flex items-center justify-center mb-6">
-                        <i class="fas fa-shield-alt text-white text-lg"></i>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
+                <a href="solutions.html" class="group bg-white p-6 rounded-lg shadow-sm border border-gray-200 hover:border-blue-500 hover:shadow-md transition-all text-center">
+                    <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-lock text-xl text-blue-600"></i>
                     </div>
-                    <h3 class="text-xl font-bold text-gray-900 mb-3">Enterprise Security</h3>
-                    <p class="text-gray-600 mb-6 text-sm leading-relaxed">
-                        Multi-layered security architecture protecting your digital infrastructure, data assets, and physical facilities with advanced threat detection and response capabilities.
-                    </p>
-                    <a href="solutions.html#enterprise" class="text-blue-600 font-medium hover:text-blue-700 transition-colors text-sm">
-                        Learn More →
-                    </a>
-                </div>
-                
-                <div class="bg-white p-8 rounded border border-gray-200 hover:border-gray-300 transition-colors">
-                    <img src="images/index/network-infrastructure.jpg" alt="Network Infrastructure" class="w-full h-48 object-cover rounded mb-6">
-                    <div class="w-12 h-12 bg-blue-600 rounded flex items-center justify-center mb-6">
-                        <i class="fas fa-network-wired text-white text-lg"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-gray-900 mb-3">Network Infrastructure</h3>
-                    <p class="text-gray-600 mb-6 text-sm leading-relaxed">
-                        Scalable, high-performance network solutions engineered for reliability, security, and seamless connectivity across distributed enterprise environments.
-                    </p>
-                    <a href="solutions.html" class="text-blue-600 font-medium hover:text-blue-700 transition-colors text-sm">
-                        Learn More →
-                    </a>
-                </div>
-                
-                <div class="bg-white p-8 rounded border border-gray-200 hover:border-gray-300 transition-colors">
-                    <img src="images/index/cloud-solutions.jpg" alt="Cloud Solutions" class="w-full h-48 object-cover rounded mb-6">
-                    <div class="w-12 h-12 bg-blue-600 rounded flex items-center justify-center mb-6">
-                        <i class="fas fa-cloud text-white text-lg"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-gray-900 mb-3">Cloud Solutions</h3>
-                    <p class="text-gray-600 mb-6 text-sm leading-relaxed">
-                        Secure, scalable cloud infrastructure and hybrid solutions enabling digital transformation, remote collaboration, and business continuity.
-                    </p>
-                    <a href="solutions.html" class="text-blue-600 font-medium hover:text-blue-700 transition-colors text-sm">
-                        Learn More →
-                    </a>
-                </div>
-                
-                <div class="bg-white p-8 rounded border border-gray-200 hover:border-gray-300 transition-colors">
-                    <div class="w-12 h-12 bg-blue-600 rounded flex items-center justify-center mb-6">
-                        <i class="fas fa-video text-white text-lg"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-gray-900 mb-3">Surveillance & Monitoring</h3>
-                    <p class="text-gray-600 mb-6 text-sm leading-relaxed">
-                        Intelligent surveillance systems with AI-powered analytics, real-time monitoring, and comprehensive coverage for enhanced security and operational insights.
-                    </p>
-                    <a href="solutions.html" class="text-blue-600 font-medium hover:text-blue-700 transition-colors text-sm">
-                        Learn More →
-                    </a>
-                </div>
-                
-                <div class="bg-white p-8 rounded border border-gray-200 hover:border-gray-300 transition-colors">
-                    <div class="w-12 h-12 bg-blue-600 rounded flex items-center justify-center mb-6">
-                        <i class="fas fa-brain text-white text-lg"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-gray-900 mb-3">AI & Analytics</h3>
-                    <p class="text-gray-600 mb-6 text-sm leading-relaxed">
-                        Advanced analytics and machine learning solutions that transform data into actionable intelligence, driving informed decision-making and predictive insights.
-                    </p>
-                    <a href="solutions.html" class="text-blue-600 font-medium hover:text-blue-700 transition-colors text-sm">
-                        Learn More →
-                    </a>
-                </div>
-                
-                <div class="bg-white p-8 rounded border border-gray-200 hover:border-gray-300 transition-colors">
-                    <div class="w-12 h-12 bg-blue-600 rounded flex items-center justify-center mb-6">
-                        <i class="fas fa-headset text-white text-lg"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-gray-900 mb-3">Managed Services</h3>
-                    <p class="text-gray-600 mb-6 text-sm leading-relaxed">
-                        Comprehensive managed services including 24/7 monitoring, proactive maintenance, and expert support ensuring optimal system performance and reliability.
-                    </p>
-                    <a href="contact.html" class="text-blue-600 font-medium hover:text-blue-700 transition-colors text-sm">
-                        Learn More →
-                    </a>
-                </div>
-            </div>
-            
-            <div class="text-center mt-12">
-                <a href="solutions.html" class="bg-blue-600 text-white px-8 py-3 rounded font-medium hover:bg-blue-700 transition-colors">
-                    View All Solutions
+                    <span class="text-sm font-medium text-gray-800" data-i18n="index.expertise1">Sécurité électronique</span>
                 </a>
+                <a href="solutions.html" class="group bg-white p-6 rounded-lg shadow-sm border border-gray-200 hover:border-blue-500 hover:shadow-md transition-all text-center">
+                    <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-server text-xl text-blue-600"></i>
+                    </div>
+                    <span class="text-sm font-medium text-gray-800" data-i18n="index.expertise2">Ingénierie IT</span>
+                </a>
+                <a href="solutions.html" class="group bg-white p-6 rounded-lg shadow-sm border border-gray-200 hover:border-blue-500 hover:shadow-md transition-all text-center">
+                    <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-wifi text-xl text-blue-600"></i>
+                    </div>
+                    <span class="text-sm font-medium text-gray-800" data-i18n="index.expertise3">Réseaux et communications</span>
+                </a>
+                <a href="solutions.html" class="group bg-white p-6 rounded-lg shadow-sm border border-gray-200 hover:border-blue-500 hover:shadow-md transition-all text-center">
+                    <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-tv text-xl text-blue-600"></i>
+                    </div>
+                    <span class="text-sm font-medium text-gray-800" data-i18n="index.expertise4">Affichage dynamique</span>
+                </a>
+                <a href="solutions.html" class="group bg-white p-6 rounded-lg shadow-sm border border-gray-200 hover:border-blue-500 hover:shadow-md transition-all text-center">
+                    <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-home text-xl text-blue-600"></i>
+                    </div>
+                    <span class="text-sm font-medium text-gray-800" data-i18n="index.expertise5">Domotique</span>
+                </a>
+                <a href="solutions.html" class="group bg-white p-6 rounded-lg shadow-sm border border-gray-200 hover:border-blue-500 hover:shadow-md transition-all text-center">
+                    <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-volume-up text-xl text-blue-600"></i>
+                    </div>
+                    <span class="text-sm font-medium text-gray-800" data-i18n="index.expertise6">Sonorisation</span>
+                </a>
+            </div>
+            <div class="text-center mt-10">
+                <a href="solutions.html" class="text-blue-600 font-medium hover:text-blue-700 transition-colors" data-i18n="index.viewAllSolutions">Voir toutes les solutions →</a>
             </div>
         </div>
     </section>
 
-    <!-- Industries Served -->
-    <section class="py-20 md:py-28 bg-white">
+    <!-- Industries We Serve (original design) -->
+    <section class="py-16 md:py-20 bg-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-                    Industries We Serve
-                </h2>
-                <p class="text-base text-gray-600 max-w-2xl mx-auto">
-                    Specialized solutions tailored to the unique requirements and compliance standards of your industry
-                </p>
+            <div class="text-center mb-12">
+                <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2" data-i18n="index.nosSecteurs">Nos secteurs d'activité</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto" data-i18n="index.industriesDesc">Solutions adaptées aux exigences des secteurs pétrolier, industriel, tertiaire et institutionnel</p>
             </div>
-            
-            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6">
-                <a href="industries.html" class="bg-gray-50 p-6 rounded border border-gray-200 hover:border-gray-300 transition-colors text-center">
-                    <div class="w-12 h-12 bg-gray-200 rounded flex items-center justify-center mx-auto mb-4">
-                        <i class="fas fa-building text-gray-600 text-lg"></i>
-                    </div>
-                    <h3 class="font-semibold text-gray-900 mb-1 text-sm">Enterprise</h3>
-                    <p class="text-xs text-gray-600">Corporate Solutions</p>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <a href="solutions.html" class="bg-gray-50 p-6 rounded-lg border border-gray-200 hover:border-blue-500 hover:shadow-md transition-all text-center">
+                    <i class="fas fa-industry text-3xl text-gray-600 mb-3"></i>
+                    <span class="font-medium text-gray-900" data-i18n="index.secteurIndustriel">Industriel</span>
                 </a>
-                
-                <a href="industries.html" class="bg-gray-50 p-6 rounded border border-gray-200 hover:border-gray-300 transition-colors text-center">
-                    <div class="w-12 h-12 bg-gray-200 rounded flex items-center justify-center mx-auto mb-4">
-                        <i class="fas fa-store text-gray-600 text-lg"></i>
-                    </div>
-                    <h3 class="font-semibold text-gray-900 mb-1 text-sm">Retail</h3>
-                    <p class="text-xs text-gray-600">Commerce Solutions</p>
+                <a href="solutions.html" class="bg-gray-50 p-6 rounded-lg border border-gray-200 hover:border-blue-500 hover:shadow-md transition-all text-center">
+                    <i class="fas fa-building text-3xl text-gray-600 mb-3"></i>
+                    <span class="font-medium text-gray-900" data-i18n="index.secteurTertiaire">Tertiaire</span>
                 </a>
-                
-                <a href="industries.html" class="bg-gray-50 p-6 rounded border border-gray-200 hover:border-gray-300 transition-colors text-center">
-                    <div class="w-12 h-12 bg-gray-200 rounded flex items-center justify-center mx-auto mb-4">
-                        <i class="fas fa-industry text-gray-600 text-lg"></i>
-                    </div>
-                    <h3 class="font-semibold text-gray-900 mb-1 text-sm">Manufacturing</h3>
-                    <p class="text-xs text-gray-600">Industrial Tech</p>
+                <a href="solutions.html" class="bg-gray-50 p-6 rounded-lg border border-gray-200 hover:border-blue-500 hover:shadow-md transition-all text-center">
+                    <i class="fas fa-oil-well text-3xl text-gray-600 mb-3"></i>
+                    <span class="font-medium text-gray-900" data-i18n="index.secteurPetrolier">Pétrolier</span>
                 </a>
-                
-                <a href="industries.html" class="bg-gray-50 p-6 rounded border border-gray-200 hover:border-gray-300 transition-colors text-center">
-                    <div class="w-12 h-12 bg-gray-200 rounded flex items-center justify-center mx-auto mb-4">
-                        <i class="fas fa-graduation-cap text-gray-600 text-lg"></i>
-                    </div>
-                    <h3 class="font-semibold text-gray-900 mb-1 text-sm">Education</h3>
-                    <p class="text-xs text-gray-600">Campus Solutions</p>
-                </a>
-                
-                <a href="industries.html" class="bg-gray-50 p-6 rounded border border-gray-200 hover:border-gray-300 transition-colors text-center">
-                    <div class="w-12 h-12 bg-gray-200 rounded flex items-center justify-center mx-auto mb-4">
-                        <i class="fas fa-hospital text-gray-600 text-lg"></i>
-                    </div>
-                    <h3 class="font-semibold text-gray-900 mb-1 text-sm">Healthcare</h3>
-                    <p class="text-xs text-gray-600">Medical Solutions</p>
-                </a>
-                
-                <a href="industries.html" class="bg-gray-50 p-6 rounded border border-gray-200 hover:border-gray-300 transition-colors text-center">
-                    <div class="w-12 h-12 bg-gray-200 rounded flex items-center justify-center mx-auto mb-4">
-                        <i class="fas fa-warehouse text-gray-600 text-lg"></i>
-                    </div>
-                    <h3 class="font-semibold text-gray-900 mb-1 text-sm">Logistics</h3>
-                    <p class="text-xs text-gray-600">Supply Chain</p>
-                </a>
-            </div>
-            
-            <div class="text-center mt-12">
-                <a href="industries.html" class="text-blue-600 font-medium hover:text-blue-700 transition-colors">
-                    Explore All Industries →
+                <a href="solutions.html" class="bg-gray-50 p-6 rounded-lg border border-gray-200 hover:border-blue-500 hover:shadow-md transition-all text-center">
+                    <i class="fas fa-landmark text-3xl text-gray-600 mb-3"></i>
+                    <span class="font-medium text-gray-900" data-i18n="index.secteurInstitutionnel">Institutionnel</span>
                 </a>
             </div>
         </div>
     </section>
 
-    <!-- Why Choose Us -->
-    <section class="py-20 md:py-28 bg-gray-50">
+    <!-- Why Choose Us (original design – Synergates content) -->
+    <section class="py-16 md:py-20 bg-gray-50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-                    Why Leading Enterprises Choose Us
-                </h2>
-                <p class="text-base text-gray-600 max-w-2xl mx-auto">
-                    Proven expertise, enterprise-grade solutions, and commitment to your success
-                </p>
+            <div class="text-center mb-12">
+                <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2" data-i18n="index.pourquoiSynergates">Pourquoi choisir Synergates ?</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto" data-i18n="index.whyChooseUsDesc">Expertise locale et internationale, partenariats avec des marques de référence</p>
             </div>
-            
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-                <div class="bg-white p-8 rounded border border-gray-200">
-                    <div class="w-12 h-12 bg-blue-600 rounded flex items-center justify-center mb-6">
-                        <i class="fas fa-award text-white text-lg"></i>
-                    </div>
-                    <h3 class="text-lg font-bold text-gray-900 mb-3">Proven Excellence</h3>
-                    <p class="text-gray-600 text-sm leading-relaxed">
-                        Industry-recognized certifications and awards, with a track record of delivering mission-critical solutions for Fortune 500 companies.
-                    </p>
-                </div>
-                
-                <div class="bg-white p-8 rounded border border-gray-200">
-                    <div class="w-12 h-12 bg-blue-600 rounded flex items-center justify-center mb-6">
-                        <i class="fas fa-users text-white text-lg"></i>
-                    </div>
-                    <h3 class="text-lg font-bold text-gray-900 mb-3">Expert Team</h3>
-                    <p class="text-gray-600 text-sm leading-relaxed">
-                        Certified engineers, security specialists, and technology consultants with deep industry expertise and continuous training on latest technologies.
-                    </p>
-                </div>
-                
-                <div class="bg-white p-8 rounded border border-gray-200">
-                    <div class="w-12 h-12 bg-blue-600 rounded flex items-center justify-center mb-6">
-                        <i class="fas fa-shield-check text-white text-lg"></i>
-                    </div>
-                    <h3 class="text-lg font-bold text-gray-900 mb-3">Enterprise Security</h3>
-                    <p class="text-gray-600 text-sm leading-relaxed">
-                        Multi-layered security architecture with compliance frameworks (SOC 2, ISO 27001) ensuring your data and infrastructure remain protected.
-                    </p>
-                </div>
-                
-                <div class="bg-white p-8 rounded border border-gray-200">
-                    <div class="w-12 h-12 bg-blue-600 rounded flex items-center justify-center mb-6">
-                        <i class="fas fa-clock text-white text-lg"></i>
-                    </div>
-                    <h3 class="text-lg font-bold text-gray-900 mb-3">24/7 Support</h3>
-                    <p class="text-gray-600 text-sm leading-relaxed">
-                        Round-the-clock monitoring, proactive maintenance, and rapid response support ensuring maximum uptime and system reliability.
-                    </p>
-                </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <ul class="space-y-3 text-gray-600">
+                    <li class="flex items-start gap-2"><i class="fas fa-check text-green-600 mt-1"></i><span data-i18n="index.pourquoi1">Expertise locale et internationale</span></li>
+                    <li class="flex items-start gap-2"><i class="fas fa-check text-green-600 mt-1"></i><span data-i18n="index.pourquoi2">Partenariats avec des marques de référence (Hikvision, Dahua, Axis, Huawei, Cisco, Honeywell…)</span></li>
+                </ul>
+                <ul class="space-y-3 text-gray-600">
+                    <li class="flex items-start gap-2"><i class="fas fa-check text-green-600 mt-1"></i><span data-i18n="index.pourquoi3">Réactivité et proximité grâce à une équipe dédiée</span></li>
+                    <li class="flex items-start gap-2"><i class="fas fa-check text-green-600 mt-1"></i><span data-i18n="index.pourquoi4">Solutions évolutives et conformes aux normes (ATEX, EN54, ISO 9001)</span></li>
+                </ul>
             </div>
         </div>
     </section>
 
-    <!-- Call-to-Action Section -->
-    <section class="py-20 md:py-28 bg-blue-600 text-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto">
-                <h2 class="text-3xl md:text-4xl font-bold mb-6 leading-tight">
-                    Ready to Transform Your Technology Infrastructure?
-                </h2>
-                <p class="text-base md:text-lg text-blue-100 mb-10 max-w-2xl mx-auto">
-                    Schedule a consultation with our experts to discover how our enterprise solutions can drive innovation, enhance security, and accelerate your digital transformation.
-                </p>
-                <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
-                    <a href="contact.html" class="bg-white text-blue-600 px-8 py-3 rounded text-base font-medium hover:bg-gray-100 transition-colors">
-                        Schedule Consultation
-                    </a>
-                    <a href="solutions.html" class="bg-transparent text-white border border-white/30 px-8 py-3 rounded text-base font-medium hover:border-white/50 transition-colors">
-                        Explore Solutions
-                    </a>
-                </div>
+    <!-- Blue CTA (original design) -->
+    <section class="py-16 md:py-20 bg-blue-600">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-2xl md:text-3xl font-bold text-white mb-4" data-i18n="index.ctaTitle">Un projet en tête ?</h2>
+            <p class="text-blue-100 mb-8 max-w-2xl mx-auto" data-i18n="index.ctaSubtitle">Nos ingénieurs sont à votre écoute pour une étude ou un devis personnalisé.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="contact.html" class="inline-flex items-center justify-center bg-white text-blue-600 px-8 py-3 rounded-lg font-medium hover:bg-gray-100 transition-colors" data-i18n="index.contactezNous">Contactez-nous</a>
+                <a href="tel:+212522096855" class="inline-flex items-center justify-center bg-transparent text-white border border-white px-8 py-3 rounded-lg font-medium hover:bg-white/10 transition-colors"><i class="fas fa-phone mr-2"></i> +212 522 09 68 55</a>
             </div>
         </div>
     </section>
 
-    <!-- Footer -->
+    <!-- Footer (original design: 4-column with Synergates + client details) -->
     <footer class="bg-gray-900 text-gray-300">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
-                <!-- Company Info -->
                 <div>
                     <div class="flex items-center space-x-3 mb-4">
                         <div class="w-10 h-10 bg-blue-600 rounded flex items-center justify-center">
-                            <span class="text-white font-bold text-lg">TS</span>
+                            <span class="text-white font-bold text-lg">S</span>
                         </div>
-                        <span class="text-xl font-semibold text-white">TechSec</span>
+                        <span class="text-xl font-semibold text-white" data-i18n="common.brand">SYNERGATES</span>
                     </div>
-                    <p class="text-gray-400 mb-6 text-sm leading-relaxed">
-                        Leading provider of advanced technology and security solutions for businesses worldwide.
-                    </p>
+                    <p class="text-gray-400 mb-6 text-sm leading-relaxed" data-i18n="common.footerDesc">Intégrateur de solutions technologiques au Maroc et en Afrique. Sécurité électronique et infrastructures.</p>
                     <div class="flex space-x-4">
-                        <a href="#" class="text-gray-400 hover:text-white transition-colors" aria-label="LinkedIn">
-                            <i class="fab fa-linkedin text-lg"></i>
-                        </a>
-                        <a href="#" class="text-gray-400 hover:text-white transition-colors" aria-label="Twitter">
-                            <i class="fab fa-twitter text-lg"></i>
-                        </a>
-                        <a href="#" class="text-gray-400 hover:text-white transition-colors" aria-label="Facebook">
-                            <i class="fab fa-facebook text-lg"></i>
-                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors" aria-label="LinkedIn"><i class="fab fa-linkedin text-lg"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors" aria-label="Twitter"><i class="fab fa-twitter text-lg"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors" aria-label="Facebook"><i class="fab fa-facebook text-lg"></i></a>
                     </div>
                 </div>
-                
-                <!-- Quick Links -->
                 <div>
-                    <h3 class="text-white font-semibold text-base mb-4">Quick Links</h3>
+                    <h3 class="text-white font-semibold text-base mb-4" data-i18n="common.quickLinks">Liens rapides</h3>
                     <ul class="space-y-3 text-sm">
-                        <li><a href="solutions.html" class="text-gray-400 hover:text-white transition-colors">Solutions</a></li>
-                        <li><a href="industries.html" class="text-gray-400 hover:text-white transition-colors">Industries</a></li>
-                        <li><a href="projects.html" class="text-gray-400 hover:text-white transition-colors">Projects</a></li>
-                        <li><a href="about.html" class="text-gray-400 hover:text-white transition-colors">About Us</a></li>
-                        <li><a href="contact.html" class="text-gray-400 hover:text-white transition-colors">Contact</a></li>
+                        <li><a href="solutions.html" class="text-gray-400 hover:text-white transition-colors" data-i18n="common.solutions">Solutions</a></li>
+                        <li><a href="projects.html" class="text-gray-400 hover:text-white transition-colors" data-i18n="common.projects">Projets</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-white transition-colors" data-i18n="common.aboutUs">À propos</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-white transition-colors" data-i18n="common.contact">Contact</a></li>
                     </ul>
                 </div>
-                
-                <!-- Solutions -->
                 <div>
-                    <h3 class="text-white font-semibold text-base mb-4">Solutions</h3>
+                    <h3 class="text-white font-semibold text-base mb-4" data-i18n="common.solutions">Solutions</h3>
                     <ul class="space-y-3 text-sm">
-                        <li><a href="solutions.html#enterprise" class="text-gray-400 hover:text-white transition-colors">Enterprise Solutions</a></li>
-                        <li><a href="solutions.html#retail" class="text-gray-400 hover:text-white transition-colors">Retail Solutions</a></li>
-                        <li><a href="solutions.html#manufacturing" class="text-gray-400 hover:text-white transition-colors">Manufacturing</a></li>
-                        <li><a href="solutions.html#education" class="text-gray-400 hover:text-white transition-colors">Education</a></li>
+                        <li><a href="solutions.html" class="text-gray-400 hover:text-white transition-colors" data-i18n="index.expertise1">Sécurité électronique</a></li>
+                        <li><a href="solutions.html" class="text-gray-400 hover:text-white transition-colors" data-i18n="index.expertise2">Ingénierie IT</a></li>
+                        <li><a href="solutions.html" class="text-gray-400 hover:text-white transition-colors" data-i18n="index.expertise3">Réseaux et communications</a></li>
                     </ul>
                 </div>
-                
-                <!-- Contact Details -->
                 <div>
-                    <h3 class="text-white font-semibold text-base mb-4">Contact</h3>
+                    <h3 class="text-white font-semibold text-base mb-4" data-i18n="common.contact">Contact</h3>
                     <ul class="space-y-3 text-sm">
                         <li class="flex items-start">
                             <i class="fas fa-map-marker-alt mr-3 mt-1 text-gray-500"></i>
-                            <span class="text-gray-400">123 Business Park<br>Tech City, TC 12345<br>United States</span>
+                            <span class="text-gray-400">144 Rue M Smiha, Casablanca, Maroc</span>
                         </li>
                         <li class="flex items-center">
                             <i class="fas fa-phone mr-3 text-gray-500"></i>
-                            <a href="tel:+15551234567" class="text-gray-400 hover:text-white transition-colors">+1 (555) 123-4567</a>
+                            <a href="tel:+212660307007" class="text-gray-400 hover:text-white transition-colors">+212 660 30 70 07</a>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone mr-3 text-gray-500"></i>
+                            <a href="tel:+212522096855" class="text-gray-400 hover:text-white transition-colors">+212 522 09 68 55</a>
                         </li>
                         <li class="flex items-center">
                             <i class="fas fa-envelope mr-3 text-gray-500"></i>
-                            <a href="mailto:info@techsec.com" class="text-gray-400 hover:text-white transition-colors">info@techsec.com</a>
+                            <a href="mailto:info@synergates.ma" class="text-gray-400 hover:text-white transition-colors">info@synergates.ma</a>
                         </li>
                     </ul>
                 </div>
             </div>
-            
-            <!-- Copyright -->
             <div class="border-t border-gray-800 pt-8">
                 <div class="flex flex-col md:flex-row justify-between items-center text-sm text-gray-500">
-                    <p>&copy; 2026 TechSec Solutions. All rights reserved.</p>
+                    <p data-i18n="footer.copyright">© 2022 par SYNERGATES.</p>
                     <div class="flex space-x-6 mt-4 md:mt-0">
-                        <a href="#" class="hover:text-gray-300 transition-colors">Privacy Policy</a>
-                        <a href="#" class="hover:text-gray-300 transition-colors">Terms of Service</a>
-                        <a href="#" class="hover:text-gray-300 transition-colors">Cookie Policy</a>
+                        <a href="#" class="hover:text-gray-300 transition-colors" data-i18n="common.privacyPolicy">Politique de confidentialité</a>
+                        <a href="#" class="hover:text-gray-300 transition-colors" data-i18n="common.termsOfService">Conditions d'utilisation</a>
                     </div>
                 </div>
             </div>
         </div>
     </footer>
 
+    <script>window.__SITE_BASE__=window.location.origin+((window.location.pathname.substring(0,window.location.pathname.lastIndexOf('/')+1))||'/');</script>
+    <script src="js/i18n.js"></script>
     <script src="js/main.js"></script>
 </body>
 </html>

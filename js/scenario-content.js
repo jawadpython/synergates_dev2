@@ -79,18 +79,18 @@ const SOLUTION_OVERVIEWS = {
     'bus-stop': "Growth in cities and extension of roadways demand more and better public transit. For bus lines this means more stops, upgraded buses, and a safer experience for passengers. Our Bus Stop solution uses AI-powered analytics, video security, on-site voice broadcast, and centralized management to enhance security and efficiency at bus stops and transit systems, ensuring a safer and more comfortable experience for everyone.",
     'car-dealerships': "Car dealerships bring together sales, service, spare parts, and surveys in one place. With many valuable cars on display, security is complex and critical. Our solution for car dealerships integrates video security, commercial displays, alarm systems, and a unified platform to keep facilities safe and efficient while delivering a pleasant experience for customers from parking and entrance through showroom, office, and control room.",
     'conference-rooms': "Audio and video conferencing has become essential, yet conventional systems are often complex, inflexible, and expensive. Our Conference Rooms solution supports small, medium, and large conferencing in a cost-effective way. Easy-to-deploy displays, HD cameras, and clear audio help teams connect, communicate, and collaborate with minimal setup and maximum flexibility.",
-    'electrical-substations': "Electrical substations are critical infrastructure requiring 24/7 security, access control, and equipment monitoring. Our solution provides perimeter and access control, reliable video coverage of equipment areas, and unified control room management to protect assets, prevent unauthorized access, and support rapid response to incidents.",
+    'electrical-substations': "Substations – the midpoint of today's power transmission systems – play a key role in keeping electrical energy safe and reliable. As your steady partner of choice, Hikvision provides reliable security protections while enabling efficient operations and timely maintenance for substations.",
     'highways': "Highways carry huge numbers of vehicles every day, and safety and supervision must keep pace. Congestion, speeding, gore-area violations, and emergency-lane occupancy are common. Our Highway solution covers toll stations, traffic lanes, ramps, shoulders, tunnels, and command centers with integrated monitoring, violation detection, and incident response to keep traffic flowing and people traveling safely.",
-    'monitoring-center': "Monitoring centers must bring together video, alarms, access control, and remote sites on one platform. Our solution delivers a unified video wall and display experience, centralized management of all subsystems, and clear visibility of remote sites so operators can respond quickly and maintain situational awareness around the clock.",
+    'monitoring-center': "Monitoring centers of any size need an effective, intuitive, and high-performance display and control solution. Hikvision's Solutions for Monitoring Centers provide professional display and control solutions for multi-subsystem projects at any scale to meet a multitude of application needs and make best use of existing security management systems.",
     'parking-lots': "Parking lot operators aim to make the most economical use of space while drivers struggle to find a free spot quickly. Our Parking Lot solution guides drivers to available spaces, streamlines entry and exit, and supports flexible fee rules and retrievable vehicle records. It helps optimize operations and add extra layers of security with entrance and exit management, indoor guidance, and operation and management tools.",
     'shopping-malls': "Shrinkage and tight budgets challenge shopping malls while customers expect more. Our solution for shopping malls helps attract and satisfy a larger audience with better security, customer traffic analytics, commercial display advertising, and smart parking management—creating a safer, more engaging environment and a stronger first impression.",
     'transit-bus-onboard': "City buses face safety concerns, rider experience issues, and operational obstacles. Our Transit Bus On-board solution helps operators run a comprehensive management system: abnormal detection, emergency alarms, video security, intelligent driving assistance, and central management for passenger areas, driving cabin, entryway, and operation center—guaranteeing efficiency, safety, and security across the transit bus system.",
-    'onshore-oilfields': "Onshore oil and gas operations require security and visibility across well sites, pipelines, storage, and access points. Our solution provides perimeter and access control, equipment and pipeline monitoring, storage and loading area security, and a unified control center so operators can protect assets, manage access, and respond to incidents effectively.",
+    'onshore-oilfields': "Onshore oilfields are the primary source of crude oil production and a vital component of the global energy mix. Hikvision's cutting-edge digital oilfield solution utilizes smart technologies and products to improve physical security, assist production, and ensure the safety of personnel across checkpoints, well pads and pipelines, processing plants, vehicles, and office areas.",
     'supermarkets': "Supermarkets face challenges from dead spaces and loss prevention to operational optimization. Our solution offers reliable video security for daily management combined with analytics for in-store layout and customer flow. From entrance and parking to shopping area, cashiers, inventory, and IT room, we help boost operational efficiency and revenue while strengthening security.",
     'offshore-oil-platform': "Offshore oil platforms operate in harsh, remote conditions where security and equipment monitoring are critical. Our solution covers platform perimeter, critical equipment areas, and control room with robust video, access control, and unified management to protect personnel and assets and support safe, efficient operations.",
-    'transmission-line-inspection': "Transmission lines span long distances and require efficient inspection and monitoring. Our solution supports line inspection, tower monitoring, corridor view, and command center operations with video and analytics to detect anomalies, support maintenance, and ensure reliable power delivery.",
+    'transmission-line-inspection': "Electricity generated at power plants must travel long distances and undergo voltage conversion before reaching consumers. Transmission lines are critical components in this process, requiring continuous monitoring to prevent failures and ensure smooth operation. Hikvision's advanced solution uses smart technologies to enhance security, streamline maintenance, and ensure cost-effective, safe operations.",
     'pipeline-inspection': "Pipeline networks need continuous monitoring along the route, at valve stations, and at crossings. Our solution provides video and analytics for pipeline route surveillance, valve station security, crossing protection, and a central control center to detect leaks, intrusions, and operational issues in real time.",
-    'solar-farms': "Solar farms combine large outdoor arrays with critical inverter and substation equipment. Our solution covers perimeter security, array area monitoring, inverter and substation protection, and control room management to prevent theft, monitor performance, and ensure safe, reliable operation.",
+    'solar-farms': "Solar farms, typically located in remote mountainous areas or deserts, present challenges for overall security management. Hikvision's Solar Farm Solution leverages smart technologies to simplify operations, enhance security, and create a safer working environment for workers.",
     'hydroelectric-power-plants': "Hydroelectric plants integrate dam, reservoir, turbine hall, switchyard, and perimeter into one critical infrastructure. Our solution provides comprehensive video security, access control, and monitoring across these areas with a unified control center for safety, asset protection, and operational visibility."
 };
 
@@ -139,9 +139,9 @@ const SECTION_CHALLENGES = {
         "In medium and large conferences, multi-speaker setups, long-distance voice pickup, and effective sound amplification are hindered by a more complex environment. Everyone's voice and ideas need to be clearly and fully heard."
     ],
     'electrical-substations': [
-        "Substations are critical infrastructure and must restrict access to authorized personnel only. Perimeter breaches and unauthorized entry pose serious safety and reliability risks.",
-        "Equipment areas contain high-voltage apparatus and sensitive devices. Theft, vandalism, and environmental hazards require continuous monitoring and early detection with minimal false alarms.",
-        "Control rooms need to oversee all substation systems from one place. Multiple subsystems and limited cross-application visibility make daily operations and maintenance inefficient."
+        "Electrical substations have complex operational processes, and harsh environments can make on-site operations and supervision difficult. Lack of qualified inspection personnel and critical operations that require round-the-clock monitoring pose significant challenges.",
+        "Ensuring personnel safety along with the reliable supply of electricity is increasingly challenging due to threats targeting power infrastructures and remote substation sites. Remotely located substations are vulnerable to intrusions, and safety hazards in the workplace require constant attention.",
+        "Centralized monitoring and control is crucial for substations. Without it, processes such as monitoring, maintenance, and repairs must be done manually, which can be time-consuming and prone to errors. Lack of unified management platforms and limited visibility into multiple substations hinder efficiency."
     ],
     'highways': [
         "Large numbers of vehicles enter and exit highways every day, requiring stricter supervision and faster processing. Conventional toll solutions are often lax and inefficient.",
@@ -152,9 +152,9 @@ const SECTION_CHALLENGES = {
         "Highway command centers are essential for daily routines like ticketing and emergency handling. Third-party systems often lack a standard platform to manage many devices and complex processes; data volume and manual operations are costly."
     ],
     'monitoring-center': [
-        "Operators need a clear, reliable video wall and display setup to view many sites and events at once. Poor layout or low clarity reduces situational awareness and response speed.",
-        "Video, access control, alarms, and other subsystems often run on separate platforms. Limited unified management makes incident handling and daily operations inefficient.",
-        "Remote sites must be visible and controllable from the center. Device health, connectivity, and event status need to be available in one place for effective oversight."
+        "Small IT rooms quickly reach their limits on space, staff, and budget, which makes it important to provide efficient display solutions for security management. Solutions must provide intuitive operation, informative displays on a limited number of screens, and simple product combinations.",
+        "Security control rooms often combine multiple functions with various subsystems and equipment. They are required to provide efficient investigation and evidence collection across multiple subsystems. Limited cross-application visibility and controls will double the workload for security staff.",
+        "Professional monitoring centers require a large number of on-screen displays, diverse input sources from various subsystems with different signal formats and connector types, as well as operations teams with different roles, daily tasks, and shifts. It is essential to build a reliable large-scale video wall of high performance with flexible, effective content management."
     ],
     'parking-lots': [
         "Entrances and exits are a top concern, especially with time and labor costs. Intelligent vehicle authentication is needed for security and smooth passage—block-list alarm, ANPR, and the like—plus quick record retrieval for evidence and disputes.",
@@ -175,11 +175,11 @@ const SECTION_CHALLENGES = {
         "Numerous, scattered bus routes in cities often lead to unreasonable schedules or routes, increasing operating pressure and reducing efficiency for passengers. Device management and route planning need to be centralized and flexible."
     ],
     'onshore-oilfields': [
-        "Well sites are spread over large areas and are vulnerable to theft, trespass, and equipment damage. Harsh conditions and limited lighting make 24/7 monitoring and quick response essential.",
-        "Pipelines and perimeter cover long distances. Intrusion, tampering, and leaks must be detected early with minimal false alarms and clear evidence for response.",
-        "Storage and loading areas handle hazardous materials and high-value product. Theft, spills, and unauthorized access require strict access control and continuous video coverage.",
-        "Access points must allow authorized personnel and vehicles while blocking others. Identity verification and audit trails are needed without creating bottlenecks.",
-        "Control centers must oversee wells, pipelines, storage, and access from one platform. Fragmented systems and limited visibility make daily operations and emergency response inefficient."
+        "The checkpoint is the first barrier before entering the oilfield. Demand for quick threat response and inefficient access control management present challenges. Monitoring passing vehicles and personnel, identifying potential threats, and enabling quick responses are essential for enhancing fleet efficiency.",
+        "Intrusions targeting the well pads, pipelines, and other remote sites have become an ever-present threat. Reduced false alarms and 24/7 video monitoring are needed to protect vulnerable and valuable infrastructure, with detection that filters out animals and environmental clutter.",
+        "Efficient and safe operations are essential at processing plants. Limited visibility into multiple processing plants and lack of unified management platforms pose challenges. Process monitoring, thermography, gas leakage detection, and personnel safety compliance require integrated solutions.",
+        "The lack of accurate driver status monitoring poses a significant risk to both the driver and others. With constant traffic flow in busy oilfield sites, the ability to track and coordinate vehicles becomes crucial to prevent accidents and ensure smooth operations.",
+        "Effective personnel management is vital due to the large workforce and varying shifts. Emergency mustering becomes difficult in emergencies, as accurately locating and gathering employees in a safe place amid chaotic conditions and diverse office layouts poses a significant hurdle."
     ],
     'supermarkets': [
         "Supermarket entrances need precise customer-traffic data for marketing and operations, while staff must stay alert to approaching risks such as known shoplifters.",
@@ -195,10 +195,10 @@ const SECTION_CHALLENGES = {
         "The control room must unify video, access, process, and safety systems. Limited visibility and difficult maintenance increase risk and operational cost."
     ],
     'transmission-line-inspection': [
-        "Transmission lines span long distances and are exposed to weather, vegetation, and faults. Inspecting the line itself for damage, sag, or foreign objects is difficult with traditional methods.",
-        "Towers and structures need regular monitoring for damage, corrosion, and unauthorized access. Remote locations and harsh conditions make continuous inspection challenging.",
-        "The corridor must be kept clear of vegetation and encroachment. Detecting obstacles and changes along the route in time requires efficient monitoring and analytics.",
-        "Command centers need to see line status, tower health, and corridor conditions in one place. Fragmented data and manual processes slow response and maintenance planning."
+        "Maintaining transmission lines in hazardous and remote environments poses significant challenges. Complex operations in harsh environments lead to infrequent inspections and delayed maintenance. Inspection inefficiency increases risk and cost.",
+        "Field inspections can be dangerous, making efficient and safe inspection of electrical devices important. Safety hazards at heights and difficulty in timely fault detection require remote image inspection and thermal temperature inspection capabilities.",
+        "Maintaining power facilities in remote or high locations may sometimes pose safety risks for personnel. Lack of on-site operation records and difficulty ensuring standardized operations require real-time recording and streamlined operation supervision.",
+        "Fragmented management systems hinder efficiency and timely responses to issues. Lack of unified management platforms and difficulty ensuring standardized operations require a comprehensive platform for data visualization and analysis, with visualized dashboards and multi-dimensional reports."
     ],
     'pipeline-inspection': [
         "Pipeline routes cover long distances and are vulnerable to third-party damage, leaks, and intrusion. Monitoring the full route for anomalies and threats is difficult with limited resources.",
@@ -207,10 +207,10 @@ const SECTION_CHALLENGES = {
         "A central control room must oversee the entire pipeline system. Data from route, valves, and crossings need to be unified for efficient incident response and maintenance."
     ],
     'solar-farms': [
-        "Solar farms cover large outdoor areas. The perimeter must deter theft, vandalism, and unauthorized access with 24/7 monitoring and minimal false alarms despite changing light and weather.",
-        "Array areas contain many panels and wiring. Theft, damage, and hot spots need to be detected; cleaning and maintenance operations should be visible for safety and efficiency.",
-        "Inverter and substation equipment is critical and expensive. Theft, failure, and fire risk require continuous monitoring and early alarm with reliable evidence.",
-        "The control room must unify perimeter, array, and equipment monitoring. Multiple subsystems and limited visibility make daily operations and incident response inefficient."
+        "In solar farms where there is limited supervision, perimeter protection and vehicle management need to be much easier. Thermal and AI-based technologies help secure the perimeter and provide efficient entrance and exit control for vehicles, with identification even in low-light conditions.",
+        "Solar farm solution boosts health and safety for personnel with continuous monitoring of critical areas using AI-powered analytics. Access control management and personnel safety compliance – including verification of personal protective equipment – help identify, manage, and prevent potential risks.",
+        "By remote monitoring with early detection of equipment issues, the solution streamlines and digitizes the inspection process, minimizing operational downtime and maximizing efficiency. Standardized inspection process and diversified product mix options for remote and on-site inspections are essential.",
+        "HikCentral platform and video wall system offer centralized management solution for solar farms. With visualized data collection and analysis, operators gain insights into operational performance and address security risks quickly through a centralized dashboard."
     ],
     'hydroelectric-power-plants': [
         "The dam and reservoir are critical for safety and operations. Water level, seepage, unauthorized access, and perimeter intrusion must be monitored 24/7 with reliable evidence.",
@@ -233,14 +233,14 @@ const HIKVISION_SECTION_NAMES = {
     'parking-lots': ['Entrance & Exit Management', 'Indoor Parking Guidance', 'Parking Fee Rules', 'Operation & Management'],
     'shopping-malls': ['Customer Traffic Analytics', 'Commercial Display Advertising', 'General Security', 'Smart Parking Management'],
     'transit-bus-onboard': ['Passenger areas', 'Bus driving cabin', 'Entryway', 'Operation center'],
-    'electrical-substations': ['Perimeter & Access', 'Equipment Area', 'Control Room'],
-    'monitoring-center': ['Video Wall & Display', 'Unified Management', 'Remote Sites'],
-    'onshore-oilfields': ['Well Sites', 'Pipeline & Perimeter', 'Storage & Loading', 'Access Control', 'Control Center'],
+    'electrical-substations': ['Operations & Maintenance Management', 'Security and Safety Management', 'Centralized System Management'],
+    'monitoring-center': ['IT Room', 'Control Room', 'Monitoring Center'],
+    'onshore-oilfields': ['Checkpoint', 'Well Pads and Pipelines', 'Processing Plant', 'Vehicles', 'Office Areas'],
     'supermarkets': ['Entrance', 'Parking Lot', 'Shopping Area', 'Cashiers', 'Inventory', 'IT Room'],
     'offshore-oil-platform': ['Platform Perimeter', 'Critical Equipment', 'Control Room'],
-    'transmission-line-inspection': ['Line Inspection', 'Tower Monitoring', 'Corridor View', 'Command Center'],
+    'transmission-line-inspection': ['Corridor Inspection', 'Tower & Line Inspection', 'Field Operation Safety Management', 'Centralized System Management'],
     'pipeline-inspection': ['Pipeline Route', 'Valve Stations', 'Crossings', 'Control Center'],
-    'solar-farms': ['Perimeter', 'Array Area', 'Inverter & Substation', 'Control Room'],
+    'solar-farms': ['Perimeter Security & Vehicle Access', 'Personnel Safety at All Times', 'Efficient Operation & Maintenance', 'Centralized Management'],
     'hydroelectric-power-plants': ['Dam & Reservoir', 'Turbine Hall', 'Switchyard', 'Perimeter', 'Control Center']
 };
 
@@ -367,9 +367,9 @@ const SECTION_CHALLENGE_IMAGES = {
         ['images/solution-detail/photo29.jpg', 'images/solution-detail/photo13.jpg', 'Multi-speaker setup', 'Voice pickup and amplification']
     ],
     'electrical-substations': [
-        ['images/solution-detail/photo3.jpg', 'images/solution-detail/photo12.jpg', 'Perimeter breach', 'Unauthorized access'],
-        ['images/solution-detail/photo25.jpg', 'images/solution-detail/photo23.jpg', 'Theft and vandalism', 'Environmental hazards'],
-        ['images/solution-detail/photo8.jpg', 'images/solution-detail/photo16.jpg', 'Multiple subsystems', 'Limited visibility']
+        ['images/solution-detail/photo25.jpg', 'images/solution-detail/photo23.jpg', 'Lack of qualified inspection personnel', 'Round-the-clock monitoring'],
+        ['images/solution-detail/photo3.jpg', 'images/solution-detail/photo12.jpg', 'Remote substations vulnerable to intrusions', 'Safety hazards in the workplace'],
+        ['images/solution-detail/photo8.jpg', 'images/solution-detail/photo16.jpg', 'Lack of unified management platforms', 'Limited visibility into multiple substations']
     ],
     'highways': [
         ['images/solution-detail/photo10.jpg', 'images/solution-detail/photo18.jpg', 'Busy toll station', 'Low-efficiency management'],
@@ -380,9 +380,9 @@ const SECTION_CHALLENGE_IMAGES = {
         ['images/solution-detail/photo8.jpg', 'images/solution-detail/photo16.jpg', 'Data to command center', 'Manual operations']
     ],
     'monitoring-center': [
-        ['images/solution-detail/photo8.jpg', 'images/solution-detail/photo16.jpg', 'Video wall clarity', 'Display layout'],
-        ['images/solution-detail/photo8.jpg', 'images/solution-detail/photo16.jpg', 'Unified management', 'Subsystem integration'],
-        ['images/solution-detail/photo3.jpg', 'images/solution-detail/photo8.jpg', 'Remote site visibility', 'Device health']
+        ['images/solution-detail/photo8.jpg', 'images/solution-detail/photo16.jpg', 'Limited space and budget', 'Limited staff for daily management'],
+        ['images/solution-detail/photo8.jpg', 'images/solution-detail/photo16.jpg', 'Limited staff, various subsystems', 'Complex IT maintenance'],
+        ['images/solution-detail/photo3.jpg', 'images/solution-detail/photo8.jpg', 'Various user roles and management tasks', 'Various input/output signal sources and formats']
     ],
     'parking-lots': [
         ['images/solution-detail/photo10.jpg', 'images/solution-detail/photo18.jpg', 'Rush hour congestion', 'Record retrieval'],
@@ -403,11 +403,11 @@ const SECTION_CHALLENGE_IMAGES = {
         ['images/solution-detail/photo8.jpg', 'images/solution-detail/photo16.jpg', 'Device management', 'Route and schedule']
     ],
     'onshore-oilfields': [
-        ['images/solution-detail/photo23.jpg', 'images/solution-detail/photo3.jpg', 'Theft and damage', 'Harsh conditions'],
-        ['images/solution-detail/photo23.jpg', 'images/solution-detail/photo3.jpg', 'Intrusion and leaks', 'Long distances'],
-        ['images/solution-detail/photo15.jpg', 'images/solution-detail/photo23.jpg', 'Storage and loading', 'Hazardous materials'],
-        ['images/solution-detail/photo12.jpg', 'images/solution-detail/photo3.jpg', 'Access control', 'Audit trail'],
-        ['images/solution-detail/photo8.jpg', 'images/solution-detail/photo16.jpg', 'Fragmented systems', 'Visibility']
+        ['images/solution-detail/photo12.jpg', 'images/solution-detail/photo3.jpg', 'Quick threat response', 'Inefficient access control management'],
+        ['images/solution-detail/photo23.jpg', 'images/solution-detail/photo3.jpg', 'Reduced false alarms', '24/7 video monitoring'],
+        ['images/solution-detail/photo15.jpg', 'images/solution-detail/photo23.jpg', 'Limited visibility into processing plants', 'Lack of unified management platforms'],
+        ['images/solution-detail/photo18.jpg', 'images/solution-detail/photo16.jpg', 'Driver status monitoring', 'Vehicle tracking and coordination'],
+        ['images/solution-detail/photo8.jpg', 'images/solution-detail/photo16.jpg', 'Emergency mustering', 'Centralized management']
     ],
     'supermarkets': [
         ['images/solution-detail/photo19.jpg', 'images/solution-detail/photo12.jpg', 'Customer traffic data', 'Approaching risks'],
@@ -423,10 +423,10 @@ const SECTION_CHALLENGE_IMAGES = {
         ['images/solution-detail/photo8.jpg', 'images/solution-detail/photo16.jpg', 'Unified systems', 'Maintenance']
     ],
     'transmission-line-inspection': [
-        ['images/solution-detail/photo25.jpg', 'images/solution-detail/photo23.jpg', 'Line damage', 'Traditional inspection'],
-        ['images/solution-detail/photo25.jpg', 'images/solution-detail/photo18.jpg', 'Tower monitoring', 'Remote locations'],
-        ['images/solution-detail/photo23.jpg', 'images/solution-detail/photo23.jpg', 'Vegetation and encroachment', 'Route changes'],
-        ['images/solution-detail/photo8.jpg', 'images/solution-detail/photo16.jpg', 'Line status', 'Fragmented data']
+        ['images/solution-detail/photo25.jpg', 'images/solution-detail/photo23.jpg', 'Complex operations in harsh environments', 'Inspection inefficiency'],
+        ['images/solution-detail/photo25.jpg', 'images/solution-detail/photo18.jpg', 'Safety hazards at heights', 'Difficulty in timely fault detection'],
+        ['images/solution-detail/photo23.jpg', 'images/solution-detail/photo16.jpg', 'Lack of on-site operation records', 'Difficulty ensuring standardized operations'],
+        ['images/solution-detail/photo8.jpg', 'images/solution-detail/photo16.jpg', 'Lack of unified management platforms', 'Difficulty ensuring standardized operations']
     ],
     'pipeline-inspection': [
         ['images/solution-detail/photo23.jpg', 'images/solution-detail/photo3.jpg', 'Route monitoring', 'Third-party damage'],
@@ -435,10 +435,10 @@ const SECTION_CHALLENGE_IMAGES = {
         ['images/solution-detail/photo8.jpg', 'images/solution-detail/photo16.jpg', 'Central oversight', 'Incident response']
     ],
     'solar-farms': [
-        ['images/solution-detail/photo3.jpg', 'images/solution-detail/photo16.jpg', 'Theft and vandalism', 'Changing conditions'],
-        ['images/solution-detail/photo22.jpg', 'images/solution-detail/photo22.jpg', 'Array theft and damage', 'Hot spots'],
-        ['images/solution-detail/photo25.jpg', 'images/solution-detail/photo23.jpg', 'Critical equipment', 'Fire risk'],
-        ['images/solution-detail/photo8.jpg', 'images/solution-detail/photo16.jpg', 'Unified monitoring', 'Incident response']
+        ['images/solution-detail/photo3.jpg', 'images/solution-detail/photo10.jpg', 'Perimeter protection', 'Vehicle management'],
+        ['images/solution-detail/photo12.jpg', 'images/solution-detail/photo16.jpg', 'Access control management', 'Personnel safety compliance'],
+        ['images/solution-detail/photo25.jpg', 'images/solution-detail/photo23.jpg', 'Standardized inspection process', 'Diversified product mix options'],
+        ['images/solution-detail/photo8.jpg', 'images/solution-detail/photo16.jpg', 'Centralized dashboard', 'Visualized data']
     ],
     'hydroelectric-power-plants': [
         ['images/solution-detail/photo24.jpg', 'images/solution-detail/photo3.jpg', 'Dam and reservoir', 'Seepage and intrusion'],
@@ -453,24 +453,48 @@ const SECTION_CHALLENGE_IMAGES = {
 const SECTION_WHAT_WE_OFFER = {
     'electrical-substations': [
         {
-            whatWeOfferIntro: "We offer a reliable video-based system for 24/7 monitoring of electrical operations. Real-time detection and alarms enable quick response, help prevent damage to critical assets, and support optimal performance across substations and transmission corridors. Our solutions are designed to work in harsh and remote environments, with options for radar integration and solar power where grid supply is unavailable.",
+            whatWeOfferIntro: "Hikvision uses cutting-edge technologies and products to monitor electrical operations in substations. With advanced solutions, Hikvision provides a reliable layer of security and assists managers in predicting operational failures through intelligent video analyses.",
             whatWeOfferBlocks: [
-                { title: "Radar-based solution", description: "Our radar integrated with video cameras detects potential intrusions by personnel, vehicles, and machinery across wide areas. The system filters out environmental clutter such as trees and wildlife to reduce false alarms while keeping command centers informed. Alarms can be sent immediately so that safety measures are taken before any damage occurs to power equipment or personnel.", bullets: ["Send alarms to the command center for timely safety measures", "Reduce false alarms caused by trees and wildlife", "Prevent damages to power equipment and ensure worker safety", "Wide-area coverage with accurate intrusion classification"], imageUrl: "images/solution-detail/photo25.jpg" },
-                { title: "Solar-powered video solution", description: "Solar-powered cameras are ideal for remote, long-range pipelines and sites without grid power. They deliver continuous, high-resolution monitoring and early detection of intrusions, equipment issues, smoke, or fire. Operation without power supply constraints means you can deploy monitoring wherever it is needed, even in the most remote locations, with reliable performance in any weather.", bullets: ["Detect and report intrusions, equipment issues, smoke, or fire", "Operate without power supply constraints", "Provide continuous, high-resolution monitoring in any weather", "Ideal for remote pipelines and unmanned sites"], imageUrl: "images/solution-detail/photo22.jpg" }
+                { title: "Critical asset monitoring", description: "Deliver video imaging of critical assets with real-time status updates. Video streaming integrates SCADA data to boost situational awareness. Add visibility to electrical installations with AR Live Interaction; leverage positioning, PTZ, and covert network cameras; provide panoramic and detailed imaging of transformers, isolating switches, control panels and more.", bullets: ["Add visibility to electrical installations with AR Live Interaction", "Leverage positioning, PTZ, and covert network cameras", "Provide panoramic and detailed imaging of transformers and control panels", "Integrate SCADA data for situational awareness"], imageUrl: "images/solution-detail/photo25.jpg" },
+                { title: "Infrared thermography", description: "Detect temperature anomalies and fires in the early stages and send timely notifications, minimizing losses and unnecessary downtime. Set configurable rules and get event reports; offer clear imaging with heat distribution maps; measure temperatures from a safe distance.", bullets: ["Detect temperature anomalies and fires in early stages", "Configurable rules and event reports", "Clear imaging with heat distribution maps", "Measure temperatures from a safe distance"], imageUrl: "images/solution-detail/photo25.jpg" },
+                { title: "AI-powered analytics and intelligent inspections", description: "Empower cameras and edge devices with AI capability to detect status of electrical assets. Automate meter and indicator light reading; make isolating switch status, LEDs, or digital meters clearly visible. Provide analysis and reports with HikCentral platforms; enable online planning, real-time response, and remote checks via high-definition cameras.", bullets: ["Automate meter and indicator light reading", "Make isolating switch status and digital meters clearly visible", "Analysis and reports with HikCentral platforms", "Online planning, real-time response, and remote checks"], imageUrl: "images/solution-detail/photo23.jpg" }
             ]
         },
         {
-            whatWeOfferIntro: "Equipment areas require continuous monitoring and early detection of faults or intrusion. Our solutions combine thermal and HD video with access control and analytics for reliable protection of critical assets. Early warning of overheating, vandalism, or unauthorized access helps avoid downtime and costly repairs while keeping staff and infrastructure safe.",
+            whatWeOfferIntro: "Hikvision offers smart cameras, radar units, and other advanced tools for substation security. These innovative products help protect the well-being of employees, while real-time detections and quick alerts from a video-based security system enable rapid incident response and reduce risks and costs.",
             whatWeOfferBlocks: [
-                { title: "Thermal and HD video", description: "Thermal imaging combined with HD optical video detects overheating, hot spots, and equipment issues before they escalate. AI filtering helps reduce false alarms while keeping focus on real threats. Visibility is maintained around the clock in all lighting and weather conditions, so you can respond to anomalies quickly and prevent failures.", bullets: ["Early detection of faults and hot spots", "24/7 visibility in all lighting and weather conditions", "Reduce false alarms with intelligent analytics", "Support for both fixed and PTZ deployment"], imageUrl: "images/solution-detail/photo25.jpg" },
-                { title: "Access and intrusion detection", description: "Integrated access control and perimeter detection keep unauthorized personnel and vehicles out. Every event is verified with video and can be pushed to the command center for immediate response. Restricted areas and critical equipment stay protected with a clear audit trail for compliance and incident review.", bullets: ["Alarm push to command center for timely response", "Video verification for every access and intrusion event", "Protect critical equipment and restricted areas", "Audit trail for compliance and review"], imageUrl: "images/solution-detail/photo23.jpg" }
+                { title: "Perimeter protections", description: "Hikvision has your perimeter and critical areas covered with all-around protection 24/7, alerting your staff to any security breach.", bullets: ["24/7 perimeter and critical area protection", "Alert staff to any security breach", "Real-time detection and quick alerts"], imageUrl: "images/solution-detail/photo3.jpg" },
+                { title: "Entrance & exit controls", description: "Hikvision's barrier gates and facial recognition terminals provide smart entrance and exit controls, limiting access to authorized personnel and minimizing loss and other hazards in specific areas.", bullets: ["Smart entrance and exit controls", "Limit access to authorized personnel", "Minimize loss and hazards in specific areas"], imageUrl: "images/solution-detail/photo12.jpg" },
+                { title: "PPE detections and abnormal activity detections", description: "Hikvision's remote PPE checks use video imaging to verify helmets and other protective gear are in use. Falling, running, unsafe gathering, and other abnormal activity can be detected so managers can act promptly to reduce the risk of unnecessary accidents.", bullets: ["Verify helmets and protective gear via video", "Detect falling, running, unsafe gathering", "Improve safety and compliance with industry regulations", "Managers can act promptly to reduce accidents"], imageUrl: "images/solution-detail/photo16.jpg" }
             ]
         },
         {
-            whatWeOfferIntro: "Unified control room solutions bring video, access, alarm, and substation systems onto one platform. Operators get a single view for monitoring, incident handling, and maintenance, with clear dashboards and flexible layouts. This reduces the workload on staff and IT while improving response times and making it easier to audit and maintain the entire system.",
+            whatWeOfferIntro: "Hikvision offers centralized management solution for substations. With centralized data collection and analysis, operators can gain insights into operational performance and address security risks quickly.",
             whatWeOfferBlocks: [
-                { title: "Unified management platform", description: "All subsystems run on one platform with custom layout and health dashboards. Each role can have a tailored viewing panel while IT gains a clear view of system and device status. Edge and central storage options give you flexibility in how you retain and archive video and events.", bullets: ["Single platform for video, access, and alarm", "Custom viewing panel per role", "System and device health at a glance", "Flexible edge and central storage options"], imageUrl: "images/solution-detail/photo8.jpg" },
-                { title: "Remote audit and evidence", description: "Quick retrieval and archiving of video and events support audits and incident response. Visualized reports and network topology help teams understand status and resolve issues faster. Remote audit of all sites from one place reduces the need for on-site visits and speeds up compliance and investigations.", bullets: ["Record retrieval and evidence classification", "Remote audit of all sites from one place", "Visualized reports and topology for faster decisions", "Support for scheduled backup and long-term archiving"], imageUrl: "images/solution-detail/photo16.jpg" }
+                { title: "Process monitoring", description: "Improves situational awareness and enhances overall efficiency. Tracks the entire operational process; integrated SCADA data with readable tags; excellent video imaging in real time.", bullets: ["Track the entire operational process", "Integrated SCADA data with readable tags", "Excellent video imaging in real time", "Improve situational awareness"], imageUrl: "images/solution-detail/photo8.jpg" },
+                { title: "Alarm handling", description: "Takes timely action to avoid potential risks. Enable timely emergency dispatch; receive alarm notifications in real time and verify through video imaging.", bullets: ["Enable timely emergency dispatch", "Receive alarm notifications in real time", "Verify through video imaging", "Take timely action to avoid risks"], imageUrl: "images/solution-detail/photo16.jpg" },
+                { title: "Visualized dashboard", description: "Provides crystal clear insights using visualized data. Equip operational teams with a bird's eye view and multidimensional analytics; monitor from an all-inclusive dashboard with perceived data; get real-time inspection status of ongoing site operations.", bullets: ["Bird's eye view and multidimensional analytics", "All-inclusive dashboard with perceived data", "Real-time inspection status of ongoing operations", "Crystal clear insights using visualized data"], imageUrl: "images/solution-detail/photo16.jpg" }
+            ]
+        }
+    ],
+    'monitoring-center': [
+        {
+            whatWeOfferIntro: "Powerful, reliable data storage and display with all subsystems unified on one platform for monitoring, incident handling, remote control, evidence collection, and maintenance. Hikvision makes IT room management simpler and more efficient.",
+            whatWeOfferBlocks: [
+                { title: "Flexible display and layout", description: "Flexible display schedule and layout templates for informative, effective display and control with lower costs. Diverse professional options to meet unique installation requests and performance expectations; all-day reliable operation with high image clarity.", bullets: ["Flexible display schedule and layout templates", "Informative, effective display with lower costs", "Diverse professional options for unique installations", "All-day reliable operation with high image clarity"], imageUrl: "images/solution-detail/photo8.jpg" },
+                { title: "VESA compliant monitors", description: "Up to 4 display screen output per HikCentral Professional server. Desktop or wall-mounted monitor screens from 1080p to 4K.", bullets: ["Up to 4 display screen output per server", "Desktop or wall-mounted from 1080p to 4K", "VESA compliant monitors"], imageUrl: "images/solution-detail/photo16.jpg" }
+            ]
+        },
+        {
+            whatWeOfferIntro: "Professional video wall display with all subsystems unified on one platform for monitoring, incident handling, remote control, evidence collection, and maintenance can make control room management simpler and more efficient.",
+            whatWeOfferBlocks: [
+                { title: "Video wall and decoding", description: "Flexible display schedule and layout templates; powerful decoding performance; diverse professional choices to meet unique installation requests. All-day reliable operation with high clarity; large number of concurrent camera display. VESA compliant monitors; desktop or wall-mounted from 1080p to 4K; support up to 4x4 LCD video wall features.", bullets: ["Flexible display schedule and layout templates", "Powerful decoding performance", "Support up to 4x4 LCD video wall features", "Large number of concurrent camera display"], imageUrl: "images/solution-detail/photo8.jpg" }
+            ]
+        },
+        {
+            whatWeOfferIntro: "Powerful, reliable storage and display with all subsystems unified on one platform for monitoring, incident handling, remote control, evidence collection and maintenance can make monitor room management simpler and more efficient.",
+            whatWeOfferBlocks: [
+                { title: "Professional content management", description: "Various professional choices to meet unique installation requests and performance expectations. Multiple concurrent camera displays; support various signals and output format; powerful large-scale LCD video wall and decoding performance. Professional content management of display schedule and layout templates; 24/7 reliability with high clarity; support a large number of LCD/LED screens.", bullets: ["Professional content management of display schedule and layout", "24/7 reliability with high clarity", "Support a large number of LCD/LED screens", "Multiple concurrent camera displays"], imageUrl: "images/solution-detail/photo16.jpg" }
             ]
         }
     ],
@@ -564,6 +588,64 @@ const SECTION_WHAT_WE_OFFER = {
         { whatWeOfferIntro: "IT and control rooms combine multiple subsystems. A unified platform with customizable UI and clear dashboards helps operators manage video, access, alarm, and attendance from one place—with remote audit and evidence when needed.", whatWeOfferBlocks: [
             { title: "Unified management & dashboard", description: "All subsystems on one platform with custom layout and health monitoring. High-clarity displays and video walls for visualized management.", bullets: ["Centralized management of video, access, alarm, attendance", "System and device health dashboards", "Custom UI and bird's-eye view"], imageUrl: "images/solution-detail/photo8.jpg" },
             { title: "Remote audit", description: "Picture and video audit for different requirements. Remotely check the situation of the store for audits with captured images and zoom for details.", bullets: ["Picture and video audit for different needs", "Captured images from multiple angles", "Zoom to view details remotely"], imageUrl: "images/solution-detail/photo16.jpg" }
+        ]}
+    ],
+    'onshore-oilfields': [
+        { whatWeOfferIntro: "Hikvision addresses checkpoint challenges by offering cutting-edge technologies and products. These tools help monitor passing vehicles and personnel at checkpoints, identify potential threats, and allow for quick responses, aiding in enhancing fleet efficiency.", whatWeOfferBlocks: [
+            { title: "Automatic speed measurement", description: "Hikvision's automatic speed measurement system monitors passing vehicles to ensure safe driving. Speeding violations are reported to the command center and displayed on an LED screen.", bullets: ["Monitor passing vehicles for safe driving", "Speeding violations reported to command center", "Display on LED screen"], imageUrl: "images/solution-detail/photo18.jpg" },
+            { title: "Entrance & exit management", description: "Hikvision's barrier gate system efficiently manages entrances and exits by detecting and recording vehicle information. Only authorized vehicles are allowed, further securing the site.", bullets: ["ANPR camera and barrier", "Detect and record vehicle information", "Only authorized vehicles allowed"], imageUrl: "images/solution-detail/photo10.jpg" },
+            { title: "Personnel access control", description: "The employee authentication system uses biometric information to ensure accurate staff access records and enhance the security of the oilfield. The online visitor management system provides full-journey control over all personnel.", bullets: ["Biometric authentication", "Accurate staff access records", "Full-journey visitor control"], imageUrl: "images/solution-detail/photo12.jpg" }
+        ]},
+        { whatWeOfferIntro: "Hikvision provides a comprehensive intrusion detection system to protect vulnerable and valuable infrastructure. Deep learning algorithms help reduce false alarms caused by animals, rain drops, or leaves; 24/7 video monitoring detects pipeline attacks and damage with real-time notifications.", whatWeOfferBlocks: [
+            { title: "Reduced false alarms", description: "By leveraging deep learning algorithms, Hikvision's cameras can help reduce false alarms caused by animals, rain drops, or leaves, and only send alarms triggered by detection of persons or vehicles.", bullets: ["Deep learning reduces false alarms", "Detection of persons or vehicles only", "Explosion-proof and thermal cameras"], imageUrl: "images/solution-detail/photo23.jpg" },
+            { title: "24/7 video monitoring", description: "Hikvision's 360-degree video monitoring detects pipeline attacks and damage, with real-time notifications for timely emergency response. Cost-effective solar-powered cameras are designed for extreme environments.", bullets: ["360-degree video monitoring", "Real-time notifications", "Solar-powered for remote installations"], imageUrl: "images/solution-detail/photo22.jpg" }
+        ]},
+        { whatWeOfferIntro: "Hikvision uses leading products and platforms to maximize productivity and staff efficiency at processing plants. Explosion-proof cameras offer comprehensive security detection; thermography and gas leakage detection ensure safety; AI-based devices verify PPE and support intelligent inspections.", whatWeOfferBlocks: [
+            { title: "Process monitoring", description: "Explosion-proof cameras offer comprehensive security detection with panoramic and detailed views. The CCTV system integrates with industrial control systems like SCADA for remote video check-ins and daily assurance.", bullets: ["Panoramic and detailed views", "Integration with SCADA", "24/7 real-time monitoring"], imageUrl: "images/solution-detail/photo15.jpg" },
+            { title: "Personnel safety compliance and intelligent inspections", description: "Hikvision's AI-based devices verify the presence of personal protective equipment. Cutting-edge AI technologies, video imaging, and software support inspections of facilities throughout the field with traceable, regulated, efficient processes.", bullets: ["PPE verification via AI", "Traceable inspection process", "Online planning and real-time response"], imageUrl: "images/solution-detail/photo16.jpg" }
+        ]},
+        { whatWeOfferIntro: "Hikvision offers comprehensive mobile monitoring systems to protect people and prevent accidents when driving at oil field sites. Real-time vehicle monitoring enhances traditional GPS with video; driver status monitoring uses AI analytics to prevent fatigued driving or phone use.", whatWeOfferBlocks: [
+            { title: "Real-time vehicle monitoring", description: "Enhances traditional GPS positioning with video monitoring to preserve evidence for incident review. In-car alarm buttons also ensure driving safety.", bullets: ["Video monitoring with GPS", "Evidence for incident review", "In-car alarm buttons"], imageUrl: "images/solution-detail/photo18.jpg" },
+            { title: "Driver status monitoring", description: "Uses specially-designed AI analytics products to effectively prevent dangers such as fatigued driving or phone use.", bullets: ["AI analytics for driver status", "Prevent fatigued driving", "Phone use detection"], imageUrl: "images/solution-detail/photo16.jpg" }
+        ]},
+        { whatWeOfferIntro: "With the right tools and technologies from Hikvision, we help create an organized, safe and productive work environment. Emergency mustering gathers personnel in a safe place during emergencies; the video wall and visual data dashboard enable more intuitive understanding of status and improve management efficiency.", whatWeOfferBlocks: [
+            { title: "Emergency mustering", description: "During emergencies such as a fire, the sensor automatically triggers the opening of escape routes and emergency exits. Broadcasts, SMS reminders, and other measures accompany the process of gathering personnel in a safe place.", bullets: ["Auto trigger of escape routes", "Broadcasts and SMS reminders", "Gather personnel in safe place"], imageUrl: "images/solution-detail/photo8.jpg" },
+            { title: "Centralized management", description: "The video wall facilitates the viewing of video feeds at multiple points. Hikvision's platform also includes a visual data dashboard, enabling more intuitive understanding of the status and improving your entire management efficiency.", bullets: ["Video wall at multiple points", "Visual data dashboard", "Improve management efficiency"], imageUrl: "images/solution-detail/photo16.jpg" }
+        ]}
+    ],
+    'transmission-line-inspection': [
+        { whatWeOfferIntro: "Hikvision offers a reliable video-based system for 24/7 monitoring of electrical operations. Real-time detection and alarms enable quick response and optimal performance. Radar-based solution and solar-powered video solution support harsh and remote environments.", whatWeOfferBlocks: [
+            { title: "Radar-based solution", description: "Hikvision's radar integrated with video cameras detects potential intrusions by personnel, vehicles and machinery. Prevent damages to power equipment; reduce false alarms caused by trees; send alarms to the command center for timely safety measures.", bullets: ["Detect intrusions by personnel, vehicles, machinery", "Reduce false alarms caused by trees", "Send alarms to command center"], imageUrl: "images/solution-detail/photo25.jpg" },
+            { title: "Solar-powered video solution", description: "Solar-powered cameras are perfect for remote, long-range pipelines. Provide continuous, high-resolution monitoring; operate without power supply constraints; detect and report intrusions, equipment issues, smoke, or fire.", bullets: ["Continuous high-resolution monitoring", "No power supply constraints", "Detect intrusions, equipment issues, smoke, or fire"], imageUrl: "images/solution-detail/photo22.jpg" }
+        ]},
+        { whatWeOfferIntro: "The video security system performs routine inspections by automatically capturing high-definition images of transmission components. This allows managers to stay informed about on-site situations, even from a remote office.", whatWeOfferBlocks: [
+            { title: "Remote image inspection", description: "Hikvision's platform captures images of tower components based on a predefined checklist, enabling inspectors to quickly assess equipment status online.", bullets: ["Images based on predefined checklist", "Assess equipment status online", "Quick inspection from remote office"], imageUrl: "images/solution-detail/photo25.jpg" },
+            { title: "Thermal temperature inspection", description: "Thermal cameras detect temperature changes due to poor connections or overloads. They automatically check specified points and provide optical images to help assess the condition of electrical equipment.", bullets: ["Detect temperature changes", "Check specified points automatically", "Assess condition of electrical equipment"], imageUrl: "images/solution-detail/photo23.jpg" }
+        ]},
+        { whatWeOfferIntro: "Hikvision's digital products enhance field operations, ensuring they are standardized and safe through visualized verification. Real-time recording of operational processes and streamlined operation supervision support safety procedures and training.", whatWeOfferBlocks: [
+            { title: "Real-time recording of operational processes", description: "Portable cameras record operations from the worker's or third-person view. The monitoring center can verify safety procedures and offer assistance via two-way intercom.", bullets: ["Record from worker's or third-person view", "Verify safety procedures", "Two-way intercom assistance"], imageUrl: "images/solution-detail/photo16.jpg" },
+            { title: "Streamlined operation supervision", description: "The HikCentral Platform efficiently allocates devices and manages planning. It backs up work documents and video evidence, which can be used for training purposes.", bullets: ["Efficient device allocation and planning", "Back up work documents and video evidence", "Use for training purposes"], imageUrl: "images/solution-detail/photo8.jpg" }
+        ]},
+        { whatWeOfferIntro: "Hikvision provides a comprehensive platform for data visualization and analysis, enhancing incident handling and maintenance efficiency. Visualized dashboard and multi-dimensional reports assist device maintenance and personnel planning.", whatWeOfferBlocks: [
+            { title: "Visualized dashboard", description: "Provides crystal clear insights using visualized data. Promptly respond to emergencies and alarms; monitor from an all-inclusive dashboard with intuitive data; get real-time status of ongoing site operations.", bullets: ["Respond to emergencies and alarms", "All-inclusive dashboard with intuitive data", "Real-time status of ongoing operations"], imageUrl: "images/solution-detail/photo8.jpg" },
+            { title: "Multi-dimensional reports", description: "The platform also offers diverse reports to assist device maintenance. Aid in personnel planning and device operation scheduling; allow O&M teams to view real-time operational status and historical data monthly or weekly.", bullets: ["Reports for device maintenance", "Personnel planning and scheduling", "Real-time status and historical data"], imageUrl: "images/solution-detail/photo16.jpg" }
+        ]}
+    ],
+    'solar-farms': [
+        { whatWeOfferIntro: "In solar farms where there is limited supervision, Hikvision's thermal and AI-based technologies help make perimeter protection and vehicle management much easier. Perimeter protection and vehicle management solutions secure the site and streamline access.", whatWeOfferBlocks: [
+            { title: "Perimeter protection", description: "Hikvision's high-quality products expertly detect and protect against security threats. Thermal cameras ensure 24/7 real-time monitoring even in harsh weather and low light; radar and PTZ linkages capture multi-angle footage; solar-powered cameras offer cost-effective perimeter security without extra wiring.", bullets: ["Thermal cameras for 24/7 monitoring", "Radar and PTZ linkages", "Solar-powered cameras without extra wiring"], imageUrl: "images/solution-detail/photo3.jpg" },
+            { title: "Vehicle management", description: "Hikvision provides efficient entrance and exit control for vehicles in solar farms. AI-powered cameras identify vehicles even in low-light conditions, offering detailed attribute data to help administrators verify entry.", bullets: ["Efficient entrance and exit control", "AI-powered vehicle identification", "Detailed attribute data for verification"], imageUrl: "images/solution-detail/photo10.jpg" }
+        ]},
+        { whatWeOfferIntro: "Hikvision's solar farm solution boosts health and safety for personnel with continuous monitoring of critical areas using AI-powered analytics. The solution can further identify, manage, and prevent potential risks.", whatWeOfferBlocks: [
+            { title: "Access control management", description: "The employee authentication system enhances personnel safety by ensuring strict control and authorized access in critical areas. Visitors can conveniently check-in and -out by preregistering on HikCentral platform.", bullets: ["Strict control and authorized access", "Visitor check-in and -out on HikCentral", "Enhance personnel safety"], imageUrl: "images/solution-detail/photo12.jpg" },
+            { title: "Personnel safety compliance", description: "Hikvision's AI-based devices verify the presence of personal protective equipment, preventing safety hazards while achieving legal safety compliance. Body-worn and helmet cameras support recording and evidence.", bullets: ["Verify PPE presence", "Prevent safety hazards", "Legal safety compliance"], imageUrl: "images/solution-detail/photo16.jpg" }
+        ]},
+        { whatWeOfferIntro: "By remote monitoring with early detection of equipment issues, Hikvision's solution streamlines and digitizes the inspection process, minimizing operational downtime and maximizing efficiency.", whatWeOfferBlocks: [
+            { title: "Standardized inspection process", description: "Hikvision simplifies the inspection process by bringing planning, execution and reporting online. With HikCentral software, every step is traceable. Detailed processes and results for each item are presented with statistics and charts.", bullets: ["Planning, execution, reporting online", "Every step traceable", "Statistics and charts"], imageUrl: "images/solution-detail/photo8.jpg" },
+            { title: "Diversified product mix options", description: "Hikvision offers a range of product mix options for remote and on-site inspections: remote inspection with thermal products and video imaging, on-site inspection with portable devices, body-worn and helmet cameras, and two-way intercom.", bullets: ["Remote inspection with thermal and video", "On-site inspection with portable devices", "Body-worn and helmet cameras"], imageUrl: "images/solution-detail/photo25.jpg" }
+        ]},
+        { whatWeOfferIntro: "HikCentral platform and video wall system offers centralized management solution for solar farms. With visualized data collection and analysis, operators gain insights into operational performance and address security risks quickly.", whatWeOfferBlocks: [
+            { title: "Centralized dashboard", description: "Provides crystal clear insights using visualized data. Get real-time inspection status of ongoing field operations; monitor from an all-inclusive dashboard with perceived data; equip operational teams with a bird's eye view and multidimensional analytics.", bullets: ["Real-time inspection status", "All-inclusive dashboard", "Bird's eye view and multidimensional analytics"], imageUrl: "images/solution-detail/photo16.jpg" }
         ]}
     ]
 };

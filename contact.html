@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Contact TechSec Solutions - Get in touch with our team for technology and security solutions consultation.">
     <meta name="keywords" content="contact us, get quote, consultation, support, technology solutions">
-    <title>Contact Us - TechSec Solutions</title>
+    <title>Contact - Synergates</title>
     
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -17,48 +17,50 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body class="bg-white">
-    <!-- Navigation -->
-    <nav class="bg-white border-b border-gray-200 fixed w-full top-0 z-50">
+    <!-- Navigation: fixed size, same 6 links + EN/FR + phone on all pages -->
+    <nav class="site-nav bg-white border-b border-gray-200 fixed w-full top-0 z-50 shadow-sm">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-16">
-                <div class="flex items-center">
+                <div class="flex items-center flex-shrink-0">
                     <a href="index.html" class="flex items-center space-x-3">
-                        <!-- Logo Placeholder -->
                         <div class="w-10 h-10 bg-blue-600 rounded flex items-center justify-center">
-                            <span class="text-white font-bold text-lg">TS</span>
+                            <span class="text-white font-bold text-lg">S</span>
                         </div>
-                        <span class="text-xl font-semibold text-gray-900">TechSec</span>
+                        <span class="text-xl font-semibold text-gray-900" data-i18n="common.brand">SYNERGATES</span>
                     </a>
                 </div>
-                
-                <!-- Desktop Menu -->
-                <div class="hidden md:flex items-center space-x-8">
-                    <a href="index.html" class="text-gray-700 hover:text-gray-900 font-medium transition-colors">Home</a>
-                    <a href="solutions.html" class="text-gray-700 hover:text-gray-900 font-medium transition-colors">Solutions</a>
-                    <a href="industries.html" class="text-gray-700 hover:text-gray-900 font-medium transition-colors">Industries</a>
-                    <a href="projects.html" class="text-gray-700 hover:text-gray-900 font-medium transition-colors">Projects</a>
-                    <a href="about.html" class="text-gray-700 hover:text-gray-900 font-medium transition-colors">About</a>
-                    <a href="contact.html" class="text-blue-600 font-medium">Contact</a>
-                    <a href="contact.html" class="ml-4 bg-blue-600 text-white px-5 py-2 rounded font-medium hover:bg-blue-700 transition-colors">Get Started</a>
+                <div class="nav-desktop hidden md:flex items-center space-x-5 flex-nowrap">
+                    <a href="index.html" class="nav-link text-gray-700 hover:text-gray-900 font-medium transition-colors whitespace-nowrap" data-i18n="common.home">Accueil</a>
+                    <a href="solutions.html" class="nav-link text-gray-700 hover:text-gray-900 font-medium transition-colors whitespace-nowrap" data-i18n="common.solutions">Solutions</a>
+                    <a href="projects.html" class="nav-link text-gray-700 hover:text-gray-900 font-medium transition-colors whitespace-nowrap" data-i18n="common.projects">Projets</a>
+                    <a href="about.html" class="nav-link text-gray-700 hover:text-gray-900 font-medium transition-colors whitespace-nowrap" data-i18n="common.about">À propos</a>
+                    <a href="contact.html" class="nav-link text-blue-600 font-medium whitespace-nowrap" data-i18n="common.contact">Contact</a>
+                    <a href="faq.html" class="nav-link text-gray-700 hover:text-gray-900 font-medium transition-colors whitespace-nowrap" data-i18n="common.faq">FAQ</a>
+                    <div class="flex items-center gap-2 ml-1 flex-shrink-0" role="group" aria-label="Language">
+                        <button type="button" data-lang-btn="en" class="lang-btn px-2 py-1 text-sm rounded hover:bg-gray-100">EN</button>
+                        <span class="text-gray-400">|</span>
+                        <button type="button" data-lang-btn="fr" class="lang-btn px-2 py-1 text-sm rounded hover:bg-gray-100">FR</button>
+                    </div>
+                    <a href="tel:+212522096855" class="nav-link ml-2 text-gray-700 hover:text-gray-900 font-medium flex-shrink-0 whitespace-nowrap"><i class="fas fa-phone mr-1"></i><span class="nav-phone">+212 522 09 68 55</span></a>
                 </div>
-                
-                <!-- Mobile Menu Button -->
-                <button id="mobile-menu-btn" class="md:hidden text-gray-700 focus:outline-none p-2" aria-label="Toggle menu">
+                <button id="mobile-menu-btn" class="nav-mobile-btn md:hidden text-gray-700 focus:outline-none p-2" aria-label="Toggle menu">
                     <i class="fas fa-bars text-2xl"></i>
                 </button>
             </div>
         </div>
-        
-        <!-- Mobile Menu -->
         <div id="mobile-menu" class="hidden md:hidden bg-white border-t shadow-lg">
             <div class="px-4 pt-2 pb-4 space-y-1">
-                <a href="index.html" class="block px-4 py-3 text-gray-700 hover:bg-gray-100 rounded-lg">Home</a>
-                <a href="solutions.html" class="block px-4 py-3 text-gray-700 hover:bg-gray-100 rounded-lg">Solutions</a>
-                <a href="industries.html" class="block px-4 py-3 text-gray-700 hover:bg-gray-100 rounded-lg">Industries</a>
-                <a href="projects.html" class="block px-4 py-3 text-gray-700 hover:bg-gray-100 rounded-lg">Projects</a>
-                <a href="about.html" class="block px-4 py-3 text-gray-700 hover:bg-gray-100 rounded-lg">About</a>
-                <a href="contact.html" class="block px-4 py-3 text-blue-600 bg-blue-50 rounded-lg font-medium">Contact</a>
-                <a href="contact.html" class="block px-4 py-3 bg-blue-600 text-white rounded-lg text-center font-medium mt-2">Get Started</a>
+                <a href="index.html" class="block px-4 py-3 text-gray-700 hover:bg-gray-100 rounded-lg" data-i18n="common.home">Accueil</a>
+                <a href="solutions.html" class="block px-4 py-3 text-gray-700 hover:bg-gray-100 rounded-lg" data-i18n="common.solutions">Solutions</a>
+                <a href="projects.html" class="block px-4 py-3 text-gray-700 hover:bg-gray-100 rounded-lg" data-i18n="common.projects">Projets</a>
+                <a href="about.html" class="block px-4 py-3 text-gray-700 hover:bg-gray-100 rounded-lg" data-i18n="common.about">À propos</a>
+                <a href="contact.html" class="block px-4 py-3 text-blue-600 bg-blue-50 rounded-lg font-medium" data-i18n="common.contact">Contact</a>
+                <a href="faq.html" class="block px-4 py-3 text-gray-700 hover:bg-gray-100 rounded-lg" data-i18n="common.faq">FAQ</a>
+                <div class="flex justify-center gap-2 py-2">
+                    <button type="button" data-lang-btn="en" class="lang-btn px-3 py-1 text-sm rounded">EN</button>
+                    <button type="button" data-lang-btn="fr" class="lang-btn px-3 py-1 text-sm rounded">FR</button>
+                </div>
+                <a href="tel:+212522096855" class="block px-4 py-3 text-center font-medium">+212 522 09 68 55</a>
             </div>
         </div>
     </nav>
@@ -67,12 +69,8 @@
     <section class="pt-16 md:pt-20 lg:pt-24 pb-12 md:pb-16 bg-slate-900 text-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-3xl mx-auto">
-                <h1 class="text-3xl md:text-4xl lg:text-5xl font-bold mb-4 leading-tight">
-                    Request Your Free Consultation
-                </h1>
-                <p class="text-base md:text-lg text-gray-300 max-w-2xl mx-auto">
-                    Speak with our experts about your technology and security needs. We'll provide personalized recommendations and a customized solution plan.
-                </p>
+                <h1 class="text-3xl md:text-4xl lg:text-5xl font-bold mb-4 leading-tight" data-i18n="contact.title">Request Your Free Consultation</h1>
+                <p class="text-base md:text-lg text-gray-300 max-w-2xl mx-auto" data-i18n="contact.subtitle">Speak with our experts about your technology and security needs. We'll provide personalized recommendations and a customized solution plan.</p>
             </div>
         </div>
     </section>
@@ -82,11 +80,9 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <p class="text-lg md:text-xl mb-4">
                 <i class="fas fa-calendar-check mr-2"></i>
-                <strong>Schedule a consultation</strong> and discover how our solutions can transform your business operations
+                <span data-i18n="contact.ctaBanner">Schedule a consultation and discover how our solutions can transform your business operations</span>
             </p>
-            <p class="text-blue-100 text-sm md:text-base">
-                Our experts are ready to discuss your requirements and provide tailored recommendations
-            </p>
+            <p class="text-blue-100 text-sm md:text-base" data-i18n="contact.ctaBannerSub">Our experts are ready to discuss your requirements and provide tailored recommendations</p>
         </div>
     </section>
 
@@ -97,80 +93,74 @@
                 <!-- Contact Form -->
                 <div id="contact-form">
                     <div class="inline-block px-4 py-2 bg-blue-50 text-blue-600 rounded-lg mb-6">
-                        <span class="text-sm font-semibold">Request Consultation</span>
+                        <span class="text-sm font-semibold" data-i18n="contact.requestConsultation">Request Consultation</span>
                     </div>
-                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Let's Start the Conversation</h2>
-                    <p class="text-lg text-gray-600 mb-8 leading-relaxed">
-                        Fill out the form below and one of our solution experts will contact you within 24 hours to schedule your free consultation. We'll discuss your specific needs and provide personalized recommendations.
-                    </p>
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4" data-i18n="contact.formTitle">Let's Start the Conversation</h2>
+                    <p class="text-lg text-gray-600 mb-8 leading-relaxed" data-i18n="contact.formDesc">Fill out the form below and one of our solution experts will contact you within 24 hours to schedule your free consultation. We'll discuss your specific needs and provide personalized recommendations.</p>
                     
                     <form class="space-y-6">
                         <div id="form-message" class="hidden p-4 rounded-lg"></div>
                         <div>
-                            <label for="name" class="block text-sm font-medium text-gray-700 mb-2">Full Name *</label>
+                            <label for="name" class="block text-sm font-medium text-gray-700 mb-2" data-i18n="contact.fullName">Full Name *</label>
                             <input type="text" id="name" name="name" required
                                 class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-600 focus:border-transparent outline-none transition">
                         </div>
                         
                         <div>
-                            <label for="email" class="block text-sm font-medium text-gray-700 mb-2">Email Address *</label>
+                            <label for="email" class="block text-sm font-medium text-gray-700 mb-2" data-i18n="contact.email">Email Address *</label>
                             <input type="email" id="email" name="email" required
                                 class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-600 focus:border-transparent outline-none transition">
                         </div>
                         
                         <div>
-                            <label for="phone" class="block text-sm font-medium text-gray-700 mb-2">Phone Number</label>
+                            <label for="phone" class="block text-sm font-medium text-gray-700 mb-2" data-i18n="contact.phone">Phone Number</label>
                             <input type="tel" id="phone" name="phone"
                                 class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-600 focus:border-transparent outline-none transition">
                         </div>
                         
                         <div>
-                            <label for="company" class="block text-sm font-medium text-gray-700 mb-2">Company Name</label>
+                            <label for="company" class="block text-sm font-medium text-gray-700 mb-2" data-i18n="contact.company">Company Name</label>
                             <input type="text" id="company" name="company"
                                 class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-600 focus:border-transparent outline-none transition">
                         </div>
                         
                         <div>
-                            <label for="subject" class="block text-sm font-medium text-gray-700 mb-2">I'm Interested In *</label>
+                            <label for="subject" class="block text-sm font-medium text-gray-700 mb-2" data-i18n="contact.interestedIn">I'm Interested In *</label>
                             <select id="subject" name="subject" required
                                 class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-600 focus:border-transparent outline-none transition">
-                                <option value="">Select a solution or service</option>
-                                <option value="consultation">Free Consultation</option>
-                                <option value="enterprise">Enterprise Solutions</option>
-                                <option value="surveillance">Video Surveillance Solutions</option>
-                                <option value="access">Access Control Systems</option>
-                                <option value="smart-building">Smart Building Solutions</option>
-                                <option value="alarm">Alarm & Intrusion Systems</option>
-                                <option value="network">Network Infrastructure</option>
-                                <option value="parking">Parking Management</option>
-                                <option value="support">Technical Support</option>
-                                <option value="other">Other</option>
+                                <option value="" data-i18n="contact.selectOption">Select a solution or service</option>
+                                <option value="consultation" data-i18n="contact.optionConsultation">Free Consultation</option>
+                                <option value="enterprise" data-i18n="contact.optionEnterprise">Enterprise Solutions</option>
+                                <option value="surveillance" data-i18n="contact.optionSurveillance">Video Surveillance Solutions</option>
+                                <option value="access" data-i18n="contact.optionAccess">Access Control Systems</option>
+                                <option value="smart-building" data-i18n="contact.optionSmartBuilding">Smart Building Solutions</option>
+                                <option value="alarm" data-i18n="contact.optionAlarm">Alarm & Intrusion Systems</option>
+                                <option value="network" data-i18n="contact.optionNetwork">Network Infrastructure</option>
+                                <option value="parking" data-i18n="contact.optionParking">Parking Management</option>
+                                <option value="support" data-i18n="contact.optionSupport">Technical Support</option>
+                                <option value="other" data-i18n="contact.optionOther">Other</option>
                             </select>
                         </div>
                         
                         <div>
-                            <label for="message" class="block text-sm font-medium text-gray-700 mb-2">Message *</label>
+                            <label for="message" class="block text-sm font-medium text-gray-700 mb-2" data-i18n="contact.message">Message *</label>
                             <textarea id="message" name="message" rows="6" required
                                 class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-600 focus:border-transparent outline-none transition resize-none"></textarea>
                         </div>
                         
                         <button type="submit" 
-                            class="w-full bg-blue-600 text-white px-6 py-3 rounded font-medium hover:bg-blue-700 transition-colors">
-                            Request Free Consultation
-                        </button>
+                            class="w-full bg-blue-600 text-white px-6 py-3 rounded font-medium hover:bg-blue-700 transition-colors" data-i18n="contact.submit">Request Free Consultation</button>
                         <p class="text-sm text-gray-500 text-center mt-4">
                             <i class="fas fa-shield-alt mr-1"></i>
-                            Your information is secure and will never be shared
+                            <span data-i18n="contact.privacyNote">Your information is secure and will never be shared</span>
                         </p>
                     </form>
                 </div>
                 
                 <!-- Contact Information -->
                 <div>
-                    <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-4">Multiple Ways to Reach Us</h2>
-                    <p class="text-base text-gray-600 mb-8 leading-relaxed">
-                        Choose the communication method that works best for you. Our team is ready to assist you with your technology and security needs.
-                    </p>
+                    <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-4" data-i18n="contact.multipleWays">Multiple Ways to Reach Us</h2>
+                    <p class="text-base text-gray-600 mb-8 leading-relaxed" data-i18n="contact.multipleWaysDesc">Choose the communication method that works best for you. Our team is ready to assist you with your technology and security needs.</p>
                     
                     <div class="space-y-6 mb-8">
                         <div class="bg-gray-50 p-6 rounded border border-gray-200 hover:border-gray-300 transition-colors">
@@ -179,13 +169,11 @@
                                     <i class="fas fa-phone text-white text-lg"></i>
                                 </div>
                                 <div class="flex-1">
-                                    <h3 class="font-semibold text-gray-900 mb-2">Phone</h3>
+                                    <h3 class="font-semibold text-gray-900 mb-2" data-i18n="contact.phoneLabel">Phone</h3>
                                     <p class="text-gray-700 mb-2">
-                                        <a href="tel:+15551234567" class="text-base font-medium hover:text-blue-600 transition-colors">+1 (555) 123-4567</a>
+                                        <a href="tel:+212660307007" class="text-base font-medium hover:text-blue-600 transition-colors">+212 660 30 70 07</a>
                                     </p>
-                                    <p class="text-sm text-gray-600">
-                                        Mon-Fri 8AM-6PM EST | 24/7 Emergency Support
-                                    </p>
+                                    <p class="text-sm text-gray-600" data-i18n="contact.phoneHours">Mon-Fri 8AM-6PM EST | 24/7 Emergency Support</p>
                                 </div>
                             </div>
                         </div>
@@ -196,14 +184,12 @@
                                     <i class="fab fa-whatsapp text-white text-lg"></i>
                                 </div>
                                 <div class="flex-1">
-                                    <h3 class="font-semibold text-gray-900 mb-2">WhatsApp</h3>
-                                    <p class="text-gray-700 mb-3 text-sm">
-                                        Chat with us instantly via WhatsApp
-                                    </p>
+                                    <h3 class="font-semibold text-gray-900 mb-2" data-i18n="contact.whatsapp">WhatsApp</h3>
+                                    <p class="text-gray-700 mb-3 text-sm" data-i18n="contact.whatsappDesc">Chat with us instantly via WhatsApp</p>
                                     <a href="https://wa.me/15551234567" target="_blank" rel="noopener noreferrer" 
                                         class="inline-flex items-center gap-2 bg-blue-600 text-white px-5 py-2 rounded font-medium hover:bg-blue-700 transition-colors text-sm">
                                         <i class="fab fa-whatsapp"></i>
-                                        Start WhatsApp Chat
+                                        <span data-i18n="contact.startWhatsApp">Start WhatsApp Chat</span>
                                     </a>
                                 </div>
                             </div>
@@ -215,14 +201,11 @@
                                     <i class="fas fa-envelope text-white text-lg"></i>
                                 </div>
                                 <div class="flex-1">
-                                    <h3 class="font-semibold text-gray-900 mb-2">Email</h3>
+                                    <h3 class="font-semibold text-gray-900 mb-2" data-i18n="contact.emailLabel">Email</h3>
                                     <p class="text-gray-700 mb-2">
-                                        <a href="mailto:info@techsec.com" class="font-medium hover:text-blue-600 transition-colors block mb-1 text-sm">info@techsec.com</a>
-                                        <a href="mailto:support@techsec.com" class="font-medium hover:text-blue-600 transition-colors block text-sm">support@techsec.com</a>
+                                        <a href="mailto:info@synergates.ma" class="font-medium hover:text-blue-600 transition-colors block mb-1 text-sm">info@synergates.ma</a>
                                     </p>
-                                    <p class="text-sm text-gray-600">
-                                        We respond within 24 hours
-                                    </p>
+                                    <p class="text-sm text-gray-600" data-i18n="contact.emailResponse">We respond within 24 hours</p>
                                 </div>
                             </div>
                         </div>
@@ -233,15 +216,9 @@
                                     <i class="fas fa-map-marker-alt text-white text-lg"></i>
                                 </div>
                                 <div class="flex-1">
-                                    <h3 class="font-semibold text-gray-900 mb-2">Office Address</h3>
-                                    <p class="text-gray-700 text-sm">
-                                        123 Business Park<br>
-                                        Tech City, TC 12345<br>
-                                        United States
-                                    </p>
-                                    <p class="text-sm text-gray-600 mt-2">
-                                        Visit us by appointment
-                                    </p>
+                                    <h3 class="font-semibold text-gray-900 mb-2" data-i18n="contact.officeAddress">Office Address</h3>
+                                    <p class="text-gray-700 text-sm" data-i18n="common.address">144 Rue M Smiha, Casablanca, Maroc</p>
+                                    <p class="text-sm text-gray-600 mt-2" data-i18n="contact.visitByAppointment">Visit us by appointment</p>
                                 </div>
                             </div>
                         </div>
@@ -250,24 +227,24 @@
                     <div class="bg-gray-50 p-6 rounded border border-gray-200">
                         <h3 class="font-semibold text-gray-900 mb-4 flex items-center">
                             <i class="fas fa-info-circle text-blue-600 mr-2"></i>
-                            Why Schedule a Consultation?
+                            <span data-i18n="contact.whyConsultation">Why Schedule a Consultation?</span>
                         </h3>
                         <ul class="space-y-2 text-sm text-gray-700">
                             <li class="flex items-start">
                                 <i class="fas fa-check-circle text-blue-600 mr-2 mt-1 flex-shrink-0"></i>
-                                <span>Free assessment of your current infrastructure</span>
+                                <span data-i18n="contact.why1">Free assessment of your current infrastructure</span>
                             </li>
                             <li class="flex items-start">
                                 <i class="fas fa-check-circle text-blue-600 mr-2 mt-1 flex-shrink-0"></i>
-                                <span>Personalized solution recommendations</span>
+                                <span data-i18n="contact.why2">Personalized solution recommendations</span>
                             </li>
                             <li class="flex items-start">
                                 <i class="fas fa-check-circle text-blue-600 mr-2 mt-1 flex-shrink-0"></i>
-                                <span>No obligation - just expert advice</span>
+                                <span data-i18n="contact.why3">No obligation - just expert advice</span>
                             </li>
                             <li class="flex items-start">
                                 <i class="fas fa-check-circle text-blue-600 mr-2 mt-1 flex-shrink-0"></i>
-                                <span>Customized quote based on your needs</span>
+                                <span data-i18n="contact.why4">Customized quote based on your needs</span>
                             </li>
                         </ul>
                     </div>
@@ -281,53 +258,29 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-12">
                 <div class="inline-block px-4 py-2 bg-blue-50 text-blue-600 rounded-lg mb-6">
-                    <span class="text-sm font-semibold">Visit Us</span>
+                    <span class="text-sm font-semibold" data-i18n="contact.visitUs">Visit Us</span>
                 </div>
-                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Find Our Office</h2>
-                <p class="text-lg text-gray-600 max-w-2xl mx-auto">
-                    Schedule a visit to our headquarters or connect with our team remotely
-                </p>
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4" data-i18n="contact.findOffice">Find Our Office</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto" data-i18n="contact.findOfficeDesc">Schedule a visit to our headquarters or connect with our team remotely</p>
             </div>
             
-            <!-- Google Map Embed Placeholder -->
+            <!-- Google Maps Embed - SYNERGATES -->
             <div class="bg-white rounded-2xl shadow-xl overflow-hidden border-2 border-gray-200">
-                <div class="h-96 relative overflow-hidden">
-                    <img src="images/contact/contact-office.jpg" alt="TechSec Solutions Office Location" class="w-full h-full object-cover">
-                    <div class="absolute inset-0 bg-gray-900/30 flex items-center justify-center">
-                        <div class="text-center text-white z-10">
-                            <i class="fas fa-map-marked-alt text-6xl mb-4"></i>
-                            <p class="text-xl font-semibold mb-2">Google Maps Embed</p>
-                            <p class="text-sm mb-4">123 Business Park, Tech City, TC 12345, United States</p>
-                        <div class="inline-block px-4 py-2 bg-blue-600 text-white rounded-lg text-sm font-semibold">
-                            <i class="fas fa-code mr-2"></i>
-                            Replace with Google Maps iframe
-                        </div>
-                    </div>
-                    <!-- Optional: Add a subtle pattern overlay -->
-                    <div class="absolute inset-0 bg-grid-pattern opacity-5"></div>
+                <div class="w-full aspect-[2/1] min-h-[320px] max-h-[480px]">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d1663.1390068173082!2d-7.677564!3d33.5201567!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xda62dc90c702913%3A0xd2c1788ab9d4635f!2sSYNERGATES!5e0!3m2!1sen!2sma!4v1771422154185!5m2!1sen!2sma" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="SYNERGATES on Google Maps"></iframe>
                 </div>
                 <div class="p-6 bg-gray-50 border-t border-gray-200">
                     <div class="flex flex-col md:flex-row justify-between items-center gap-4">
                         <div>
-                            <p class="font-semibold text-gray-900 mb-1">Office Location</p>
-                            <p class="text-gray-600 text-sm">123 Business Park, Tech City, TC 12345, United States</p>
+                            <p class="font-semibold text-gray-900 mb-1" data-i18n="contact.officeLocation">Office Location</p>
+                            <p class="text-gray-600 text-sm">144 Rue M Smiha, Casablanca, Maroc</p>
                         </div>
-                        <a href="https://maps.google.com/?q=123+Business+Park+Tech+City+TC+12345" target="_blank" rel="noopener noreferrer" 
-                            class="inline-flex items-center gap-2 bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition shadow-lg">
+                        <a href="https://www.google.com/maps/search/?api=1&query=SYNERGATES+144+Rue+M+Smiha+Casablanca+Maroc" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition shadow-lg">
                             <i class="fas fa-directions"></i>
-                            Get Directions
+                            <span data-i18n="contact.getDirections">Get Directions</span>
                         </a>
                     </div>
                 </div>
-            </div>
-            
-            <!-- Note for developers -->
-            <div class="mt-8 p-4 bg-blue-50 border border-blue-200 rounded-lg">
-                <p class="text-sm text-blue-800">
-                    <i class="fas fa-info-circle mr-2"></i>
-                    <strong>Developer Note:</strong> Replace the placeholder with a Google Maps embed iframe. 
-                    Example: <code class="bg-blue-100 px-2 py-1 rounded">&lt;iframe src="https://www.google.com/maps/embed?pb=..."&gt;&lt;/iframe&gt;</code>
-                </p>
             </div>
         </div>
     </section>
@@ -336,19 +289,11 @@
     <section class="py-20 md:py-28 bg-blue-600 text-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-3xl mx-auto">
-                <h2 class="text-3xl md:text-4xl font-bold mb-6">
-                    Ready to Transform Your Business?
-                </h2>
-                <p class="text-base md:text-lg text-blue-100 mb-10 max-w-2xl mx-auto">
-                    Take the first step towards enhanced security and operational efficiency. Schedule your free consultation today and discover how our solutions can benefit your organization.
-                </p>
+                <h2 class="text-3xl md:text-4xl font-bold mb-6" data-i18n="contact.ctaTitle">Ready to Transform Your Business?</h2>
+                <p class="text-base md:text-lg text-blue-100 mb-10 max-w-2xl mx-auto" data-i18n="contact.ctaSubtitle">Take the first step towards enhanced security and operational efficiency. Schedule your free consultation today and discover how our solutions can benefit your organization.</p>
                 <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
-                    <a href="#contact-form" class="bg-white text-blue-600 px-8 py-3 rounded text-base font-medium hover:bg-gray-100 transition-colors">
-                        Schedule Consultation
-                    </a>
-                    <a href="tel:+15551234567" class="bg-transparent text-white border border-white/30 px-8 py-3 rounded text-base font-medium hover:border-white/50 transition-colors">
-                        Call Now
-                    </a>
+                    <a href="#contact-form" class="bg-white text-blue-600 px-8 py-3 rounded text-base font-medium hover:bg-gray-100 transition-colors" data-i18n="index.scheduleConsultation">Schedule Consultation</a>
+                    <a href="tel:+212660307007" class="bg-transparent text-white border border-white/30 px-8 py-3 rounded text-base font-medium hover:border-white/50 transition-colors" data-i18n="contact.callNow">Call Now</a>
                 </div>
             </div>
         </div>
@@ -362,64 +307,59 @@
                 <div>
                     <div class="flex items-center space-x-3 mb-4">
                         <div class="w-10 h-10 bg-blue-600 rounded flex items-center justify-center">
-                            <span class="text-white font-bold text-lg">TS</span>
+                            <span class="text-white font-bold text-lg">S</span>
                         </div>
-                        <span class="text-xl font-semibold text-white">TechSec</span>
+                        <span class="text-xl font-semibold text-white" data-i18n="common.brand">SYNERGATES</span>
                     </div>
-                    <p class="text-gray-400 mb-6 text-sm leading-relaxed">
-                        Leading provider of advanced technology and security solutions for businesses worldwide.
-                    </p>
+                    <p class="text-gray-400 mb-6 text-sm leading-relaxed" data-i18n="common.footerDesc">Intégrateur de solutions technologiques au Maroc et en Afrique.</p>
                     <div class="flex space-x-4">
-                        <a href="#" class="text-gray-400 hover:text-white transition-colors" aria-label="LinkedIn">
-                            <i class="fab fa-linkedin text-lg"></i>
-                        </a>
-                        <a href="#" class="text-gray-400 hover:text-white transition-colors" aria-label="Twitter">
-                            <i class="fab fa-twitter text-lg"></i>
-                        </a>
-                        <a href="#" class="text-gray-400 hover:text-white transition-colors" aria-label="Facebook">
-                            <i class="fab fa-facebook text-lg"></i>
-                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors" data-i18n-attr="aria-label:common.ariaLinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin text-lg"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors" data-i18n-attr="aria-label:common.ariaTwitter" aria-label="Twitter"><i class="fab fa-twitter text-lg"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors" data-i18n-attr="aria-label:common.ariaFacebook" aria-label="Facebook"><i class="fab fa-facebook text-lg"></i></a>
                     </div>
                 </div>
                 
                 <!-- Quick Links -->
                 <div>
-                    <h3 class="text-white font-semibold text-base mb-4">Quick Links</h3>
+                    <h3 class="text-white font-semibold text-base mb-4" data-i18n="common.quickLinks">Quick Links</h3>
                     <ul class="space-y-3 text-sm">
-                        <li><a href="solutions.html" class="text-gray-400 hover:text-white transition-colors">Solutions</a></li>
-                        <li><a href="industries.html" class="text-gray-400 hover:text-white transition-colors">Industries</a></li>
-                        <li><a href="projects.html" class="text-gray-400 hover:text-white transition-colors">Projects</a></li>
-                        <li><a href="about.html" class="text-gray-400 hover:text-white transition-colors">About Us</a></li>
-                        <li><a href="contact.html" class="text-gray-400 hover:text-white transition-colors">Contact</a></li>
+                        <li><a href="solutions.html" class="text-gray-400 hover:text-white transition-colors" data-i18n="common.solutions">Solutions</a></li>
+                        <li><a href="projects.html" class="text-gray-400 hover:text-white transition-colors" data-i18n="common.projects">Projects</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-white transition-colors" data-i18n="common.aboutUs">About Us</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-white transition-colors" data-i18n="common.contact">Contact</a></li>
                     </ul>
                 </div>
                 
                 <!-- Solutions -->
                 <div>
-                    <h3 class="text-white font-semibold text-base mb-4">Solutions</h3>
+                    <h3 class="text-white font-semibold text-base mb-4" data-i18n="common.solutions">Solutions</h3>
                     <ul class="space-y-3 text-sm">
-                        <li><a href="solutions.html#enterprise" class="text-gray-400 hover:text-white transition-colors">Enterprise Solutions</a></li>
-                        <li><a href="solutions.html#retail" class="text-gray-400 hover:text-white transition-colors">Retail Solutions</a></li>
-                        <li><a href="solutions.html#manufacturing" class="text-gray-400 hover:text-white transition-colors">Manufacturing</a></li>
-                        <li><a href="solutions.html#education" class="text-gray-400 hover:text-white transition-colors">Education</a></li>
+                        <li><a href="solutions.html#enterprise" class="text-gray-400 hover:text-white transition-colors" data-i18n="common.enterpriseSolutions">Enterprise Solutions</a></li>
+                        <li><a href="solutions.html#retail" class="text-gray-400 hover:text-white transition-colors" data-i18n="common.retailSolutions">Retail Solutions</a></li>
+                        <li><a href="solutions.html#manufacturing" class="text-gray-400 hover:text-white transition-colors" data-i18n="common.manufacturing">Manufacturing</a></li>
+                        <li><a href="solutions.html#education" class="text-gray-400 hover:text-white transition-colors" data-i18n="common.education">Education</a></li>
                     </ul>
                 </div>
                 
                 <!-- Contact Details -->
                 <div>
-                    <h3 class="text-white font-semibold text-base mb-4">Contact</h3>
+                    <h3 class="text-white font-semibold text-base mb-4" data-i18n="common.contact">Contact</h3>
                     <ul class="space-y-3 text-sm">
                         <li class="flex items-start">
                             <i class="fas fa-map-marker-alt mr-3 mt-1 text-gray-500"></i>
-                            <span class="text-gray-400">123 Business Park<br>Tech City, TC 12345<br>United States</span>
+                            <span class="text-gray-400">144 Rue M Smiha, Casablanca, Maroc</span>
                         </li>
                         <li class="flex items-center">
                             <i class="fas fa-phone mr-3 text-gray-500"></i>
-                            <a href="tel:+15551234567" class="text-gray-400 hover:text-white transition-colors">+1 (555) 123-4567</a>
+                            <a href="tel:+212660307007" class="text-gray-400 hover:text-white transition-colors">+212 660 30 70 07</a>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone mr-3 text-gray-500"></i>
+                            <a href="tel:+212522096855" class="text-gray-400 hover:text-white transition-colors">+212 522 09 68 55</a>
                         </li>
                         <li class="flex items-center">
                             <i class="fas fa-envelope mr-3 text-gray-500"></i>
-                            <a href="mailto:info@techsec.com" class="text-gray-400 hover:text-white transition-colors">info@techsec.com</a>
+                            <a href="mailto:info@synergates.ma" class="text-gray-400 hover:text-white transition-colors">info@synergates.ma</a>
                         </li>
                     </ul>
                 </div>
@@ -428,17 +368,19 @@
             <!-- Copyright -->
             <div class="border-t border-gray-800 pt-8">
                 <div class="flex flex-col md:flex-row justify-between items-center text-sm text-gray-500">
-                    <p>&copy; 2026 TechSec Solutions. All rights reserved.</p>
+                    <p data-i18n="footer.copyright">© 2022 par SYNERGATES.</p>
                     <div class="flex space-x-6 mt-4 md:mt-0">
-                        <a href="#" class="hover:text-gray-300 transition-colors">Privacy Policy</a>
-                        <a href="#" class="hover:text-gray-300 transition-colors">Terms of Service</a>
-                        <a href="#" class="hover:text-gray-300 transition-colors">Cookie Policy</a>
+                        <a href="#" class="hover:text-gray-300 transition-colors" data-i18n="common.privacyPolicy">Privacy Policy</a>
+                        <a href="#" class="hover:text-gray-300 transition-colors" data-i18n="common.termsOfService">Terms of Service</a>
+                        <a href="#" class="hover:text-gray-300 transition-colors" data-i18n="common.cookiePolicy">Cookie Policy</a>
                     </div>
                 </div>
             </div>
         </div>
     </footer>
 
+    <script>window.__SITE_BASE__=window.location.origin+((window.location.pathname.substring(0,window.location.pathname.lastIndexOf('/')+1))||'/');</script>
+    <script src="js/i18n.js"></script>
     <script src="js/main.js"></script>
 </body>
 </html>
